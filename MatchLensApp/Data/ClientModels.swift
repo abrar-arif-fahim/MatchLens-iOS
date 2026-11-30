@@ -68,7 +68,7 @@ struct DocumentFields {
         guard let value = data[key] as? String, !value.isEmpty, value.count <= 200,
               value == value.trimmingCharacters(in: .whitespacesAndNewlines),
               !value.unicodeScalars.contains(where: { $0.value < 32 }),
-              !["unknown", "n/a", "null", "none"].contains(value.lowercased()) else {
+              !["unknown", "n/a", "null", "none", "not available"].contains(value.lowercased()) else {
             throw ClientError.invalidData(key)
         }
         return value
@@ -86,10 +86,11 @@ struct DocumentFields {
     func integer(_ key: String) throws -> Int {
         guard let value = data[key] as? NSNumber, !Self.isBoolean(value),
               !["f", "d"].contains(String(cString: value.objCType)),
-              value.doubleValue >= 0, value.doubleValue < Double(Int.max) else {
+              let integer = Int(value.stringValue), integer >= 0 else {
             throw ClientError.invalidData(key)
         }
-        return value.intValue
+        // Avoid Double rounding near Int64.max, Firestore's integer boundary.
+        return integer
     }
     func optionalInteger(_ key: String) throws -> Int? {
         guard let value = data[key] else { throw ClientError.invalidData(key) }
@@ -175,7 +176,9 @@ struct CompetitionBindings {
     let competitions: [String: CompetitionRecord]
     let providerIDs: [String: String]
     init(data: [String: Any]) throws {
-        guard let rows = data["competitions"] as? [[String: Any]],
+        try DocumentFields(data: data).require(["competitions", "seasons", "providerMappings"], exact: true)
+        guard let rows = data["competitions"] as? [[String: Any]], !rows.isEmpty,
+              data["seasons"] is [[String: Any]],
               let mappings = data["providerMappings"] as? [[String: Any]] else {
             throw ClientError.invalidData("bundled competition catalog")
         }
@@ -188,6 +191,7 @@ struct CompetitionBindings {
         }
         for row in mappings {
             let f = DocumentFields(data: row), external = try f.text("providerCompetitionId")
+            try f.require(["provider", "providerCompetitionId", "competitionId", "status", "verificationEvidence", "verifiedAt"], exact: true)
             guard try f.text("provider") == "API-Football", ClientID.matches(external, "[1-9][0-9]*"),
                   seenExternal.insert(external).inserted else { throw ClientError.invalidData("provider mapping") }
             if try f.text("status") == "pending" {
@@ -199,6 +203,12 @@ struct CompetitionBindings {
             let target = try f.text("competitionId")
             guard try f.text("status") == "verified", identities[target]?.isDemo == false,
                   seen.insert(target).inserted else { throw ClientError.invalidData("unverified competition mapping") }
+            _ = try f.text("verificationEvidence")
+            let verifiedAt = try f.text("verifiedAt")
+            guard ClientID.matches(verifiedAt, "[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z") else {
+                throw ClientError.invalidData("competition mapping review timestamp")
+            }
+            _ = try DocumentFields.date(verifiedAt, format: "yyyy-MM-dd'T'HH:mm:ss'Z'")
             bindings[external] = target
         }
         competitions = identities; providerIDs = bindings
@@ -225,7 +235,7 @@ struct ScorePair: Equatable, Sendable {
         guard (home == nil) == (away == nil) else { throw ClientError.invalidData("paired scores") }
     }
 }
-struct MatchRecord: Identifiable, Sendable {
+struct MatchRecord: Identifiable, Equatable, Sendable {
     let id: String, homeTeamId: String, awayTeamId: String, competitionId: String?, season: String
     let status: String, finishType: String?, isDemo: Bool, kickoff: Date?
     let source: String, sourceMatchId: String?, sourceCompetitionId: String?
@@ -365,6 +375,17 @@ struct HighlightRecord: Identifiable, Sendable {
 struct MatchDetail: Sendable {
     let card: MatchCard, events: [EventRecord], highlights: [HighlightRecord], players: [String: PlayerRecord]
     let eventsCursor: String?, highlightsCursor: String?
+    func appending(_ page: MatchDetail, eventsPage: Bool) throws -> MatchDetail {
+        // Do not combine old event metadata with a newly changed match.
+        guard card.match == page.card.match else { throw ClientError.conflict }
+        let events = events.filter { old in !page.events.contains { $0.id == old.id } } + page.events
+        let highlights = highlights.filter { old in !page.highlights.contains { $0.id == old.id } } + page.highlights
+        return MatchDetail(card: page.card, events: events.sorted {
+            ($0.minute ?? Int.max, $0.addedTime ?? 0, $0.id) < ($1.minute ?? Int.max, $1.addedTime ?? 0, $1.id)
+        }, highlights: highlights, players: players.merging(page.players) { _, new in new },
+            eventsCursor: eventsPage ? page.eventsCursor : eventsCursor,
+            highlightsCursor: eventsPage ? highlightsCursor : page.highlightsCursor)
+    }
 }
 struct UserProfile: Equatable, Sendable {
     let uid: String, displayName: String, createdAt: StoreStamp, updatedAt: StoreStamp
@@ -394,6 +415,17 @@ struct UserPreferences: Equatable, Sendable {
         guard ["system", "dark", "light"].contains(appearance), favoriteTeamId == nil || ClientID.team(favoriteTeamId!) else {
             throw ClientError.invalidData("settings")
         }
+    }
+}
+
+// Keep a form tied to the snapshot it displayed, even if another read completes.
+enum ClientEditGuard {
+    static func profile(expected: UserProfile?, current: UserProfile?) throws {
+        guard let expected, current == expected else { throw ClientError.conflict }
+    }
+    static func preferences(draft: UserPreferences, current: UserPreferences) throws {
+        try draft.validate()
+        guard draft.revision == current.revision else { throw ClientError.conflict }
     }
 }
 enum SavedKind: String, CaseIterable, Sendable {
@@ -433,9 +465,14 @@ struct SavedItem: Identifiable, Sendable {
 }
 struct ClientPage<Item> { let items: [Item], nextCursor: String?, issues: Int }
 enum ClientPresentation {
+    static func isRecent(_ match: MatchRecord, now: Date = Date()) -> Bool {
+        guard match.status == "finished", let kickoff = match.kickoff else { return false }
+        let age = now.timeIntervalSince(kickoff)
+        return (0...(30 * 24 * 60 * 60)).contains(age)
+    }
     static func normalized(_ text: String) -> String {
         text.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "en_US_POSIX"))
-            .trimmingCharacters(in: .whitespacesAndNewlines)
+            .split(whereSeparator: \.isWhitespace).joined(separator: " ")
     }
     static func utc(_ date: Date?) -> String {
         guard let date else { return "Kickoff unavailable" }

@@ -42,7 +42,8 @@ def load_verified_teams():
             raise ValidationError(f"Club {index} must contain exactly the four verified-reference fields.")
         for field in REFERENCE_FIELDS:
             value = reference[field]
-            if (not isinstance(value, str) or not value.strip()
+            if (not isinstance(value, str) or not value.strip() or value != value.strip()
+                    or len(value) > 200 or any(ord(character) < 32 for character in value)
                     or value.strip().casefold() in {"unknown", "n/a", "null", "none", "not available"}):
                 raise ValidationError(f"Club {index}: {field} is missing or invalid.")
         entity_id = reference["wikidataId"]

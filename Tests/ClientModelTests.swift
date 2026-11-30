@@ -41,6 +41,20 @@ struct ClientModelTests {
         let catalog = try CompetitionBindings(data: rawCatalog)
         expect(catalog.providerIDs.count == 4, "Reuse all four reviewed provider mappings")
         expect(catalog.providerIDs["140"] == "competition_la_liga", "Separate provider/internal competition IDs")
+        for changes: [String: Any] in [
+            ["verificationEvidence": NSNull()], ["verificationEvidence": "unknown"],
+            ["verifiedAt": NSNull()], ["verifiedAt": "2030-02-30T00:00:00Z"],
+            ["verifiedAt": "2030-01-01T00:00:00+00:00"],
+        ] {
+            var invalidCatalog = rawCatalog
+            var rows = invalidCatalog["providerMappings"] as! [[String: Any]]
+            rows[0].merge(changes) { _, new in new }; invalidCatalog["providerMappings"] = rows
+            rejects("Verified mappings require review evidence and a valid UTC timestamp") {
+                _ = try CompetitionBindings(data: invalidCatalog)
+            }
+        }
+        var missingCatalogField = rawCatalog; missingCatalogField.removeValue(forKey: "seasons")
+        rejects("Catalog structure is required even when no seasons are mapped") { _ = try CompetitionBindings(data: missingCatalogField) }
         var duplicate = rawCatalog
         var mappings = duplicate["providerMappings"] as! [[String: Any]]
         mappings.append(mappings[0]); duplicate["providerMappings"] = mappings
@@ -53,6 +67,10 @@ struct ClientModelTests {
         expect(withPending.providerIDs["900001"] == nil, "Pending mappings are not guessed")
 
         let prototype = matchRows[0], id = prototype["matchId"] as! String
+        try expect(try DocumentFields(data: ["score": Int64.max]).integer("score") == Int.max, "Exact signed 64-bit integer boundary")
+        rejects("Unsigned integers beyond the Firestore range fail") {
+            _ = try DocumentFields(data: ["score": UInt64.max]).integer("score")
+        }
         let invalid: [[String: Any]] = [
             ["homeTeamId": prototype["awayTeamId"]!], ["homeScore": true], ["homeScore": 1.5],
             ["awayScore": NSNull()], ["status": "AET"], ["status": "scheduled"], ["isDemo": 1],
@@ -80,7 +98,36 @@ struct ClientModelTests {
                                  competition: catalog.competitions["competition_la_liga"]!)
         }
 
-        let parent = try MatchRecord(id: id, data: prototype)
+        let demoCompetitionRow = (try json("Backend/input/competition_schema_example.json")["competitions"] as! [[String: Any]])[0]
+        let demoCompetitionID = demoCompetitionRow["competitionId"] as! String
+        let demoCompetition = try CompetitionRecord(id: demoCompetitionID, data: demoCompetitionRow)
+        var parentRow = prototype; parentRow["competitionId"] = demoCompetitionID
+        let parent = try MatchRecord(id: id, data: parentRow)
+        let kickoff = parent.kickoff!
+        expect(ClientPresentation.isRecent(parent, now: kickoff), "Recent includes a finished match at the boundary")
+        expect(ClientPresentation.isRecent(parent, now: kickoff.addingTimeInterval(30 * 86400)), "Recent includes the last 30 days")
+        expect(!ClientPresentation.isRecent(parent, now: kickoff.addingTimeInterval(30 * 86400 + 1)), "Recent excludes older fixtures")
+        expect(!ClientPresentation.isRecent(parent, now: kickoff.addingTimeInterval(-1)), "A future kickoff is not recent history")
+        let scheduledRow = matchRows.first { $0["status"] as? String == "scheduled" }!
+        let scheduled = try MatchRecord(id: scheduledRow["matchId"] as! String, data: scheduledRow)
+        expect(!ClientPresentation.isRecent(scheduled, now: scheduled.kickoff!), "An unplayed match is not a recent result")
+        let card = MatchCard(match: parent, home: try TeamRecord(id: teams[0]["teamId"] as! String, data: teams[0]),
+                             away: try TeamRecord(id: teams[1]["teamId"] as! String, data: teams[1]),
+                             competition: demoCompetition)
+        let firstDetail = MatchDetail(card: card, events: [], highlights: [], players: [:],
+                                      eventsCursor: "older-events", highlightsCursor: "older-highlights")
+        let nextDetail = MatchDetail(card: card, events: [], highlights: [], players: [:],
+                                     eventsCursor: "next-events", highlightsCursor: "next-highlights")
+        let eventPage = try firstDetail.appending(nextDetail, eventsPage: true)
+        expect(eventPage.eventsCursor == "next-events" && eventPage.highlightsCursor == "older-highlights", "Independent event-page cursor")
+        let highlightPage = try firstDetail.appending(nextDetail, eventsPage: false)
+        expect(highlightPage.eventsCursor == "older-events" && highlightPage.highlightsCursor == "next-highlights", "Independent highlight-page cursor")
+        var changedParent = parentRow; changedParent["season"] = "Changed fictional edition"
+        let changedCard = MatchCard(match: try MatchRecord(id: id, data: changedParent), home: card.home, away: card.away, competition: card.competition)
+        rejects("Changing a match between pages requires a refresh") {
+            _ = try firstDetail.appending(MatchDetail(card: changedCard, events: [], highlights: [], players: [:],
+                                                    eventsCursor: nil, highlightsCursor: nil), eventsPage: true)
+        }
         var event: [String: Any] = ["eventId": "demo_event_regular_001__goal_1", "matchId": id,
             "teamId": parent.homeTeamId, "playerId": NSNull(), "eventType": "goal", "matchMinute": 45,
             "addedTime": 2, "label": "Fictional goal", "isDemo": true, "source": "demo"]
@@ -120,6 +167,14 @@ struct ClientModelTests {
         let profile: [String: Any] = ["uid": "test-alice", "displayName": "Fictional fan", "schemaVersion": 1,
                                      "createdAt": stamp, "updatedAt": next]
         try expect(try UserProfile(uid: "test-alice", data: profile).updatedAt == next, "Profile timestamps remain exact")
+        let originalProfile = try UserProfile(uid: "test-alice", data: profile)
+        try ClientEditGuard.profile(expected: originalProfile, current: originalProfile)
+        expect(true, "An unchanged profile snapshot may be edited")
+        var newerProfile = profile; newerProfile["displayName"] = "Newer fictional name"
+        rejects("A stale profile form cannot adopt a newer in-memory version") {
+            try ClientEditGuard.profile(expected: originalProfile, current: UserProfile(uid: "test-alice", data: newerProfile))
+        }
+        rejects("An editing form cannot create a missing profile") { try ClientEditGuard.profile(expected: nil, current: nil) }
         rejects("Cross-user profile rejected") { _ = try UserProfile(uid: "test-bob", data: profile) }
         var secretField = profile; secretField["password"] = "fictional-invalid-field"
         rejects("No credential fields in profile") { _ = try UserProfile(uid: "test-alice", data: secretField) }
@@ -127,6 +182,22 @@ struct ClientModelTests {
             "highlightNotifications": false, "appearance": "system", "schemaVersion": 1, "updatedAt": stamp]
         try expect(try UserPreferences(data: preferences).favoriteTeamId == nil, "Nullable favorite team")
         expect(UserPreferences().revision == nil, "Missing settings are not presented as persisted")
+        var draft = try UserPreferences(data: preferences)
+        draft.appearance = "dark"
+        try ClientEditGuard.preferences(draft: draft, current: UserPreferences(data: preferences))
+        expect(true, "A draft based on the current settings revision may be saved")
+        var newerPreferences = preferences; newerPreferences["updatedAt"] = next
+        rejects("A stale settings form cannot adopt a newer revision") {
+            try ClientEditGuard.preferences(draft: draft, current: UserPreferences(data: newerPreferences))
+        }
+        rejects("A deleted settings document invalidates an old draft") {
+            try ClientEditGuard.preferences(draft: draft, current: UserPreferences())
+        }
+        rejects("A draft for absent settings cannot overwrite newly provisioned settings") {
+            try ClientEditGuard.preferences(draft: UserPreferences(), current: UserPreferences(data: preferences))
+        }
+        try ClientEditGuard.preferences(draft: UserPreferences(), current: UserPreferences())
+        expect(true, "Two missing-settings snapshots allow explicit first-time creation")
         for changes in [["scoreNotifications": 1], ["appearance": "automatic"], ["favoriteTeamId": "529"]] as [[String: Any]] {
             var data = preferences; data.merge(changes) { _, new in new }
             rejects("Private settings field validation") { _ = try UserPreferences(data: data) }
@@ -138,6 +209,10 @@ struct ClientModelTests {
             _ = try SavedRecord(id: "wikidata_Q7156", data: ["matchId": "wikidata_Q7156", "schemaVersion": 1, "createdAt": stamp], watchlist: true)
         }
         expect(ClientPresentation.normalized("  MbAPPÉ ") == "mbappe", "Accent-insensitive search")
+        expect(ClientPresentation.normalized(" Real   Madrid \t CF ") == "real madrid cf", "Search whitespace matches the backend convention")
+        rejects("Missing-information placeholders cannot become public fields") {
+            _ = try DocumentFields(data: ["name": "not available"]).text("name")
+        }
         expect(!ClientID.uid("test-alice/other"), "UID path injection rejected")
         expect(!ClientID.team("529") && !ClientID.team("wikidata_Q01"), "Provider IDs and malformed IDs rejected")
         expect(!ClientID.team("wikidata_Q615\n"), "No trailing newline in team/player IDs")

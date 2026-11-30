@@ -6,7 +6,7 @@ import re
 from import_multiple_players import PreviewError, validate_player_records
 from match_service import prepare_matches, validate_document_path
 from preview_match_import import MISSING, values_match
-from validate_match_schema import SLUG, ValidationError, require_text
+from validate_match_schema import MAX_FIRESTORE_INT, SLUG, ValidationError, require_text
 
 
 EVENT_FIELDS = {"eventId", "matchId", "teamId", "playerId", "eventType", "matchMinute",
@@ -81,8 +81,8 @@ def validate_event(event, match, players):
             raise ValidationError("An event naming a player must also identify its team.")
     for field in ("matchMinute", "addedTime"):
         value = event[field]
-        if value is not None and (type(value) is not int or value < 0):
-            raise ValidationError("Match minute and added time must be nonnegative integers or null.")
+        if value is not None and (type(value) is not int or not 0 <= value <= MAX_FIRESTORE_INT):
+            raise ValidationError("Match minute and added time must be nonnegative 64-bit integers or null.")
     if event["matchMinute"] is None and event["addedTime"] is not None:
         raise ValidationError("Added time cannot be supplied without a known match minute.")
 

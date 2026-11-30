@@ -21,3 +21,6 @@ Native authentication and Firestore integration source is now included. Follow
 [the Mac/Firebase setup instructions](Docs/NATIVE_FIREBASE_SETUP.md) before running.
 The Firebase client plist and a successful Xcode build are still required;
 Windows syntax/contract checks do not establish simulator readiness.
+
+See the [current codebase audit](Docs/CODEBASE_AUDIT_2026-11-22.md) for corrected
+edge cases, dependency setup and the remaining native/security validation work.

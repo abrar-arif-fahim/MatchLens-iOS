@@ -12,7 +12,7 @@ from urllib.request import Request, build_opener
 
 # These helpers are safe to import: their script has a __main__ guard.
 from api_football_players import NoRedirects, find_messi, read_api_key
-from prepare_multiple_players import ValidationError, birth_date
+from prepare_multiple_players import ValidationError, birth_date, save_json_atomic
 
 
 WIKIDATA_ID = "Q615"
@@ -219,8 +219,7 @@ def main():
         player = prepare_player(api_key)
         output = json.dumps(player, ensure_ascii=False, indent=2)
         # Resolve the location relative to this script, regardless of cwd.
-        OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-        OUTPUT_FILE.write_text(output + "\n", encoding="utf-8")
+        save_json_atomic(OUTPUT_FILE, player)
     except HTTPError as error:
         print(f"HTTP error {error.code}: check service access and request quota.")
         return 1

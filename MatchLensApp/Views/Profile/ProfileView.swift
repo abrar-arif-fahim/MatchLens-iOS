@@ -43,7 +43,7 @@ struct ProfileView: View {
         }
         .toolbar(.hidden, for: .navigationBar)
         .sheet(item: $activeSheet) { sheet in
-            if sheet == .name { ProfileNameEditor(current: app.profile?.displayName ?? "") }
+            if sheet == .name { ProfileNameEditor(current: app.profile) }
             else if sheet == .about {
                 NavigationStack {
                     Form { Text("MatchLens"); Text("Football highlights and match analysis."); Text("Version 1.0") }
@@ -77,22 +77,30 @@ private struct ProfileNameEditor: View {
     @EnvironmentObject private var app: AppStore
     @Environment(\.dismiss) private var dismiss
     @State private var name: String
-    init(current: String) { _name = State(initialValue: current) }
+    @State private var expected: UserProfile?
+    init(current: UserProfile?) {
+        _name = State(initialValue: current?.displayName ?? "")
+        _expected = State(initialValue: current)
+    }
     var body: some View {
         NavigationStack {
             Form {
                 TextField("Display name", text: $name).textContentType(.name)
                 if let error = app.mutationMessage { Text(error).foregroundStyle(.red) }
-                if app.saving { ProgressView() }
+                if app.saving || app.privateLoading { ProgressView() }
                 Button("Save") {
-                    Task { if await app.updateProfile(name: name.trimmingCharacters(in: .whitespacesAndNewlines)) { dismiss() } }
-                }.disabled(app.saving)
-                Button("Reload current name") { Task { await app.reloadPrivate(); name = app.profile?.displayName ?? name } }.disabled(app.saving)
+                    Task { if await app.updateProfile(name: name.trimmingCharacters(in: .whitespacesAndNewlines), expected: expected) { dismiss() } }
+                }.disabled(app.saving || app.privateLoading || expected == nil)
+                Button("Reload current name") {
+                    Task {
+                        if await app.reloadPrivate() { expected = app.profile; name = app.profile?.displayName ?? "" }
+                    }
+                }.disabled(app.saving || app.privateLoading)
             }
             .navigationTitle("Display name").navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Cancel") { dismiss() }.disabled(app.saving) } }
+            .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Cancel") { dismiss() }.disabled(app.saving || app.privateLoading) } }
         }
-        .interactiveDismissDisabled(app.saving)
+        .interactiveDismissDisabled(app.saving || app.privateLoading)
     }
 }
 private struct PreferencesEditor: View {
@@ -127,15 +135,17 @@ private struct PreferencesEditor: View {
                 default: EmptyView()
                 }
                 if let error = app.mutationMessage { Text(error).foregroundStyle(.red) }
-                if app.saving { ProgressView() }
-                Button("Save settings") { Task { if await app.savePreferences(draft) { dismiss() } } }.disabled(app.saving)
-                Button("Reload current settings") { Task { await app.reloadPrivate(); draft = app.preferences } }.disabled(app.saving)
+                if app.saving || app.privateLoading { ProgressView() }
+                Button("Save settings") { Task { if await app.savePreferences(draft) { dismiss() } } }.disabled(app.saving || app.privateLoading)
+                Button("Reload current settings") {
+                    Task { if await app.reloadPrivate() { draft = app.preferences } }
+                }.disabled(app.saving || app.privateLoading)
             }
             .navigationTitle(section.rawValue).navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Cancel") { dismiss() }.disabled(app.saving) } }
+            .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Cancel") { dismiss() }.disabled(app.saving || app.privateLoading) } }
         }
         .task { if section == .team { await app.loadTeams() } }
-        .interactiveDismissDisabled(app.saving)
+        .interactiveDismissDisabled(app.saving || app.privateLoading)
     }
 }
 #Preview { ProfileView().environmentObject(AppStore()) }

@@ -67,6 +67,8 @@ fastlane/test_output
 !.env.example
 
 # Python generated files
+.venv/
+venv/
 __pycache__/
 *.py[cod]
 

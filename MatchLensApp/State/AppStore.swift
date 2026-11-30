@@ -18,6 +18,7 @@ final class AppStore: ObservableObject {
     @Published var tab: AppTab = .home
     @Published private(set) var authBusy = false
     @Published private(set) var saving = false
+    @Published private(set) var privateLoading = false
     @Published var errorMessage: String?
     @Published var mutationMessage: String?
     @Published var mutationSuccess: String?
@@ -81,7 +82,7 @@ final class AppStore: ObservableObject {
         favoritesRequest = UUID(); watchlistRequest = UUID()
         playersError = nil; teamsError = nil; matchesError = nil; favoritesError = nil; watchlistError = nil
         loadedPlayers = false; loadedTeams = false; loadedMatches = false; loadedFavorites = false; loadedWatchlist = false
-        saving = false; mutationMessage = nil; mutationSuccess = nil; reviewCount = 0
+        saving = false; privateLoading = false; mutationMessage = nil; mutationSuccess = nil; reviewCount = 0
     }
     private func receive(force: Bool = false, name: String? = nil) {
         // Always use the current SDK session, including after a cancelled/stale auth operation.
@@ -164,19 +165,25 @@ final class AppStore: ObservableObject {
     }
     func completeProfile(name: String) async {
         guard !authBusy, let repository else { return }
+        let key = sessionKey
         authBusy = true; errorMessage = nil
         do {
             try await repository.saveProfile(name: name, expected: nil)
             authBusy = false
             retryProfile()
-        } catch { authBusy = false; errorMessage = FirebaseSetup.safeMessage(error) }
+        } catch {
+            authBusy = false
+            if !isCurrent(key) { receive(force: true) }
+            else { errorMessage = FirebaseSetup.safeMessage(error) }
+        }
     }
-    func updateProfile(name: String) async -> Bool {
-        guard !saving, let repository else { return false }
-        let key = sessionKey, expected = profile
+    func updateProfile(name: String, expected: UserProfile?) async -> Bool {
+        guard !saving, !privateLoading, let repository else { return false }
+        let key = sessionKey
         saving = true; mutationMessage = nil
         defer { if isCurrent(key) { saving = false } }
         do {
+            try ClientEditGuard.profile(expected: expected, current: profile)
             try await repository.saveProfile(name: name, expected: expected)
             let result = try await repository.profile()
             guard isCurrent(key), !Task.isCancelled else { return false }
@@ -185,23 +192,26 @@ final class AppStore: ObservableObject {
             return true
         } catch { if isCurrent(key) { mutationMessage = FirebaseSetup.safeMessage(error) }; return false }
     }
-    func reloadPrivate() async {
-        guard !saving, let repository else { return }
+    func reloadPrivate() async -> Bool {
+        guard !saving, !privateLoading, let repository else { return false }
         let key = sessionKey
-        mutationMessage = nil
+        privateLoading = true; mutationMessage = nil
+        defer { if isCurrent(key) { privateLoading = false } }
         do {
             let profile = try await repository.profile(), preferences = try await repository.preferences()
-            guard isCurrent(key), !Task.isCancelled else { return }
+            guard isCurrent(key), !Task.isCancelled else { return false }
             self.profile = profile; self.preferences = preferences
             if profile == nil { phase = .profileRequired }
-        } catch { if isCurrent(key) { mutationMessage = FirebaseSetup.safeMessage(error) } }
+            return true
+        } catch { if isCurrent(key) { mutationMessage = FirebaseSetup.safeMessage(error) }; return false }
     }
     func savePreferences(_ desired: UserPreferences) async -> Bool {
-        guard !saving, let repository else { return false }
+        guard !saving, !privateLoading, let repository else { return false }
         let key = sessionKey, expected = preferences
         saving = true; mutationMessage = nil; mutationSuccess = nil
         defer { if isCurrent(key) { saving = false } }
         do {
+            try ClientEditGuard.preferences(draft: desired, current: expected)
             try await repository.savePreferences(desired, expected: expected)
             let result = try await repository.preferences()
             var comparable = result; comparable.revision = desired.revision

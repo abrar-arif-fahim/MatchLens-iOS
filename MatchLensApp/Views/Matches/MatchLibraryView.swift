@@ -9,7 +9,7 @@ struct MatchLibraryView: View {
         return app.matches.filter { card in
             let text = ClientPresentation.normalized(card.title + " " + card.competition.name)
             return (needle.isEmpty || text.contains(needle)) &&
-                (selectedFilter == .all || selectedFilter == .recent ||
+                (selectedFilter == .all || (selectedFilter == .recent && ClientPresentation.isRecent(card.match)) ||
                  (selectedFilter == .league && card.competition.kind == "domesticLeague") ||
                  (selectedFilter == .cup && card.competition.kind == "nationalCup"))
         }
@@ -51,7 +51,8 @@ struct MatchLibraryView: View {
                         if app.matchesCursor != nil {
                             Button("Load more matches") { Task { await app.loadMatches(more: true) } }.disabled(app.matchesLoading)
                         }
-                        Text("Results cover loaded pages. Match times are shown in UTC.").font(.caption).foregroundStyle(MatchLensStyle.secondary)
+                        Text("Results cover loaded pages. Recent shows finished matches from the past 30 days. Match times are shown in UTC.")
+                            .font(.caption).foregroundStyle(MatchLensStyle.secondary)
                     }
                     .foregroundStyle(MatchLensStyle.primary).frame(maxWidth: 440, alignment: .leading).padding(22).frame(maxWidth: .infinity)
                 }

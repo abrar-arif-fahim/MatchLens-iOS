@@ -116,6 +116,7 @@ struct TeamProfileView: View {
     @State private var matches: [MatchCard] = []
     @State private var homeCursor: String?
     @State private var awayCursor: String?
+    @State private var reviewCount = 0
     @State private var error: String?
     @State private var loading = false
     var body: some View {
@@ -136,6 +137,10 @@ struct TeamProfileView: View {
                     }
                     if !loading && matches.isEmpty && error == nil {
                         Text("No published matches are available for this team.").foregroundStyle(MatchLensStyle.secondary)
+                    }
+                    if reviewCount > 0 {
+                        Text("\(reviewCount) fetched match records need a data review.")
+                            .font(.caption).foregroundStyle(.orange)
                     }
                     HStack {
                         if homeCursor != nil { Button("More home matches") { Task { await loadMore(home: true) } } }
@@ -161,17 +166,19 @@ struct TeamProfileView: View {
             let away = try await repo.matches(cursor: nil, teamID: teamID, home: false)
             guard app.isCurrent(key), !Task.isCancelled else { return }
             matches = home.items + away.items; homeCursor = home.nextCursor; awayCursor = away.nextCursor
+            reviewCount = home.issues + away.issues
         } catch { if app.isCurrent(key) { self.error = FirebaseSetup.safeMessage(error) } }
     }
     private func loadMore(home: Bool) async {
         guard !loading, let repo = app.repository else { return }
         let key = app.sessionKey
-        loading = true
+        loading = true; error = nil
         defer { if app.isCurrent(key) { loading = false } }
         do {
             let page = try await repo.matches(cursor: home ? homeCursor : awayCursor, teamID: teamID, home: home)
             guard app.isCurrent(key), !Task.isCancelled else { return }
             matches += page.items.filter { row in !matches.contains { $0.id == row.id } }
+            reviewCount += page.issues
             if home { homeCursor = page.nextCursor } else { awayCursor = page.nextCursor }
         } catch { if app.isCurrent(key) { self.error = FirebaseSetup.safeMessage(error) } }
     }

@@ -17,6 +17,8 @@ FIELDS = {
 STATUSES = {"scheduled", "live", "finished", "postponed", "cancelled"}
 FINISH_TYPES = {"regularTime", "extraTime", "penalties"}
 SLUG = r"[a-z0-9]+(?:_[a-z0-9]+)*"
+# Firestore stores integer fields as signed 64-bit values.
+MAX_FIRESTORE_INT = 2**63 - 1
 
 
 class ValidationError(ValueError):
@@ -86,8 +88,8 @@ def validate_scores(home_score, away_score, status):
     scores = (home_score, away_score)
     for score in scores:
         # bool is a subclass of int in Python, so check the exact type.
-        if score is not None and (type(score) is not int or score < 0):
-            raise ValidationError("Scores must be nonnegative integers or null, never booleans.")
+        if score is not None and (type(score) is not int or not 0 <= score <= MAX_FIRESTORE_INT):
+            raise ValidationError("Scores must be nonnegative 64-bit integers or null, never booleans.")
     if (home_score is None) != (away_score is None):
         raise ValidationError("Both scores must be known together, or both must be null.")
     if status in {"scheduled", "postponed", "cancelled"} and scores != (None, None):

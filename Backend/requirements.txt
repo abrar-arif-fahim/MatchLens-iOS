@@ -1,0 +1,6 @@
+# Direct Python SDK imports, pinned to the installed offline-tested baseline.
+# Use a supported Python version (3.11+). These pins are not a full transitive lock.
+firebase-admin==7.7.0
+google-cloud-firestore==2.34.1
+google-api-core==2.43.2
+google-auth==2.62.0

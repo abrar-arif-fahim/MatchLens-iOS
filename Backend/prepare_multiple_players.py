@@ -2,6 +2,7 @@
 
 import json
 import re
+import tempfile
 import unicodedata
 from datetime import date
 from http.client import HTTPException
@@ -19,6 +20,24 @@ USER_AGENT = "MatchLensUniversityProject/1.0 (educational football data preparat
 
 class ValidationError(ValueError):
     """A readable reason why one record cannot safely be prepared."""
+
+
+def save_json_atomic(path, data):
+    """Replace an output only after a complete UTF-8 JSON file was written."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary_path = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w", encoding="utf-8", dir=path.parent, suffix=".tmp", delete=False
+        ) as output_file:
+            temporary_path = Path(output_file.name)
+            json.dump(data, output_file, ensure_ascii=False, indent=2, allow_nan=False)
+            output_file.write("\n")
+        temporary_path.replace(path)
+    finally:
+        if temporary_path is not None:
+            temporary_path.unlink(missing_ok=True)
 
 
 def valid_id(value):
@@ -214,11 +233,7 @@ def main():
             print(f"  - {failure}")
     print(f"\nSuccessful: {len(players)} | Failed: {len(failures)}")
     try:
-        OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-        OUTPUT_FILE.write_text(
-            json.dumps({"players": players}, ensure_ascii=False, indent=2) + "\n",
-            encoding="utf-8",
-        )
+        save_json_atomic(OUTPUT_FILE, {"players": players})
     except OSError:
         print("Could not save the prepared JSON. Check output-folder permissions.")
         return 1

@@ -65,13 +65,7 @@ struct MatchDetailView: View {
             guard app.isCurrent(key), !Task.isCancelled else { return }
             if mode == .initial || old == nil { detail = page }
             else if let old {
-                let events = old.events.filter { row in !page.events.contains { $0.id == row.id } } + page.events
-                let highlights = old.highlights.filter { row in !page.highlights.contains { $0.id == row.id } } + page.highlights
-                detail = MatchDetail(card: page.card, events: events.sorted {
-                    ($0.minute ?? Int.max, $0.addedTime ?? 0, $0.id) < ($1.minute ?? Int.max, $1.addedTime ?? 0, $1.id)
-                }, highlights: highlights, players: old.players.merging(page.players) { _, new in new },
-                    eventsCursor: mode == .highlights ? old.eventsCursor : page.eventsCursor,
-                    highlightsCursor: mode == .events ? old.highlightsCursor : page.highlightsCursor)
+                detail = try old.appending(page, eventsPage: mode == .events)
             }
         } catch { if app.isCurrent(key) { self.error = FirebaseSetup.safeMessage(error) } }
     }

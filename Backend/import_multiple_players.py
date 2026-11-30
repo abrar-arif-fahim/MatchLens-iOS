@@ -81,9 +81,9 @@ def validate_player_records(data, *, max_records=5):
         player = {}
         for field in FIELDS:
             value = record.get(field)
-            if (not isinstance(value, str) or not value.strip()
+            if (not isinstance(value, str) or not value.strip() or value != value.strip()
                     or value.casefold().strip() in {"unknown", "n/a", "null", "none", "not available"}):
-                raise PreviewError(f"Record {index}: {field} must contain a valid nonempty string.")
+                raise PreviewError(f"Record {index}: {field} must contain a valid nonempty, trimmed string.")
             if sensitive_text(value) or any(ord(character) < 32 for character in value):
                 raise PreviewError(f"Record {index}: {field} contains unexpected non-public content.")
             player[field] = value

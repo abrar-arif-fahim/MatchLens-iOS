@@ -63,8 +63,9 @@ def validate_team_records(data):
         team = {}
         for field in FIELDS:
             value = record[field]
-            if not isinstance(value, str) or not value.strip():
-                raise PreviewError(f"Team {index}: {field} must be a nonempty string.")
+            if (not isinstance(value, str) or not value.strip() or value != value.strip()
+                    or value.casefold() in {"unknown", "n/a", "null", "none", "not available"}):
+                raise PreviewError(f"Team {index}: {field} must be a usable, trimmed string.")
             if sensitive_text(value) or any(ord(character) < 32 for character in value):
                 raise PreviewError(f"Team {index}: {field} contains unexpected non-public content.")
             team[field] = value

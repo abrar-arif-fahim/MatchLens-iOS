@@ -12,6 +12,10 @@ from google.api_core.exceptions import (
     Unauthenticated,
 )
 from google.auth.exceptions import GoogleAuthError
+from preview_multiple_teams import display_value
+
+
+FIELDS = ("wikidataId", "name", "dateOfBirth", "nationality", "position", "source")
 
 
 def main():
@@ -44,7 +48,7 @@ def main():
 
         # Read only this document. No collection scan, writes or retries.
         document = db.collection("players").document("wikidata_Q615")
-        snapshot = document.get(timeout=20, retry=None)
+        snapshot = document.get(field_paths=FIELDS, timeout=20, retry=None)
 
         # A missing document is a normal result, so check before reading fields.
         if not snapshot.exists:
@@ -56,12 +60,10 @@ def main():
 
         player = snapshot.to_dict() or {}
         print("Success! Retrieved players/wikidata_Q615 from Firestore.")
-        for field in (
-            "wikidataId", "name", "dateOfBirth", "nationality", "position", "source"
-        ):
+        for field in FIELDS:
             # Show missing fields clearly rather than raising a KeyError.
             value = player.get(field)
-            print(f"{field}: {value if value is not None else 'Not available'}")
+            print(f"{field}: {display_value(value) if value is not None else 'Not available'}")
         return 0
 
     except GoogleAuthError:
