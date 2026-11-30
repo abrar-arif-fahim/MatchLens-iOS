@@ -78,6 +78,7 @@ Firebase/.firebase/
 Firebase/*-debug.log
 Firebase/package-lock.json
 
-# Local Firebase iOS configuration and private Admin credentials
+# Root GoogleService-Info.plist is intentionally tracked for Mac setup.
+# Extra local client configurations and private Admin credentials stay excluded.
 MatchLensApp/**/GoogleService-Info.plist
 **/*-firebase-adminsdk-*.json

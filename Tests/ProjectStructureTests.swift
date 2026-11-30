@@ -44,10 +44,17 @@ struct ProjectStructureTests {
             expect(settings["SDKROOT"] as? String == "iphoneos", "iOS SDK")
             expect(settings["SUPPORTED_PLATFORMS"] as? String == "iphoneos iphonesimulator", "Device/simulator support")
             expect(settings["INFOPLIST_KEY_FirebaseAppDelegateProxyEnabled"] as? String == "NO", "SwiftUI delegate integration")
+            expect(settings["PRODUCT_BUNDLE_IDENTIFIER"] as? String == "com.example.MatchLens", "Registered bundle identifier preserved")
+            let flags = settings["OTHER_LDFLAGS"] as? [String] ?? []
+            expect(flags.contains("-ObjC") && flags.contains("$(inherited)"), "Firebase static linking preserves inherited flags")
         }
         let resourcePhase = phases.compactMap { objects[$0] }.first { $0["isa"] as? String == "PBXResourcesBuildPhase" }!
         let resources = (resourcePhase["files"] as! [String]).map { objects[objects[$0]!["fileRef"] as! String]!["path"] as! String }
         expect(resources.contains("Backend/input/competition_mappings.json"), "Reuse the existing reviewed catalog")
+        expect(resources.filter { $0 == "GoogleService-Info.plist" }.count == 1, "Existing root Firebase plist copied exactly once")
+        let clientReferences = objects.values.filter { $0["isa"] as? String == "PBXFileReference" && $0["path"] as? String == "GoogleService-Info.plist" }
+        expect(clientReferences.count == 1 && clientReferences[0]["sourceTree"] as? String == "SOURCE_ROOT", "Root client plist path resolves from project root")
+        expect(clientReferences[0]["explicitFileType"] as? String != "undefined", "No unset file-type placeholder in resource metadata")
         expect(!resources.contains(where: { $0.contains(".env") || $0.contains("adminsdk") }), "No backend secrets as resources")
         print("Xcode project structure checks passed (\(checks) assertions). Native build remains pending.")
     }

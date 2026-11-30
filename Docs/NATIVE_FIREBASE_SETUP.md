@@ -45,8 +45,9 @@ fictional-data banner. No fallback sample matches are inserted into real feeds.
 
 ## Exact Mac setup
 
-1. Transfer this commit to the Mac checkout. It has not been pushed automatically;
-   push it yourself or transfer the working checkout, then pull on the Mac.
+1. Retrieve the configuration commit in the Mac checkout using `git fetch origin`,
+   `git switch main`, then `git pull --ff-only origin main`. Preserve any local Mac
+   changes before switching or pulling; do not reset or discard teammate work.
 2. Install **Xcode 26.2 or later** and an iOS Simulator runtime. The project pins
    Firebase Apple SDK **13.2.0**, which requires the modern Xcode toolchain. The app
    deployment target remains iOS 17. See the official
@@ -65,12 +66,16 @@ open MatchLens.xcodeproj
    **Apple iOS app** with the exact bundle identifier used by the target. The current
    placeholder is com.example.MatchLens. If the Firebase app uses another identifier,
    change the target's identifier to that registered value; do not guess.
-6. Download that iOS app's **GoogleService-Info.plist**. Copy it into MatchLensApp/
-   first, then use Xcode **File > Add Files to MatchLens**, select it, and check
-   **Add to targets: MatchLens**. Verify its target membership / Copy Bundle Resources.
-   Keep its filename unchanged. It is ignored by Git in this checkout.
+6. Keep that iOS app's existing **GoogleService-Info.plist** at the repository root,
+   beside MatchLens.xcodeproj. The project now references this exact root file in
+   **MatchLens > Build Phases > Copy Bundle Resources** once; do not add another
+   copy. The existing root client plist is intentionally tracked at the owner's
+   request, so cloning/pulling this branch supplies it without another download.
+   Keep its filename and contents unchanged.
    This is an iOS client configuration, never the Admin service-account JSON.
-   No dummy configuration or real API key is included in source control.
+   Only standard iOS client configuration is included; Admin credentials, private
+   keys and .env files remain excluded. Client configuration does not grant access
+   to private data; Firebase Auth and deployed security rules enforce that access.
 7. Confirm **Authentication > Sign-in method > Email/Password** is enabled.
    Bootstrap checks that the plist bundle ID matches the running app.
 8. Review/audit the Firestore access policy below **before testing any write**.
@@ -115,7 +120,8 @@ Empty feeds and permission errors are shown honestly.
 
 Do these checks after reviewing/deploying the appropriate rules yourself:
 
-1. Missing/mismatched plist: setup message, no simulated authentication.
+1. A missing root plist can fail Xcode's resource-copy build step. If configuration
+   is absent or mismatched in a built app, bootstrap shows its setup message.
 2. Invalid forms and incorrect password: clear errors; no navigation to Home.
 3. Registration: a real Auth user plus owned profile are created only after the
    Create Account action. Never use this as a read-only test. If profile writing
@@ -165,6 +171,47 @@ xcodebuild -project MatchLens.xcodeproj -scheme MatchLens -configuration Debug \
 The last command compiles without launching. Run manually with Command-R on a
 specific simulator to test the configured app. If it fails, treat the source
 integration as pending and fix the reported native errors before calling it complete.
+
+After a successful simulator build, verify the actual packaged file without
+printing its contents:
+
+~~~sh
+test -f .build/xcode/Build/Products/Debug-iphonesimulator/MatchLens.app/GoogleService-Info.plist \
+  && echo "Firebase client plist is present in the built app"
+~~~
+
+## Firebase project packaging update — 30 November 2026
+
+The existing root plist was linked once with a Windows-compatible Xcode project
+object parser, after the bundled Swift project tool failed on Windows dependency
+symlinks. The parser needed a local tokenizer compatibility adjustment for inline
+OpenStep arrays; no raw project-text edits were used. Tool downloads/builds stay
+under ignored .build/. Debug/Release now include $(inherited) and -ObjC linker
+flags. The exact Firebase 13.2.0 pin, com.example.MatchLens identifier and existing
+single guarded configuration site are preserved. No configuration values were
+printed, and the supplied plist contents were unchanged.
+
+The root plist was already tracked before this update. It was initially ignored
+and staged for removal, then the owner explicitly requested tracking it for Mac
+transfer. That deletion has been reversed and the root-specific ignore rule
+removed. The same client plist is retained unchanged. It was checked for standard
+iOS client fields and absence of Admin/service-account/private-key content without
+printing configuration values. Earlier Git history is unchanged.
+
+This Windows session has no xcodebuild/xcrun, Apple SDKs or simulator. App package
+resolution, native compilation, built-app resource verification and iPhone signing
+remain Mac steps. The project uses automatic signing but no development team is
+selected. In Xcode > Settings > Apple Accounts, add your account; then choose your
+team under MatchLens > Signing & Capabilities. Keep com.example.MatchLens unchanged.
+If Apple reports that this identifier is unavailable to your team, review that
+error before changing it. Select your paired iPhone, enable Developer Mode and
+accept the device's Trust prompt as required. No device readiness is claimed here.
+
+Executed for this packaging update: 311 backend tests OK; 63 project-structure
+assertions; 105 model assertions; 23 form-validation cases; 23 timeline assertions.
+All 19 app Swift files passed syntax parsing. A saved-project semantic comparison
+confirmed that existing objects were preserved, with only the resource reference
+and target linker flags added. No native build or built-app resource check ran.
 
 Foundation-only checks from the repository root:
 

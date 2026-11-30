@@ -1,7 +1,8 @@
 // !$*UTF8*$!
 {
 	archiveVersion = 1;
-	classes = {};
+	classes = {
+	};
 	objectVersion = 56;
 	objects = {
 
@@ -29,6 +30,7 @@
 		B30000000000000000000001 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = C30000000000000000000001; };
 		B30000000000000000000002 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = C30000000000000000000002; };
 		B30000000000000000000003 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = C30000000000000000000003; };
+		90A7D2A4E5214C8A8325CA5E /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 56AD22DD257A44A986A7EEA0 /* GoogleService-Info.plist */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -53,13 +55,18 @@
 		F20000000000000000000007 /* CatalogViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatalogViews.swift; sourceTree = "<group>"; };
 		F20000000000000000000008 /* MatchDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchDetailView.swift; sourceTree = "<group>"; };
 		F20000000000000000000009 /* competition_mappings.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = competition_mappings.json; path = Backend/input/competition_mappings.json; sourceTree = SOURCE_ROOT; };
+		56AD22DD257A44A986A7EEA0 /* GoogleService-Info.plist */ = {isa = PBXFileReference; name = "GoogleService-Info.plist"; path = "GoogleService-Info.plist"; sourceTree = SOURCE_ROOT; fileEncoding = 4; lastKnownFileType = text.plist.xml; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		D10000000000000000000004 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
-			files = (B30000000000000000000001, B30000000000000000000002, B30000000000000000000003);
+			files = (
+				B30000000000000000000001,
+				B30000000000000000000002,
+				B30000000000000000000003,
+			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -70,12 +77,18 @@
 			children = (
 				A10000000000000000000002 /* MatchLensApp */,
 				A1000000000000000000000A /* Products */,
+				56AD22DD257A44A986A7EEA0 /* GoogleService-Info.plist */,
 			);
 			sourceTree = "<group>";
 		};
 		A10000000000000000000002 /* MatchLensApp */ = {
 			isa = PBXGroup;
-			children = (F10000000000000000000001 /* MatchLensApp.swift */, A10000000000000000000003 /* Views */, A20000000000000000000001 /* Data */, A20000000000000000000002 /* State */);
+			children = (
+				F10000000000000000000001 /* MatchLensApp.swift */,
+				A10000000000000000000003 /* Views */,
+				A20000000000000000000001 /* Data */,
+				A20000000000000000000002 /* State */,
+			);
 			path = MatchLensApp;
 			sourceTree = "<group>";
 		};
@@ -97,60 +110,120 @@
 		};
 		A10000000000000000000004 /* Authentication */ = {
 			isa = PBXGroup;
-			children = (F10000000000000000000002 /* LoginView.swift */, F10000000000000000000003 /* RegisterView.swift */, F1000000000000000000000C /* AuthenticationValidation.swift */);
+			children = (
+				F10000000000000000000002 /* LoginView.swift */,
+				F10000000000000000000003 /* RegisterView.swift */,
+				F1000000000000000000000C /* AuthenticationValidation.swift */,
+			);
 			path = Authentication;
 			sourceTree = "<group>";
 		};
 		A10000000000000000000005 /* Favorites */ = {
 			isa = PBXGroup;
-			children = (F10000000000000000000004 /* FavoritesView.swift */);
+			children = (
+				F10000000000000000000004 /* FavoritesView.swift */,
+			);
 			path = Favorites;
 			sourceTree = "<group>";
 		};
 		A10000000000000000000006 /* Home */ = {
 			isa = PBXGroup;
-			children = (F10000000000000000000005 /* HomeView.swift */);
+			children = (
+				F10000000000000000000005 /* HomeView.swift */,
+			);
 			path = Home;
 			sourceTree = "<group>";
 		};
 		A10000000000000000000007 /* Matches */ = {
 			isa = PBXGroup;
-			children = (F10000000000000000000006 /* MatchAnalysisView.swift */, F10000000000000000000007 /* MatchLibraryView.swift */, F20000000000000000000008 /* MatchDetailView.swift */);
+			children = (
+				F10000000000000000000006 /* MatchAnalysisView.swift */,
+				F10000000000000000000007 /* MatchLibraryView.swift */,
+				F20000000000000000000008 /* MatchDetailView.swift */,
+			);
 			path = Matches;
 			sourceTree = "<group>";
 		};
 		A10000000000000000000008 /* Profile */ = {
 			isa = PBXGroup;
-			children = (F10000000000000000000008 /* ProfileView.swift */);
+			children = (
+				F10000000000000000000008 /* ProfileView.swift */,
+			);
 			path = Profile;
 			sourceTree = "<group>";
 		};
 		A10000000000000000000009 /* Replay */ = {
 			isa = PBXGroup;
-			children = (F10000000000000000000009 /* MatchReplayView.swift */, F1000000000000000000000A /* ReplayTimeline.swift */);
+			children = (
+				F10000000000000000000009 /* MatchReplayView.swift */,
+				F1000000000000000000000A /* ReplayTimeline.swift */,
+			);
 			path = Replay;
 			sourceTree = "<group>";
 		};
 		A1000000000000000000000A /* Products */ = {
 			isa = PBXGroup;
-			children = (F1000000000000000000000B /* MatchLens.app */);
+			children = (
+				F1000000000000000000000B /* MatchLens.app */,
+			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		A20000000000000000000001 /* Data */ = {isa = PBXGroup; children = (F20000000000000000000001, F20000000000000000000002, F20000000000000000000003, F20000000000000000000009); path = Data; sourceTree = "<group>"; };
-		A20000000000000000000002 /* State */ = {isa = PBXGroup; children = (F20000000000000000000004); path = State; sourceTree = "<group>"; };
-		A20000000000000000000003 /* Catalog */ = {isa = PBXGroup; children = (F20000000000000000000007); path = Catalog; sourceTree = "<group>"; };
-		A20000000000000000000004 /* Components */ = {isa = PBXGroup; children = (F20000000000000000000006); path = Components; sourceTree = "<group>"; };
+		A20000000000000000000001 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F20000000000000000000001,
+				F20000000000000000000002,
+				F20000000000000000000003,
+				F20000000000000000000009,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		A20000000000000000000002 /* State */ = {
+			isa = PBXGroup;
+			children = (
+				F20000000000000000000004,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		A20000000000000000000003 /* Catalog */ = {
+			isa = PBXGroup;
+			children = (
+				F20000000000000000000007,
+			);
+			path = Catalog;
+			sourceTree = "<group>";
+		};
+		A20000000000000000000004 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F20000000000000000000006,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
 		D10000000000000000000001 /* MatchLens */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = E10000000000000000000006 /* Build configuration list for PBXNativeTarget "MatchLens" */;
-			buildPhases = (D10000000000000000000003 /* Sources */, D10000000000000000000004 /* Frameworks */, D10000000000000000000005 /* Resources */);
-			buildRules = ();
-			dependencies = ();
-			packageProductDependencies = (C30000000000000000000001, C30000000000000000000002, C30000000000000000000003);
+			buildPhases = (
+				D10000000000000000000003 /* Sources */,
+				D10000000000000000000004 /* Frameworks */,
+				D10000000000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			packageProductDependencies = (
+				C30000000000000000000001,
+				C30000000000000000000002,
+				C30000000000000000000003,
+			);
 			name = MatchLens;
 			productName = MatchLens;
 			productReference = F1000000000000000000000B /* MatchLens.app */;
@@ -163,19 +236,30 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				TargetAttributes = {D10000000000000000000001 = {ProvisioningStyle = Automatic; }; };
+				TargetAttributes = {
+					D10000000000000000000001 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
 			};
 			buildConfigurationList = E10000000000000000000005 /* Build configuration list for PBXProject "MatchLens" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
-			knownRegions = (en, Base);
+			knownRegions = (
+				en,
+				Base,
+			);
 			mainGroup = A10000000000000000000001;
-			packageReferences = (C20000000000000000000001);
+			packageReferences = (
+				C20000000000000000000001,
+			);
 			productRefGroup = A1000000000000000000000A /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
-			targets = (D10000000000000000000001 /* MatchLens */);
+			targets = (
+				D10000000000000000000001 /* MatchLens */,
+			);
 		};
 /* End PBXProject section */
 
@@ -183,7 +267,10 @@
 		D10000000000000000000005 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
-			files = (B20000000000000000000009 /* competition_mappings.json in Resources */);
+			files = (
+				B20000000000000000000009 /* competition_mappings.json in Resources */,
+				90A7D2A4E5214C8A8325CA5E /* GoogleService-Info.plist in Resources */,
+			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
@@ -218,13 +305,32 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-        C20000000000000000000001 /* firebase-ios-sdk */ = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/firebase/firebase-ios-sdk"; requirement = {kind = exactVersion; version = 13.2.0; }; };
+		C20000000000000000000001 /* firebase-ios-sdk */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 13.2.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		C30000000000000000000001 /* FirebaseCore */ = {isa = XCSwiftPackageProductDependency; package = C20000000000000000000001; productName = FirebaseCore; };
-		C30000000000000000000002 /* FirebaseAuth */ = {isa = XCSwiftPackageProductDependency; package = C20000000000000000000001; productName = FirebaseAuth; };
-		C30000000000000000000003 /* FirebaseFirestore */ = {isa = XCSwiftPackageProductDependency; package = C20000000000000000000001; productName = FirebaseFirestore; };
+		C30000000000000000000001 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C20000000000000000000001;
+			productName = FirebaseCore;
+		};
+		C30000000000000000000002 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C20000000000000000000001;
+			productName = FirebaseAuth;
+		};
+		C30000000000000000000003 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C20000000000000000000001;
+			productName = FirebaseFirestore;
+		};
 /* End XCSwiftPackageProductDependency section */
 
 /* Begin XCBuildConfiguration section */
@@ -263,7 +369,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
-                INFOPLIST_KEY_FirebaseAppDelegateProxyEnabled = NO;
+				INFOPLIST_KEY_FirebaseAppDelegateProxyEnabled = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -281,6 +387,10 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 			};
 			name = Debug;
 		};
@@ -290,7 +400,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-                INFOPLIST_KEY_FirebaseAppDelegateProxyEnabled = NO;
+				INFOPLIST_KEY_FirebaseAppDelegateProxyEnabled = NO;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -307,6 +417,10 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 			};
 			name = Release;
 		};
@@ -315,13 +429,19 @@
 /* Begin XCConfigurationList section */
 		E10000000000000000000005 /* Build configuration list for PBXProject "MatchLens" */ = {
 			isa = XCConfigurationList;
-			buildConfigurations = (E10000000000000000000001 /* Debug */, E10000000000000000000002 /* Release */);
+			buildConfigurations = (
+				E10000000000000000000001 /* Debug */,
+				E10000000000000000000002 /* Release */,
+			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		E10000000000000000000006 /* Build configuration list for PBXNativeTarget "MatchLens" */ = {
 			isa = XCConfigurationList;
-			buildConfigurations = (E10000000000000000000003 /* Debug */, E10000000000000000000004 /* Release */);
+			buildConfigurations = (
+				E10000000000000000000003 /* Debug */,
+				E10000000000000000000004 /* Release */,
+			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
