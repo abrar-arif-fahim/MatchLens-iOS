@@ -1,4 +1,7 @@
-// DRAFT: not emulator-verified or deployed. Review before production use.
+// MatchLens client rules. Review before publishing; this file is not auto-deployed.
+// Private profiles: users/{Auth UID}; email/password stay in Firebase Auth.
+// Settings: users/{uid}/settings/preferences. Saved items: favorites and watchlist.
+// Catalog documents are readable by signed-in users, never client-writable.
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -12,13 +15,13 @@ service cloud.firestore {
       return request.query.limit != null && request.query.limit > 0 && request.query.limit <= 51;
     }
     function wikidataId(value) {
-      return value is string && value.matches('^wikidata_Q[1-9][0-9]*$');
+      return value is string && value.size() <= 200 && value.matches('^wikidata_Q[1-9][0-9]*$');
     }
     function matchId(value) {
-      return value is string && value.matches('^(demo|match)_[a-z0-9]+(_[a-z0-9]+)*$');
+      return value is string && value.size() <= 200 && value.matches('^(demo|match)_[a-z0-9]+(_[a-z0-9]+)*$');
     }
     function highlightId(value) {
-      return value is string
+      return value is string && value.size() <= 200
         && value.matches('^(demo_)?highlight_[a-z0-9]+(_[a-z0-9]+)*__[a-z0-9]+(_[a-z0-9]+)*$');
     }
     function metadataOnlyHighlight(data) {
@@ -39,7 +42,7 @@ service cloud.firestore {
     function profileValid(data, uid) {
       return data.keys().hasAll(['uid', 'displayName', 'schemaVersion', 'createdAt', 'updatedAt'])
         && data.keys().hasOnly(['uid', 'displayName', 'schemaVersion', 'createdAt', 'updatedAt'])
-        && data.uid == uid
+        && data.uid is string && data.uid == uid
         && data.schemaVersion is int && data.schemaVersion == 1
         && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
         && data.displayName.matches('^\\S(.*\\S)?$')
@@ -54,7 +57,7 @@ service cloud.firestore {
                                'highlightNotifications', 'appearance', 'updatedAt'])
         && data.schemaVersion is int && data.schemaVersion == 1
         && data.scoreNotifications is bool && data.highlightNotifications is bool
-        && data.appearance in ['system', 'dark', 'light']
+        && data.appearance is string && data.appearance in ['system', 'dark', 'light']
         && data.updatedAt is timestamp
         && (data.favoriteTeamId == null || (wikidataId(data.favoriteTeamId)
                 && exists(/databases/$(database)/documents/teams/$(data.favoriteTeamId))));
@@ -63,9 +66,10 @@ service cloud.firestore {
       return data.keys().hasAll(['targetType', 'targetId', 'schemaVersion', 'createdAt'])
         && data.keys().hasOnly(['targetType', 'targetId', 'schemaVersion', 'createdAt'])
         && data.targetType is string && data.targetId is string
+        && data.targetType in ['team', 'player', 'match', 'highlight']
         && id == data.targetType + '_' + data.targetId
         && data.schemaVersion is int && data.schemaVersion == 1
-        && data.createdAt == request.time
+        && data.createdAt is timestamp && data.createdAt == request.time
         && publicTarget(data.targetType, data.targetId);
     }
     function watchValid(data, id) {
@@ -73,7 +77,7 @@ service cloud.firestore {
         && data.keys().hasOnly(['matchId', 'schemaVersion', 'createdAt'])
         && data.matchId == id && matchId(id)
         && data.schemaVersion is int && data.schemaVersion == 1
-        && data.createdAt == request.time
+        && data.createdAt is timestamp && data.createdAt == request.time
         && exists(/databases/$(database)/documents/matches/$(id));
     }
 
@@ -111,6 +115,8 @@ service cloud.firestore {
     }
 
     match /users/{uid} {
+      // Authorize using the path UID, even when the profile does not exist yet.
+      // Login checks for a missing profile before offering explicit profile recovery.
       allow get: if owns(uid);
       allow list, delete: if false;
       allow create: if owns(uid) && profileValid(request.resource.data, uid)

@@ -104,10 +104,90 @@ no new permission expansion is necessary:
 - Highlight reads require unconfirmed rights and null media references. The client
   requests those same filters and never enables actual media playback.
 
-**These rules remain a draft.** The Firebase emulator assertions were not run here.
-Follow the optional loopback-only commands in
-[the backend integration contract](IOS_BACKEND_INTEGRATION.md#draft-firebase-rules-and-tests).
-Review the index file too. No deploy command was executed.
+**Local rules verification, 30 November 2026:** all **24 emulator tests passed**
+against the loopback-only `demo-matchlens` project. This supersedes the earlier
+unverified-rule status below. The rules are still a prototype for review and have
+not been deployed. Review the index file too; the emulator does not establish
+that production composite indexes exist.
+
+The reported published `allow read, write: if false` policy blocks the initial
+`users/{Firebase Auth UID}` read and the subsequent
+`users/{uid}/settings/preferences` read. Authentication succeeding does not create
+a Firestore profile or bypass rules. The local rules already contained owner
+access; the published policy must be replaced manually with the complete reviewed
+`Firebase/firestore.rules` file. Keep its final deny-all fallback: specific allowed
+paths still work, while unrecognized paths stay closed.
+
+Missing own-profile and own-settings reads must be permitted. The native client
+uses a missing profile to offer explicit profile recovery, and missing preferences
+to show defaults. Profile creation is an explicit transaction using `uid`,
+`displayName`, `schemaVersion=1` and server `createdAt`/`updatedAt` timestamps.
+Only `displayName` and server `updatedAt` can subsequently change. Do not add email,
+password or roles to these documents, and do not repeat Firebase registration to
+recover a missing profile.
+
+### Repeating the local security tests
+
+Node and a JDK 21+ must be available; select the JDK with JAVA_HOME/PATH if the
+default `java` is older. The tested developer-tool versions were Firebase JS
+13.4.0, rules-unit-testing 6.0.0 and Firebase CLI 15.37.0, with emulator 1.22.0.
+These tools are used only for tests and are not iOS dependencies.
+
+~~~powershell
+Set-Location Firebase
+npm.cmd install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund firebase@13.4.0 @firebase/rules-unit-testing@6.0.0 firebase-tools@15.37.0
+npx.cmd --no-install firebase emulators:exec --config firebase.emulator.json --only firestore --project demo-matchlens "node --test tests/firestore.rules.test.mjs"
+Set-Location ..
+~~~
+
+No Firebase login, production project, private credentials or deployment is needed.
+Tests reject non-loopback endpoints and seed only fictional emulator documents.
+Avoid verbose/debug logging and never share raw CLI logs: the CLI can include
+environment details. Generated tools/logs are ignored by Git. The verification
+run removed credential environment variables from its child process, and its
+local diagnostic logs were removed afterward.
+
+### Access paths and audit outcomes
+
+| Exact path | Permitted client access |
+| --- | --- |
+| `users/{uid}` | Owner get/create; validated display-name update; no list/delete |
+| `users/{uid}/settings/preferences` | Owner get/create/update with exact fields; no list/delete |
+| `users/{uid}/favorites/{targetType}_{targetId}` | Owner get/bounded list/create/delete; no update |
+| `users/{uid}/watchlist/{matchId}` | Owner get/bounded list/create/delete; no update |
+| `players/{id}`, `teams/{id}`, `competitions/{id}`, `matches/{id}`, `matchEvents/{id}` | Authenticated get/bounded list; no client writes |
+| `highlights/{id}` | Authenticated metadata-only get/bounded list with matching rights/media filters; no client writes |
+| All other paths and descendants | Denied |
+
+Audit outcomes: unauthenticated queries and cross-user reads/writes were denied;
+UID spoofing, role/extra-field injection, immutable timestamp edits, invalid types,
+oversized names and missing required fields were denied on create/update. Saved
+entries require canonical IDs and existing targets; they cannot be edited or used
+to write catalog data. Stale targets can still be removed by their owner. Bounded
+queries match the native 20+1 pagination, feeds, event and highlight queries.
+Profile/settings transactions and missing-document recovery passed.
+
+Private subcollections deliberately do not require an existing parent profile:
+they remain scoped to the authenticated path UID during profile recovery. There
+are no client counters, privileged roles or catalog state transitions to mutate.
+Schema version is restricted to integer 1. Unknown paths and collection-group
+enumeration are denied. String fields are bounded directly, by a fixed enum, or
+by equality with the trusted Auth UID. No authorization bypass was found in the
+tested local rule scope. Catalog contents and production deployment remain outside
+this assessment; full documents must be audited separately as explained below.
+
+Scoped rule assessment (not a production security guarantee):
+
+~~~json
+{"score":5,"summary":"Owner isolation and schema/query checks passed locally; production data and deployed behavior remain unverified.","findings":[]}
+~~~
+
+Executed alongside the rules tests: **311 backend tests OK**, all **19 app Swift
+files parsed**, and Foundation executables passed **105 client-model assertions,
+63 project assertions, 23 authentication cases and 23 replay assertions**. No
+native Xcode build was possible on Windows. No rules/indexes were deployed and no
+production records or Swift files were changed. After manually publishing, use
+the existing profile retry/recovery action; verify real-device behavior separately.
 
 Rules do not redact fields: audit existing public documents for private/provider
 extras before exposing them to a client. The app constructs only the allowed DTOs,
