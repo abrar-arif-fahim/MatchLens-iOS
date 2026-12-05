@@ -12,6 +12,7 @@ struct HomeView: View {
                             Text("FOOTBALL / DISCOVER").font(.system(size: 12)).foregroundStyle(MatchLensStyle.secondary)
                             Text("MatchLens").font(.system(size: 32, weight: .bold)).accessibilityAddTraits(.isHeader)
                             Text("Every moment matters.").font(.system(size: 15)).foregroundStyle(MatchLensStyle.secondary)
+                            Text("Men's Big Five leagues · World Cup history").font(.caption).foregroundStyle(MatchLensStyle.secondary)
                         }
                         if app.matchesLoading { ProgressView("Loading matches…").tint(.white) }
                         if let error = app.matchesError {

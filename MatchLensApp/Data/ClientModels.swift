@@ -227,6 +227,61 @@ struct CompetitionBindings {
         }
     }
 }
+
+// App scope is separate from the reviewed ID registry: excluded mappings stay intact.
+// These provider references are selection candidates, never new internal IDs.
+enum FootballCompetition: String, CaseIterable, Identifiable, Sendable {
+    case premierLeague = "39", laLiga = "140", bundesliga = "78"
+    case serieA = "135", ligue1 = "61", worldCup = "1"
+    var id: String { rawValue }
+    var title: String {
+        switch self {
+        case .premierLeague: return "Premier League"
+        case .laLiga: return "La Liga"
+        case .bundesliga: return "Bundesliga"
+        case .serieA: return "Serie A"
+        case .ligue1: return "Ligue 1"
+        case .worldCup: return "FIFA Men's World Cup"
+        }
+    }
+    var country: String? {
+        switch self {
+        case .premierLeague: return "England"
+        case .laLiga: return "Spain"
+        case .bundesliga: return "Germany"
+        case .serieA: return "Italy"
+        case .ligue1: return "France"
+        case .worldCup: return nil
+        }
+    }
+    var seasons: [String] { self == .worldCup ? ["2022", "2026"] : ["2026"] }
+    var teamKind: String { self == .worldCup ? "national" : "club" }
+    func accepts(_ competition: CompetitionRecord) -> Bool {
+        guard !competition.isDemo, competition.country == country,
+              competition.kind == (self == .worldCup ? "internationalTournament" : "domesticLeague") else { return false }
+        // A reviewed registry does the identity work; additionally reject obvious
+        // mismatched labels rather than treating an external number as gender proof.
+        let label = ClientPresentation.normalized(competition.name)
+        let names = self == .worldCup ? ["world cup", "fifa world cup", "fifa men's world cup"] : [ClientPresentation.normalized(title)]
+        return names.contains(label) && (self != .worldCup || competition.region == "World")
+    }
+}
+enum FootballScope {
+    static func available(_ selection: FootballCompetition, catalog: CompetitionBindings) -> Bool {
+        guard let id = catalog.providerIDs[selection.rawValue], let competition = catalog.competitions[id] else { return false }
+        return selection.accepts(competition)
+    }
+    static func includes(_ match: MatchRecord, catalog: CompetitionBindings,
+                         selection: FootballCompetition? = nil, season: String? = nil) -> Bool {
+        guard !match.isDemo, match.source == "API-Football", let providerID = match.sourceCompetitionId,
+              let candidate = FootballCompetition(rawValue: providerID), selection == nil || candidate == selection,
+              candidate.seasons.contains(match.season), season == nil || match.season == season,
+              available(candidate, catalog: catalog), catalog.providerIDs[providerID] == match.competitionId else { return false }
+        // Both selected World Cup editions are historical. Never label their
+        // provider records as a current live/upcoming feed in this initial scope.
+        return candidate != .worldCup || !["live", "scheduled"].contains(match.status)
+    }
+}
 struct ScorePair: Equatable, Sendable {
     let home: Int?, away: Int?
     var text: String { home.flatMap { h in away.map { "\(h)–\($0)" } } ?? "— : —" }
@@ -332,7 +387,9 @@ struct EventRecord: Identifiable, Sendable {
         try f.require(["eventId", "matchId", "teamId", "playerId", "eventType", "matchMinute", "addedTime", "label", "isDemo", "source"], exact: true)
         self.id = id; matchId = try f.text("matchId"); kind = try f.text("eventType"); label = try f.text("label")
         guard try f.text("eventId") == id, matchId == parent.id, ClientID.child(id, matchID: parent.id, kind: "event"),
-              try f.flag("isDemo") == parent.isDemo, try f.text("source") == (parent.isDemo ? "demo" : "manual"),
+              try f.flag("isDemo") == parent.isDemo,
+              (try f.text("source") == (parent.isDemo ? "demo" : "manual") ||
+               (!parent.isDemo && parent.source == "API-Football" && (try f.text("source")) == "API-Football")),
               ["goal", "yellowCard", "redCard", "save", "substitution", "other"].contains(kind),
               ["live", "finished"].contains(parent.status) else { throw ClientError.invalidData("event identity") }
         teamId = try f.nullableText("teamId"); playerId = try f.nullableText("playerId")

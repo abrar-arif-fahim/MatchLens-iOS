@@ -92,6 +92,63 @@ struct ClientModelTests {
         let syntheticRealContract = try MatchRecord(id: "match_api_football_fixture_900001", data: real)
         try catalog.validate(syntheticRealContract, competition: catalog.competitions["competition_la_liga"]!)
         expect(syntheticRealContract.sourceMatchId == "900001", "Synthetic real-source branch preserves provider ID")
+        // These are fictional in-memory contracts, not actual football results or new mappings.
+        expect(FootballCompetition.allCases.count == 6, "Active scope has exactly six competition candidates")
+        expect(FootballScope.available(.laLiga, catalog: catalog), "Existing reviewed league mapping is reusable")
+        expect(!FootballScope.available(.premierLeague, catalog: catalog), "Unreviewed mappings are not invented")
+        expect(catalog.providerIDs["143"] != nil && catalog.providerIDs["667"] != nil && catalog.providerIDs["556"] != nil,
+               "Excluded competition mappings are retained for existing saved data")
+        var activeRow = real; activeRow["season"] = "2026"
+        let activeMatch = try MatchRecord(id: "match_api_football_fixture_900001", data: activeRow)
+        expect(FootballScope.includes(activeMatch, catalog: catalog), "Reviewed selected league and requested season enter the feed")
+        expect(!FootballScope.includes(activeMatch, catalog: catalog, selection: .premierLeague), "Competition selector does not mix leagues")
+        expect(!FootballScope.includes(activeMatch, catalog: catalog, season: "2022"), "Selected season is independent of kickoff date")
+        var oldEdition = activeRow; oldEdition["season"] = "2024"
+        try expect(!FootballScope.includes(MatchRecord(id: activeMatch.id, data: oldEdition), catalog: catalog), "Domestic editions outside initial 2026 scope are excluded")
+        for providerID in ["143", "667", "556", "2", "32", "900001"] {
+            var excluded = activeRow; excluded["sourceCompetitionId"] = providerID
+            try expect(!FootballScope.includes(MatchRecord(id: activeMatch.id, data: excluded), catalog: catalog),
+                       "Cups, friendlies, qualifiers and unknown provider namespaces stay out")
+        }
+        expect(FootballCompetition.worldCup.teamKind == "national" && FootballCompetition.laLiga.teamKind == "club",
+               "National tournament and club selection remain distinct")
+        var worldCatalog = rawCatalog
+        var competitionRows = worldCatalog["competitions"] as! [[String: Any]]
+        competitionRows.append(["competitionId": "competition_fictional_world_cup_contract", "name": "FIFA World Cup",
+                                "competitionType": "internationalTournament", "country": NSNull(), "region": "World",
+                                "isDemo": false, "source": "manual"])
+        var worldMappings = worldCatalog["providerMappings"] as! [[String: Any]]
+        worldMappings.append(["provider": "API-Football", "providerCompetitionId": "1",
+                              "competitionId": "competition_fictional_world_cup_contract", "status": "verified",
+                              "verificationEvidence": "Fictional local rule test only; never saved as a real mapping.",
+                              "verifiedAt": "2026-01-01T00:00:00Z"])
+        worldCatalog["competitions"] = competitionRows; worldCatalog["providerMappings"] = worldMappings
+        let worldBindings = try CompetitionBindings(data: worldCatalog)
+        var worldRow = activeRow
+        worldRow["sourceCompetitionId"] = "1"; worldRow["competitionId"] = "competition_fictional_world_cup_contract"
+        for season in ["2022", "2026"] {
+            worldRow["season"] = season
+            try expect(FootballScope.includes(MatchRecord(id: activeMatch.id, data: worldRow), catalog: worldBindings), "Selected World Cup editions are historical national-team browsing")
+        }
+        worldRow["season"] = "2030"
+        try expect(!FootballScope.includes(MatchRecord(id: activeMatch.id, data: worldRow), catalog: worldBindings), "Unknown World Cup edition is not invented")
+        worldRow["season"] = "2026"; worldRow["status"] = "live"; worldRow["finishType"] = NSNull()
+        try expect(!FootballScope.includes(MatchRecord(id: activeMatch.id, data: worldRow), catalog: worldBindings), "Historical World Cup is never shown as live")
+        var wrongGender = competitionRows[0]; wrongGender["name"] = "La Liga Women"
+        try expect(!FootballCompetition.laLiga.accepts(CompetitionRecord(id: wrongGender["competitionId"] as! String, data: wrongGender)), "Obvious women's-competition mismatch is rejected")
+        var wrongCountry = competitionRows[0]; wrongCountry["country"] = "France"
+        try expect(!FootballCompetition.laLiga.accepts(CompetitionRecord(id: wrongCountry["competitionId"] as! String, data: wrongCountry)), "Scope checks country as well as provider number")
+        let providerEventID = "event_api_football_fixture_900001__goal_1"
+        let providerEvent: [String: Any] = ["eventId": providerEventID, "matchId": activeMatch.id,
+            "teamId": activeMatch.homeTeamId, "playerId": NSNull(), "eventType": "goal", "matchMinute": 20,
+            "addedTime": NSNull(), "label": "Fictional provider event", "isDemo": false, "source": "API-Football"]
+        try expect(try EventRecord(id: providerEventID, data: providerEvent, parent: activeMatch).kind == "goal",
+                   "In-memory provider events preserve source when parent uses the same provider")
+        var manualParentRow = activeRow; manualParentRow["source"] = "manual"
+        let manualParent = try MatchRecord(id: activeMatch.id, data: manualParentRow)
+        rejects("Provider events require a matching provider parent") {
+            _ = try EventRecord(id: providerEventID, data: providerEvent, parent: manualParent)
+        }
         rejects("Do not invent a provider mapping") {
             var unknown = real; unknown["sourceCompetitionId"] = "900002"
             try catalog.validate(MatchRecord(id: "match_api_football_fixture_900001", data: unknown),

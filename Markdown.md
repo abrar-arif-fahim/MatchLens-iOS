@@ -1099,3 +1099,32 @@ Firestore writes remain pending. This source batch must not be reported as a
 completed native build or end-to-end Firebase integration.
 
 See [Native Firebase setup and manual tests](Docs/NATIVE_FIREBASE_SETUP.md).
+
+## Men's football data pipeline — 5 December 2026
+
+The owner's current scope is five men's senior domestic leagues (Premier League,
+La Liga, Bundesliga, Serie A, Ligue 1; provider season 2026) plus historical men's
+World Cup editions 2022 and 2026. Other mappings are preserved but excluded from
+the active feed. This supersedes older broader competition/feed assumptions.
+
+Integrated source now includes quota-aware provider access, scoped bulk identity
+discovery, acknowledged resumable pages, reviewed CC0 mapping/sync plans, an
+explicitly confirmed generic identity importer, fixture/event/detail/standings
+services and a disabled scheduled-refresh adapter. Home/Library gain scoped
+competition/edition selection using the existing Firebase client architecture.
+
+Exactly six owner-approved competition inspection requests returned HTTP 200 and
+matching identity attributes. All seven requested season entries were listed;
+listing does not establish subscription access. Men's senior classification needs
+separate reviewed evidence. No new teams, players or fixtures were fetched or
+imported; no provider dataset was saved. No Firebase production operation,
+deployment, scheduler activation or push was performed.
+
+Status remains **PARTIALLY COMPLETE**: broad real rosters, reviewed new competition
+mappings, rights approval, a durable shared quota ledger, approved data delivery
+and actual cloud/native end-to-end testing remain pending. The scheduler is not
+autonomous or deployed. Source validation passed 414 backend tests, 24 emulator
+tests, 19 Swift parses, and the available Foundation test programs. Xcode is
+unavailable on Windows; no iOS build success is claimed.
+
+See [the integrated pipeline, commands and remaining boundaries](Docs/FOOTBALL_DATA_PIPELINE.md).

@@ -17,6 +17,9 @@ final class FirebaseRepository {
     func checkSession() throws {
         guard auth.currentUser?.uid == uid else { throw ClientError.signedOut }
     }
+    func competitionAvailable(_ selection: FootballCompetition) -> Bool {
+        FootballScope.available(selection, catalog: catalog)
+    }
     nonisolated static func fields(_ data: [String: Any]) -> [String: Any] {
         data.mapValues { value in
             if let value = value as? Timestamp { return StoreStamp(seconds: value.seconds, nanoseconds: value.nanoseconds) }
@@ -103,6 +106,9 @@ final class FirebaseRepository {
             do {
                 let record = try MatchRecord(id: row.documentID, data: Self.fields(row.data()))
                 guard !record.isDemo else { throw ClientError.invalidData("real-match feed") }
+                // Filter before joins, without inventing internal competition mappings.
+                // Pagination still advances over excluded rows in this bounded page.
+                guard FootballScope.includes(record, catalog: catalog) else { continue }
                 cards.append(try await card(record))
             } catch ClientError.invalidData { issues += 1 }
               catch ClientError.missingRecord { issues += 1 }

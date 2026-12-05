@@ -62,7 +62,13 @@ def validate_event(event, match, players):
     if event["matchId"] != match["matchId"]:
         raise ValidationError("The event references a different match.")
     validate_related_id(event["eventId"], event["matchId"], "event")
-    validate_curated_provenance(event, match)
+    # Provider events use the same relationships, but retain their real source.
+    # This permits validation, not publication or storage without permission.
+    if event["source"] == "API-Football":
+        if event["isDemo"] is not False or match["isDemo"] is not False or match["source"] != "API-Football":
+            raise ValidationError("Provider events require a real-source API-Football parent.")
+    else:
+        validate_curated_provenance(event, match)
     kind = event["eventType"]
     if not isinstance(kind, str) or kind not in EVENT_TYPES:
         raise ValidationError("Unsupported match event type; manual review is required.")

@@ -271,6 +271,7 @@ final class AppStore: ObservableObject {
         } catch { if isCurrent(key) { matchesError = FirebaseSetup.safeMessage(error) } }
     }
     func loadSaved(watchlist: Bool, reset: Bool = false, more: Bool = false) async {
+        // Saved records remain accessible even when outside the active feed scope.
         let loaded = watchlist ? loadedWatchlist : loadedFavorites
         let cursor = watchlist ? watchlistCursor : favoritesCursor
         guard let repository else { return }
@@ -303,5 +304,8 @@ final class AppStore: ObservableObject {
                 else { favoritesError = FirebaseSetup.safeMessage(error) }
             }
         }
+    }
+    func competitionAvailable(_ selection: FootballCompetition) -> Bool {
+        repository?.competitionAvailable(selection) ?? false
     }
 }
