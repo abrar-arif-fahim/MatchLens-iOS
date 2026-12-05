@@ -18,9 +18,10 @@ struct MatchDetailView: View {
                         if card.match.isDemo { DataNotice(title: "FICTIONAL DEMONSTRATION", message: "This is not a real match result.") }
                         Text(card.title).font(.title.bold())
                         Text(card.match.finalScore.text).font(.system(size: 36, weight: .bold)).monospacedDigit()
-                        Text(card.match.status.capitalized + " • " + card.competition.name + " • " + card.match.season)
+                        Text(ClientPresentation.matchStatus(card.match) + " • " + card.competition.name + " • " + card.match.season)
                             .foregroundStyle(MatchLensStyle.secondary)
                         Text(ClientPresentation.utc(card.match.kickoff))
+                        MatchUpdateSummary(match: card.match)
                         if let finish = card.match.finishType {
                             DataNotice(title: ["regularTime": "Regular-time result", "extraTime": "After extra time", "penalties": "Penalty shootout"][finish] ?? "Finished",
                                 message: "Regular time: \(card.match.regularTime.text)\nExtra-time period: \(card.match.extraTime.text)\nShootout: \(card.match.penalties.text)")

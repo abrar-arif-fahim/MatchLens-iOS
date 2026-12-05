@@ -54,7 +54,8 @@ struct HomeView: View {
             VStack(alignment: .leading, spacing: 16) {
                 Text("FEATURED MATCH").font(.system(size: 11, weight: .bold)).foregroundStyle(MatchLensStyle.lime)
                 Text(card.title).font(.system(size: 26, weight: .bold)).foregroundStyle(.white)
-                Text(card.match.finalScore.text + " • " + card.match.status.capitalized).foregroundStyle(.white.opacity(0.8))
+                Text(card.match.finalScore.text + " • " + ClientPresentation.matchStatus(card.match)).foregroundStyle(.white.opacity(0.8))
+                MatchUpdateSummary(match: card.match)
                 Text(ClientPresentation.utc(card.match.kickoff)).font(.caption).foregroundStyle(.white.opacity(0.8))
                 NavigationLink("MATCH DETAILS") { MatchDetailView(matchID: card.id) }
                     .font(.system(size: 11, weight: .bold)).buttonStyle(.borderedProminent)

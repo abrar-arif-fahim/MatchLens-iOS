@@ -1,8 +1,9 @@
 """Disabled-by-default scheduler adapter. Importing it never starts a job.
 
-A Cloud Run Job or other authenticated scheduler may call run_scheduled_refresh
-only after the deployment owner supplies rights approval, a durable exclusive
-quota ledger and an approved data-delivery callback. No cloud dependency needed.
+The zero-cost Actions runner lives in run_free_football_sync.py. This reusable
+adapter remains available for explicitly approved local integrations after the
+owner supplies rights approval, a durable exclusive quota ledger and an approved
+data-delivery callback. No cloud resource or billing activation is supported here.
 """
 
 import copy

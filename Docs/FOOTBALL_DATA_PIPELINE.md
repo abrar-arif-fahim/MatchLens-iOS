@@ -1,5 +1,9 @@
 # Men's Big Five and World Cup pipeline
 
+The next free-only batch supersedes the earlier cloud-deployment suggestion.
+See [zero-cost deployment, verified access restrictions and catalog previews](ZERO_COST_DEPLOYMENT.md).
+The read-only Actions workflow remains inactive and provider delivery disabled.
+
 Status on 5 December 2026: **PARTIALLY COMPLETE**. Integrated source and offline
 workflows exist; broad real rosters, approved feed delivery and an autonomous
 cloud deployment have not been demonstrated. Passing tests do not establish

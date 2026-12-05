@@ -1128,3 +1128,35 @@ tests, 19 Swift parses, and the available Foundation test programs. Xcode is
 unavailable on Windows; no iOS build success is claimed.
 
 See [the integrated pipeline, commands and remaining boundaries](Docs/FOOTBALL_DATA_PIPELINE.md).
+
+## Free-only deployment and CC0 catalog — 5 December 2026
+
+The owner requires zero-cost services only: keep Firebase Spark, no paid API plan,
+Cloud Functions/Scheduler, billing account, trials or paid hosting. The earlier
+optional Cloud Run proposal is superseded by an inactive GitHub Actions workflow.
+
+The current Free subscription was verified (100/day); current-season fixture
+access was restricted. Verification stopped after 3/10 allowed HTTP attempts,
+without fallback or upgrade. Persistent quota defaults to 60/day and reserves
+manual headroom using provider headers. The access halt survives restart/day
+changes. No further provider calls or dataset storage occurred.
+
+Wikidata CC0 identity validation succeeded for Arsenal F.C. (Q9617) and Bukayo Saka
+(Q59306386). Local previews are under ignored .build/, with relationship/season
+claims separately marked REVIEW REQUIRED. Neither record was imported, and full
+Big Five/World Cup catalogs are not complete. The existing confirmed importers
+remain explicitly opt-in.
+
+GitHub API checks verified the public repository, enabled Actions and no Actions
+usage rows in the December response. Budget settings were not verifiable (404).
+Firebase actual plan/usage could not be inspected because local ADC was absent.
+No configuration was changed remotely. The workflow has manual dispatch, inactive
+cron, kill switches, public-standard-runner guards and CAS-protected quota state;
+it was not pushed, activated or run. Provider delivery remains disabled.
+
+Swift now displays unknown/stale update states and provider-reported status using
+optional server freshness metadata, never kickoff/fetch time as a fake sync time.
+461 backend tests, 24 emulator tests, 19 Swift parses and available Foundation
+checks passed. Native Xcode compilation and real scheduled execution remain
+pending. Overall status is PARTIALLY COMPLETE; live delivery is BLOCKED by access,
+rights and deployment review. See [the free-only handoff](Docs/ZERO_COST_DEPLOYMENT.md).

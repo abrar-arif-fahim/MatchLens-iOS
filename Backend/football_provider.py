@@ -17,7 +17,7 @@ from api_football_players import NoRedirects, read_api_key
 from validate_match_schema import reject_duplicate_fields
 
 
-ENDPOINTS = {"/leagues", "/teams", "/players", "/fixtures", "/fixtures/events",
+ENDPOINTS = {"/status", "/leagues", "/teams", "/players", "/fixtures", "/fixtures/events",
              "/fixtures/lineups", "/fixtures/statistics", "/standings"}
 MAX_RESPONSE_BYTES = 8 * 1024 * 1024
 
@@ -32,6 +32,24 @@ class ProviderError(ValueError):
 
 class QuotaExceeded(ProviderError):
     pass
+
+
+def free_subscription_summary(data):
+    """Only subscription/quota fields; account identity is never returned."""
+    if not isinstance(data, dict) or data.get("errors") not in ({}, []):
+        raise ProviderError("Subscription status was unavailable; free-only verification stopped.")
+    response = data.get("response")
+    subscription = response.get("subscription") if isinstance(response, dict) else None
+    counters = response.get("requests") if isinstance(response, dict) else None
+    if not isinstance(subscription, dict) or not isinstance(counters, dict):
+        raise ProviderError("Subscription status is incomplete; free-only verification stopped.")
+    if (not isinstance(subscription.get("plan"), str) or subscription["plan"].strip().casefold() != "free"
+            or subscription.get("active") is not True):
+        raise ProviderError("An active Free subscription was not confirmed; no football endpoint was requested.")
+    used, limit = counters.get("current"), counters.get("limit_day")
+    if type(used) is not int or used < 0 or type(limit) is not int or limit <= 0 or used > limit:
+        raise ProviderError("Subscription quota counters are incomplete or inconsistent.")
+    return {"plan": "Free", "active": True, "requestsUsed": used, "dailyLimit": limit}
 
 
 def utc_now():
@@ -101,7 +119,14 @@ class QuotaBudget:
         ):
             value = headers.get(header)
             if value is not None and value.isascii() and value.isdigit():
-                number = min(int(value), limit)
+                available = int(value)
+                if attribute == "provider_daily_remaining":
+                    account_limit = headers.get("x-ratelimit-requests-limit")
+                    if account_limit is not None and account_limit.isascii() and account_limit.isdigit():
+                        # Keep the difference (e.g. 100-60=40) for other/manual
+                        # consumers. Remaining reflects their calls as well.
+                        available = max(0, available - max(0, int(account_limit) - self.daily_limit))
+                number = min(available, limit)
                 current = getattr(self, attribute)
                 setattr(self, attribute, number if current is None else min(current, number))
                 if attribute == "provider_minute_remaining":
@@ -212,6 +237,8 @@ class ApiFootballClient:
     def get(self, endpoint, params):
         if not isinstance(endpoint, str) or endpoint not in ENDPOINTS or not isinstance(params, dict) or len(params) > 12:
             raise ProviderError("Only the reviewed football endpoints and bounded parameter objects are allowed.")
+        if endpoint == "/status" and params:
+            raise ProviderError("Subscription inspection takes no parameters.")
         for key, value in params.items():
             if (not isinstance(key, str) or not key or len(key) > 32
                     or any(word in key.lower() for word in ("key", "token", "auth", "password"))
@@ -245,7 +272,7 @@ class ApiFootballClient:
                 if len(body) > MAX_RESPONSE_BYTES:
                     raise ProviderError("Provider response exceeded the safe in-memory size limit.")
                 data = json.loads(body, object_pairs_hook=reject_duplicate_fields)
-            return validate_envelope(data, expected_page=page)
+            return free_subscription_summary(data) if endpoint == "/status" else validate_envelope(data, expected_page=page)
         except HTTPError as error:
             self.last_http_status = error.code
             self.budget.observe(error.headers, self.clock())

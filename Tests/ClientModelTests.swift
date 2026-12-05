@@ -86,6 +86,34 @@ struct ClientModelTests {
         }
         var missing = prototype; missing.removeValue(forKey: "homeScore")
         rejects("Missing score is distinct from explicit null") { _ = try MatchRecord(id: id, data: missing) }
+        // Optional sync metadata never falls back to kickoff or a client fetch.
+        let freshnessNow = try DocumentFields.date("2026-12-05T12:00:00Z", format: "yyyy-MM-dd'T'HH:mm:ss'Z'")
+        let unknownFreshness = ClientFreshness(value: nil)
+        expect(unknownFreshness.state(now: freshnessNow) == .unavailable, "Missing last sync remains unknown")
+        expect(ClientFreshness(value: NSNull()).state(now: freshnessNow) == .unavailable, "Explicit null last sync remains unknown")
+        let recentFreshness = ClientFreshness(value: "2026-12-05T11:40:00Z")
+        expect(recentFreshness.state(now: freshnessNow) == .fresh, "Recent successful sync is recognized")
+        expect(recentFreshness.state(now: freshnessNow.addingTimeInterval(11 * 60)) == .stale, "Stored status ages into stale data without another request")
+        expect(ClientFreshness(value: "2026-12-05T11:30:00Z").state(now: freshnessNow) == .fresh, "Thirty-minute threshold is explicit")
+        expect(ClientFreshness(value: "2026-12-05T11:29:59Z").state(now: freshnessNow) == .stale, "Past the threshold is stale")
+        expect(ClientFreshness(value: "2026-12-05T12:04:59Z").state(now: freshnessNow) == .fresh, "Small client clock skew is tolerated")
+        expect(ClientFreshness(value: "2026-12-05T12:05:01Z").state(now: freshnessNow) == .unconfirmed, "Larger future timestamps are not claimed successful")
+        expect(recentFreshness.state(now: freshnessNow, staleAfter: 0) == .unavailable, "Invalid freshness thresholds fail closed")
+        for value: Any in ["2026-02-30T12:00:00Z", "2026-12-05T12:00:00+00:00", "2026-12-05", 1, true,
+                            StoreStamp(seconds: 0, nanoseconds: -1), StoreStamp(seconds: Int64.max, nanoseconds: 0)] {
+            let invalid = ClientFreshness(value: value)
+            expect(invalid.invalidMetadata && invalid.state(now: freshnessNow) == .unavailable, "Invalid refresh metadata cannot imply live freshness")
+        }
+        let projectedSync = StoreStamp(seconds: Int64(freshnessNow.timeIntervalSince1970) - 60, nanoseconds: 123)
+        expect(ClientFreshness(value: projectedSync).state(now: freshnessNow) == .fresh, "Native timestamp projection is accepted without rounding it to a kickoff")
+        let originalNoSync = try MatchRecord(id: id, data: prototype)
+        expect(originalNoSync.freshness.lastSyncedAt == nil, "Kickoff does not become last successful sync")
+        var metadataRow = prototype; metadataRow["lastSyncedAtUtc"] = "2026-12-05T11:40:00Z"
+        let demoWithMetadata = try MatchRecord(id: id, data: metadataRow)
+        expect(ClientPresentation.updateTime(demoWithMetadata, now: freshnessNow).contains("Fictional"), "Demo metadata never implies a live update")
+        expect(ClientPresentation.matchStatus(demoWithMetadata).hasPrefix("Fictional"), "Fictional status remains explicitly fictional")
+        metadataRow["lastSyncedAtUtc"] = "invalid optional metadata"
+        try expect(try MatchRecord(id: id, data: metadataRow).freshness.invalidMetadata, "Malformed optional metadata does not hide an otherwise valid match")
         var real = prototype
         real.merge(["matchId": "match_api_football_fixture_900001", "isDemo": false, "source": "API-Football",
                     "sourceMatchId": "900001", "sourceCompetitionId": "140", "competitionId": "competition_la_liga"]) { _, new in new }
@@ -100,6 +128,22 @@ struct ClientModelTests {
                "Excluded competition mappings are retained for existing saved data")
         var activeRow = real; activeRow["season"] = "2026"
         let activeMatch = try MatchRecord(id: "match_api_football_fixture_900001", data: activeRow)
+        var storedLiveRow = activeRow; storedLiveRow["status"] = "live"; storedLiveRow["finishType"] = NSNull()
+        let storedLive = try MatchRecord(id: activeMatch.id, data: storedLiveRow)
+        expect(ClientPresentation.matchStatus(storedLive) == "Provider reported in progress", "A saved provider live status is not a real-time claim")
+        expect(ClientPresentation.updateNotice(storedLive, now: freshnessNow).contains("Refresh unverified"), "Unknown live freshness is explicit")
+        expect(ClientPresentation.updateTime(storedLive, now: freshnessNow).contains("unavailable"), "No fake last update is generated from kickoff")
+        storedLiveRow["lastSyncedAtUtc"] = "2026-12-05T11:00:00Z"
+        let staleLive = try MatchRecord(id: activeMatch.id, data: storedLiveRow)
+        expect(ClientPresentation.updateNotice(staleLive, now: freshnessNow).contains("Stale data"), "Old provider live status is visibly stale")
+        expect(ClientPresentation.updateTime(staleLive, now: freshnessNow).contains("11:00 UTC"), "Known synchronization is displayed in UTC")
+        storedLiveRow["lastSyncedAtUtc"] = "2026-12-05T12:06:00Z"
+        let futureLive = try MatchRecord(id: activeMatch.id, data: storedLiveRow)
+        expect(ClientPresentation.updateTime(futureLive, now: freshnessNow) == "Update time is unconfirmed", "Future update metadata is not called successful")
+        expect(ClientPresentation.updateNotice(futureLive, now: freshnessNow).contains("requires review"), "Future update metadata needs review")
+        storedLiveRow["lastSyncedAtUtc"] = "2026-12-05T11:59:00Z"
+        let recentLive = try MatchRecord(id: activeMatch.id, data: storedLiveRow)
+        expect(ClientPresentation.updateNotice(recentLive, now: freshnessNow).contains("may be delayed"), "Recent metadata does not promise uninterrupted real-time scores")
         expect(FootballScope.includes(activeMatch, catalog: catalog), "Reviewed selected league and requested season enter the feed")
         expect(!FootballScope.includes(activeMatch, catalog: catalog, selection: .premierLeague), "Competition selector does not mix leagues")
         expect(!FootballScope.includes(activeMatch, catalog: catalog, season: "2022"), "Selected season is independent of kickoff date")

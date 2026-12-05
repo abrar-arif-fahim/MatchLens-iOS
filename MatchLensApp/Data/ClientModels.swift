@@ -290,10 +290,40 @@ struct ScorePair: Equatable, Sendable {
         guard (home == nil) == (away == nil) else { throw ClientError.invalidData("paired scores") }
     }
 }
+// Separate optional delivery metadata. Kickoff and a client fetch are never
+// evidence that the football provider refreshed a score successfully.
+struct ClientFreshness: Equatable, Sendable {
+    enum State: Equatable { case unavailable, fresh, stale, unconfirmed }
+    let lastSyncedAt: Date?
+    let invalidMetadata: Bool
+    init(value: Any?) {
+        guard let value, !(value is NSNull) else { lastSyncedAt = nil; invalidMetadata = false; return }
+        if let text = value as? String,
+           ClientID.matches(text, "[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z"),
+           let date = try? DocumentFields.date(text, format: "yyyy-MM-dd'T'HH:mm:ss'Z'") {
+            lastSyncedAt = date; invalidMetadata = false
+        } else if let stamp = value as? StoreStamp, (0..<1_000_000_000).contains(stamp.nanoseconds),
+                  (-62_135_596_800...253_402_300_799).contains(stamp.seconds) {
+            lastSyncedAt = stamp.date; invalidMetadata = false
+        } else {
+            // Invalid optional metadata must not turn a valid football record
+            // into a fake empty result or a claim that the score is current.
+            lastSyncedAt = nil; invalidMetadata = true
+        }
+    }
+    func state(now: Date = Date(), staleAfter: TimeInterval = 30 * 60) -> State {
+        guard let lastSyncedAt, now.timeIntervalSince1970.isFinite,
+              staleAfter.isFinite, staleAfter > 0 else { return .unavailable }
+        let age = now.timeIntervalSince(lastSyncedAt)
+        if age < -5 * 60 { return .unconfirmed } // Modest client clock skew allowed.
+        return age > staleAfter ? .stale : .fresh
+    }
+}
 struct MatchRecord: Identifiable, Equatable, Sendable {
     let id: String, homeTeamId: String, awayTeamId: String, competitionId: String?, season: String
     let status: String, finishType: String?, isDemo: Bool, kickoff: Date?
     let source: String, sourceMatchId: String?, sourceCompetitionId: String?
+    let freshness: ClientFreshness
     let finalScore: ScorePair, regularTime: ScorePair, extraTime: ScorePair, penalties: ScorePair
     static let fields: Set<String> = ["matchId", "homeTeamId", "awayTeamId", "competitionId", "competition",
         "season", "kickoffUtc", "status", "homeScore", "awayScore", "isDemo", "source", "sourceMatchId",
@@ -318,6 +348,7 @@ struct MatchRecord: Identifiable, Equatable, Sendable {
             throw ClientError.invalidData("match status")
         }
         source = try f.text("source"); sourceMatchId = try f.nullableText("sourceMatchId")
+        freshness = ClientFreshness(value: data["lastSyncedAtUtc"])
         sourceCompetitionId = try f.nullableText("sourceCompetitionId")
         if isDemo {
             guard source == "demo", sourceMatchId == nil, sourceCompetitionId == nil else { throw ClientError.invalidData("demo provenance") }
@@ -522,6 +553,28 @@ struct SavedItem: Identifiable, Sendable {
 }
 struct ClientPage<Item> { let items: [Item], nextCursor: String?, issues: Int }
 enum ClientPresentation {
+    static func matchStatus(_ match: MatchRecord) -> String {
+        if match.isDemo { return "Fictional " + match.status }
+        // A stored provider status cannot promise that play is still in progress.
+        return match.status == "live" ? "Provider reported in progress" : match.status.capitalized
+    }
+    static func updateTime(_ match: MatchRecord, now: Date = Date()) -> String {
+        if match.isDemo { return "Fictional test data · No live refresh" }
+        switch match.freshness.state(now: now) {
+        case .unavailable: return "Last successful update: unavailable"
+        case .unconfirmed: return "Update time is unconfirmed"
+        case .fresh, .stale: return "Last successful update: " + utc(match.freshness.lastSyncedAt)
+        }
+    }
+    static func updateNotice(_ match: MatchRecord, now: Date = Date()) -> String {
+        if match.isDemo { return "Not a real football result" }
+        switch match.freshness.state(now: now) {
+        case .unavailable: return match.status == "live" ? "Refresh unverified · Not a current live score" : "Refresh time unavailable"
+        case .unconfirmed: return "Refresh time requires review · Not a current live score"
+        case .stale: return "Stale data · Refresh required"
+        case .fresh: return "Updates may be delayed; not uninterrupted real-time coverage"
+        }
+    }
     static func isRecent(_ match: MatchRecord, now: Date = Date()) -> Bool {
         guard match.status == "finished", let kickoff = match.kickoff else { return false }
         let age = now.timeIntervalSince(kickoff)

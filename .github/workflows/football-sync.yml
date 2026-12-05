@@ -1,0 +1,55 @@
+name: MatchLens free read-only football refresh
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: Type RUN_READ_ONLY after reviewing free-tier, quota and rights setup
+        required: true
+        type: string
+  # Inactive until the owner explicitly approves scheduling:
+  # schedule:
+  #   - cron: '17 */2 * * *'  # At most 12 planned runs/day; timing is not guaranteed.
+
+permissions: {}
+
+concurrency:
+  group: matchlens-football-account-quota
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    # No runner is allocated while disabled or for private repositories.
+    if: >-
+      vars.MATCHLENS_SYNC_ENABLED == 'true' &&
+      vars.MATCHLENS_ZERO_COST_VERIFIED == 'true' &&
+      github.event.repository.private == false &&
+      (github.event_name == 'schedule' ||
+       (github.event_name == 'workflow_dispatch' && inputs.confirmation == 'RUN_READ_ONLY'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # Dedicated quota metadata branch only in application code.
+    steps:
+      - name: Confirm repository is public before checkout or provider access
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq '.private')" = false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install existing pinned backend dependencies without caches
+        run: python -m pip install --no-cache-dir -r Backend/requirements.txt
+      - name: One guarded refresh; no production delivery
+        env:
+          MATCHLENS_SYNC_ENABLED: ${{ vars.MATCHLENS_SYNC_ENABLED }}
+          MATCHLENS_ZERO_COST_VERIFIED: ${{ vars.MATCHLENS_ZERO_COST_VERIFIED }}
+          MATCHLENS_REPOSITORY_PUBLIC: 'true'
+          MATCHLENS_CONFIRM_RUN: ${{ github.event_name == 'schedule' && 'RUN_READ_ONLY' || inputs.confirmation }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -B Backend/run_free_football_sync.py --run

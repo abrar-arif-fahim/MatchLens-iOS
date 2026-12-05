@@ -38,15 +38,29 @@ struct MatchCardRow: View {
                 .clipShape(RoundedRectangle(cornerRadius: 14))
             VStack(alignment: .leading, spacing: 8) {
                 Text(card.title).font(.system(size: 14, weight: .bold))
-                Text(card.match.finalScore.text + " • " + card.match.status.capitalized)
+                Text(card.match.finalScore.text + " • " + ClientPresentation.matchStatus(card.match))
                     .font(.caption).foregroundStyle(MatchLensStyle.secondary)
                 Text(card.competition.name).font(.caption).foregroundStyle(MatchLensStyle.secondary)
+                MatchUpdateSummary(match: card.match)
                 if card.match.isDemo { Text("DEMO — fictional match").font(.caption).foregroundStyle(.orange) }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
         }
         .padding(11).background(MatchLensStyle.card).clipShape(RoundedRectangle(cornerRadius: 22))
         .foregroundStyle(MatchLensStyle.primary).contentShape(RoundedRectangle(cornerRadius: 22))
+    }
+}
+// This timer only updates labels on device. It makes no network requests.
+struct MatchUpdateSummary: View {
+    let match: MatchRecord
+    var body: some View {
+        TimelineView(.periodic(from: .now, by: 60)) { context in
+            VStack(alignment: .leading, spacing: 3) {
+                Text(ClientPresentation.updateTime(match, now: context.date))
+                Text(ClientPresentation.updateNotice(match, now: context.date))
+            }
+            .font(.caption2).foregroundStyle(MatchLensStyle.secondary)
+        }
     }
 }
 struct SaveControls: View {

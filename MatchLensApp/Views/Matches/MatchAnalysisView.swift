@@ -22,7 +22,8 @@ struct MatchAnalysisView: View {
                             Text(detail.card.away.name).frame(maxWidth: .infinity, alignment: .trailing)
                         }.font(.system(size: 13, weight: .bold)).foregroundStyle(MatchLensStyle.secondary)
                         Text(detail.card.match.finalScore.text).font(.system(size: 32, weight: .bold)).monospacedDigit()
-                        Text(detail.card.match.status.capitalized).foregroundStyle(MatchLensStyle.secondary)
+                        Text(ClientPresentation.matchStatus(detail.card.match)).foregroundStyle(MatchLensStyle.secondary)
+                        MatchUpdateSummary(match: detail.card.match)
                     }
                     .padding(20).frame(maxWidth: .infinity).background(MatchLensStyle.card)
                     .clipShape(RoundedRectangle(cornerRadius: 23))
