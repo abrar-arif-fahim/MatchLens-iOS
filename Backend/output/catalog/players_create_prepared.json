@@ -1,0 +1,139 @@
+{
+  "players": [
+    {
+      "documentId": "wikidata_Q113704154",
+      "wikidataId": "Q113704154",
+      "name": "Lamine Yamal",
+      "dateOfBirth": "2007-07-13",
+      "nationality": "Equatorial Guinea; Morocco; Spain",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q133903",
+      "wikidataId": "Q133903",
+      "name": "Virgil van Dijk",
+      "dateOfBirth": "1991-07-08",
+      "nationality": "Kingdom of the Netherlands",
+      "position": "defender",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q1354960",
+      "wikidataId": "Q1354960",
+      "name": "Mohamed Salah",
+      "dateOfBirth": "1992-06-15",
+      "nationality": "Egypt",
+      "position": "forward; wing half; winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q142794",
+      "wikidataId": "Q142794",
+      "name": "Neymar",
+      "dateOfBirth": "1992-02-05",
+      "nationality": "Brazil",
+      "position": "wing half",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q26932598",
+      "wikidataId": "Q26932598",
+      "name": "Achraf Hakimi",
+      "dateOfBirth": "1998-11-04",
+      "nationality": "Morocco; Spain",
+      "position": "full-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q28973866",
+      "wikidataId": "Q28973866",
+      "name": "Vinícius Júnior",
+      "dateOfBirth": "2000-07-12",
+      "nationality": "Brazil; Spain",
+      "position": "forward; wing half",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q357984",
+      "wikidataId": "Q357984",
+      "name": "Kevin De Bruyne",
+      "dateOfBirth": "1991-06-28",
+      "nationality": "Belgium",
+      "position": "10",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q455462",
+      "wikidataId": "Q455462",
+      "name": "Antoine Griezmann",
+      "dateOfBirth": "1991-03-21",
+      "nationality": "France",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q4979316",
+      "wikidataId": "Q4979316",
+      "name": "Bruno Fernandes",
+      "dateOfBirth": "1994-09-08",
+      "nationality": "Portugal",
+      "position": "attacking midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q59306386",
+      "wikidataId": "Q59306386",
+      "name": "Bukayo Saka",
+      "dateOfBirth": "2001-09-05",
+      "nationality": "United Kingdom",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q66241169",
+      "wikidataId": "Q66241169",
+      "name": "Jude Bellingham",
+      "dateOfBirth": "2003-06-29",
+      "nationality": "England",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q66606355",
+      "wikidataId": "Q66606355",
+      "name": "Pedri",
+      "dateOfBirth": "2002-11-25",
+      "nationality": "Spain",
+      "position": "centerhalf",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q96072055",
+      "wikidataId": "Q96072055",
+      "name": "Jamal Musiala",
+      "dateOfBirth": "2003-02-26",
+      "nationality": "Germany; United Kingdom",
+      "position": "attacking midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q969725",
+      "wikidataId": "Q969725",
+      "name": "Harry Kane",
+      "dateOfBirth": "1993-07-28",
+      "nationality": "United Kingdom",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q99760796",
+      "wikidataId": "Q99760796",
+      "name": "Cole Palmer",
+      "dateOfBirth": "2002-05-06",
+      "nationality": "United Kingdom",
+      "position": "attacking midfielder; winger",
+      "source": "Wikidata"
+    }
+  ]
+}

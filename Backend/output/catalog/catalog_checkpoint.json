@@ -1,0 +1,1109 @@
+{
+  "version": 1,
+  "teams": {
+    "Q134479": {
+      "teamId": "wikidata_Q134479",
+      "wikidataId": "Q134479",
+      "name": "Croatia men's national football team",
+      "shortName": "Croatia men's national football team",
+      "country": "Croatia",
+      "source": "Wikidata"
+    },
+    "Q207337": {
+      "teamId": "wikidata_Q207337",
+      "wikidataId": "Q207337",
+      "name": "Morocco men's national football team",
+      "shortName": "Morocco men's national football team",
+      "country": "Morocco",
+      "source": "Wikidata"
+    },
+    "Q47774": {
+      "teamId": "wikidata_Q47774",
+      "wikidataId": "Q47774",
+      "name": "France men's national association football team",
+      "shortName": "France men's national association football team",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    "Q79800": {
+      "teamId": "wikidata_Q79800",
+      "wikidataId": "Q79800",
+      "name": "Argentina national football team",
+      "shortName": "Argentina national football team",
+      "country": "Argentina",
+      "source": "Wikidata"
+    },
+    "Q9617": {
+      "teamId": "wikidata_Q9617",
+      "wikidataId": "Q9617",
+      "name": "Arsenal F.C.",
+      "shortName": "Arsenal F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    "Q9616": {
+      "teamId": "wikidata_Q9616",
+      "wikidataId": "Q9616",
+      "name": "Chelsea F.C.",
+      "shortName": "Chelsea F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    "Q1130849": {
+      "teamId": "wikidata_Q1130849",
+      "wikidataId": "Q1130849",
+      "name": "Liverpool F.C.",
+      "shortName": "LIV",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    "Q50602": {
+      "teamId": "wikidata_Q50602",
+      "wikidataId": "Q50602",
+      "name": "Manchester City F.C.",
+      "shortName": "MCI",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    "Q18656": {
+      "teamId": "wikidata_Q18656",
+      "wikidataId": "Q18656",
+      "name": "Manchester United F.C.",
+      "shortName": "Manchester United F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    "Q7156": {
+      "teamId": "wikidata_Q7156",
+      "wikidataId": "Q7156",
+      "name": "FC Barcelona",
+      "shortName": "BAR",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    "Q8701": {
+      "teamId": "wikidata_Q8701",
+      "wikidataId": "Q8701",
+      "name": "Atlético Madrid",
+      "shortName": "Atlético Madrid",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    "Q10329": {
+      "teamId": "wikidata_Q10329",
+      "wikidataId": "Q10329",
+      "name": "Sevilla FC",
+      "shortName": "Sevilla FC",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    "Q8682": {
+      "teamId": "wikidata_Q8682",
+      "wikidataId": "Q8682",
+      "name": "Real Madrid Club de Fútbol",
+      "shortName": "RMA",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    "Q15789": {
+      "teamId": "wikidata_Q15789",
+      "wikidataId": "Q15789",
+      "name": "FC Bayern Munich",
+      "shortName": "BAY",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    "Q41420": {
+      "teamId": "wikidata_Q41420",
+      "wikidataId": "Q41420",
+      "name": "Borussia Dortmund",
+      "shortName": "Borussia Dortmund",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    "Q104761": {
+      "teamId": "wikidata_Q104761",
+      "wikidataId": "Q104761",
+      "name": "Bayer 04 Leverkusen",
+      "shortName": "Bayer 04 Leverkusen",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    "Q702455": {
+      "teamId": "wikidata_Q702455",
+      "wikidataId": "Q702455",
+      "name": "RB Leipzig",
+      "shortName": "RB Leipzig",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    "Q132885": {
+      "teamId": "wikidata_Q132885",
+      "wikidataId": "Q132885",
+      "name": "Olympique de Marseille",
+      "shortName": "Olympique de Marseille",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    "Q704": {
+      "teamId": "wikidata_Q704",
+      "wikidataId": "Q704",
+      "name": "Olympique Lyonnais",
+      "shortName": "Olympique Lyonnais",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    "Q83459": {
+      "teamId": "wikidata_Q83459",
+      "wikidataId": "Q83459",
+      "name": "Brazil men's national football team",
+      "shortName": "Brazil men's national football team",
+      "country": "Brazil",
+      "source": "Wikidata"
+    },
+    "Q43310": {
+      "teamId": "wikidata_Q43310",
+      "wikidataId": "Q43310",
+      "name": "Germany men's national association football team",
+      "shortName": "Germany men's national association football team",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    "Q42267": {
+      "teamId": "wikidata_Q42267",
+      "wikidataId": "Q42267",
+      "name": "Spain men's national football team",
+      "shortName": "Spain men's national football team",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    "Q47762": {
+      "teamId": "wikidata_Q47762",
+      "wikidataId": "Q47762",
+      "name": "England men's national association football team",
+      "shortName": "England men's national association football team",
+      "country": "United Kingdom",
+      "source": "Wikidata"
+    },
+    "Q47050": {
+      "teamId": "wikidata_Q47050",
+      "wikidataId": "Q47050",
+      "name": "Netherlands national association football team",
+      "shortName": "Netherlands national association football team",
+      "country": "Netherlands",
+      "source": "Wikidata"
+    },
+    "Q170566": {
+      "teamId": "wikidata_Q170566",
+      "wikidataId": "Q170566",
+      "name": "Japan men's national football team",
+      "shortName": "Japan men's national football team",
+      "country": "Japan",
+      "source": "Wikidata"
+    },
+    "Q483020": {
+      "teamId": "wikidata_Q483020",
+      "wikidataId": "Q483020",
+      "name": "Paris Saint-Germain FC",
+      "shortName": "Paris Saint-Germain FC",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    "Q267245": {
+      "teamId": "wikidata_Q267245",
+      "wikidataId": "Q267245",
+      "name": "Portugal men's national football team",
+      "shortName": "Portugal men's national football team",
+      "country": "Portugal",
+      "source": "Wikidata"
+    }
+  },
+  "players": {
+    "Q59306386": {
+      "documentId": "wikidata_Q59306386",
+      "wikidataId": "Q59306386",
+      "name": "Bukayo Saka",
+      "dateOfBirth": "2001-09-05",
+      "nationality": "United Kingdom",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    "Q133903": {
+      "documentId": "wikidata_Q133903",
+      "wikidataId": "Q133903",
+      "name": "Virgil van Dijk",
+      "dateOfBirth": "1991-07-08",
+      "nationality": "Kingdom of the Netherlands",
+      "position": "defender",
+      "source": "Wikidata"
+    },
+    "Q28967995": {
+      "documentId": "wikidata_Q28967995",
+      "wikidataId": "Q28967995",
+      "name": "Erling Haaland",
+      "dateOfBirth": "2000-07-21",
+      "nationality": "Norway",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    "Q99760796": {
+      "documentId": "wikidata_Q99760796",
+      "wikidataId": "Q99760796",
+      "name": "Cole Palmer",
+      "dateOfBirth": "2002-05-06",
+      "nationality": "United Kingdom",
+      "position": "attacking midfielder; winger",
+      "source": "Wikidata"
+    },
+    "Q4979316": {
+      "documentId": "wikidata_Q4979316",
+      "wikidataId": "Q4979316",
+      "name": "Bruno Fernandes",
+      "dateOfBirth": "1994-09-08",
+      "nationality": "Portugal",
+      "position": "attacking midfielder",
+      "source": "Wikidata"
+    },
+    "Q66606355": {
+      "documentId": "wikidata_Q66606355",
+      "wikidataId": "Q66606355",
+      "name": "Pedri",
+      "dateOfBirth": "2002-11-25",
+      "nationality": "Spain",
+      "position": "centerhalf",
+      "source": "Wikidata"
+    },
+    "Q113704154": {
+      "documentId": "wikidata_Q113704154",
+      "wikidataId": "Q113704154",
+      "name": "Lamine Yamal",
+      "dateOfBirth": "2007-07-13",
+      "nationality": "Equatorial Guinea; Morocco; Spain",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    "Q66241169": {
+      "documentId": "wikidata_Q66241169",
+      "wikidataId": "Q66241169",
+      "name": "Jude Bellingham",
+      "dateOfBirth": "2003-06-29",
+      "nationality": "England",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    "Q28973866": {
+      "documentId": "wikidata_Q28973866",
+      "wikidataId": "Q28973866",
+      "name": "Vinícius Júnior",
+      "dateOfBirth": "2000-07-12",
+      "nationality": "Brazil; Spain",
+      "position": "forward; wing half",
+      "source": "Wikidata"
+    },
+    "Q969725": {
+      "documentId": "wikidata_Q969725",
+      "wikidataId": "Q969725",
+      "name": "Harry Kane",
+      "dateOfBirth": "1993-07-28",
+      "nationality": "United Kingdom",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    "Q96072055": {
+      "documentId": "wikidata_Q96072055",
+      "wikidataId": "Q96072055",
+      "name": "Jamal Musiala",
+      "dateOfBirth": "2003-02-26",
+      "nationality": "Germany; United Kingdom",
+      "position": "attacking midfielder",
+      "source": "Wikidata"
+    },
+    "Q21621995": {
+      "documentId": "wikidata_Q21621995",
+      "wikidataId": "Q21621995",
+      "name": "Kylian Mbappé",
+      "dateOfBirth": "1998-12-20",
+      "nationality": "France",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    "Q1354960": {
+      "documentId": "wikidata_Q1354960",
+      "wikidataId": "Q1354960",
+      "name": "Mohamed Salah",
+      "dateOfBirth": "1992-06-15",
+      "nationality": "Egypt",
+      "position": "forward; wing half; winger",
+      "source": "Wikidata"
+    },
+    "Q357984": {
+      "documentId": "wikidata_Q357984",
+      "wikidataId": "Q357984",
+      "name": "Kevin De Bruyne",
+      "dateOfBirth": "1991-06-28",
+      "nationality": "Belgium",
+      "position": "10",
+      "source": "Wikidata"
+    },
+    "Q615": {
+      "documentId": "wikidata_Q615",
+      "wikidataId": "Q615",
+      "name": "Lionel Messi",
+      "dateOfBirth": "1987-06-24",
+      "nationality": "Argentina; Italy; Spain",
+      "position": "forward; midfielder",
+      "source": "Wikidata"
+    },
+    "Q11571": {
+      "documentId": "wikidata_Q11571",
+      "wikidataId": "Q11571",
+      "name": "Cristiano Ronaldo",
+      "dateOfBirth": "1985-02-05",
+      "nationality": "Portugal",
+      "position": "forward; wing half",
+      "source": "Wikidata"
+    },
+    "Q455462": {
+      "documentId": "wikidata_Q455462",
+      "wikidataId": "Q455462",
+      "name": "Antoine Griezmann",
+      "dateOfBirth": "1991-03-21",
+      "nationality": "France",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    "Q151269": {
+      "documentId": "wikidata_Q151269",
+      "wikidataId": "Q151269",
+      "name": "Robert Lewandowski",
+      "dateOfBirth": "1988-08-21",
+      "nationality": "Poland",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    "Q142794": {
+      "documentId": "wikidata_Q142794",
+      "wikidataId": "Q142794",
+      "name": "Neymar",
+      "dateOfBirth": "1992-02-05",
+      "nationality": "Brazil",
+      "position": "wing half",
+      "source": "Wikidata"
+    },
+    "Q26932598": {
+      "documentId": "wikidata_Q26932598",
+      "wikidataId": "Q26932598",
+      "name": "Achraf Hakimi",
+      "dateOfBirth": "1998-11-04",
+      "nationality": "Morocco; Spain",
+      "position": "full-back",
+      "source": "Wikidata"
+    }
+  },
+  "references": {
+    "laLiga": {
+      "scope": "laLiga",
+      "competitionWikidataId": "Q324867",
+      "expectedCompetitionName": "La Liga",
+      "gender": "men",
+      "level": "senior",
+      "evidence": "Explicit requested men's senior scope; exact Wikidata label/aliases, football classification and participant identity checks. No current-season membership inferred."
+    },
+    "worldCup2022": {
+      "scope": "worldCup2022",
+      "competitionWikidataId": "Q284163",
+      "expectedCompetitionName": "2022 FIFA World Cup",
+      "gender": "men",
+      "level": "senior",
+      "evidence": "Explicit requested men's senior scope; exact Wikidata label/aliases, football classification and participant identity checks. No current-season membership inferred."
+    },
+    "premierLeague": {
+      "scope": "premierLeague",
+      "competitionWikidataId": "Q9448",
+      "expectedCompetitionName": "Premier League",
+      "gender": "men",
+      "level": "senior",
+      "evidence": "Requested senior men's scope; exact Wikidata name, football classification and geographic statements reviewed. Seasonal membership separate."
+    },
+    "bundesliga": {
+      "scope": "bundesliga",
+      "competitionWikidataId": "Q82595",
+      "expectedCompetitionName": "Bundesliga",
+      "gender": "men",
+      "level": "senior",
+      "evidence": "Requested senior men's scope; exact Wikidata name, football classification and geographic statements reviewed. Seasonal membership separate."
+    },
+    "ligue1": {
+      "scope": "ligue1",
+      "competitionWikidataId": "Q13394",
+      "expectedCompetitionName": "Ligue 1",
+      "gender": "men",
+      "level": "senior",
+      "evidence": "Requested senior men's scope; exact Wikidata name, football classification and geographic statements reviewed. Seasonal membership separate."
+    }
+  },
+  "relationships": [
+    {
+      "subjectId": "wikidata_Q134479",
+      "targetId": "wikidata_Q284163",
+      "property": "P1923",
+      "status": "VERIFIED",
+      "reason": "Participant in this specific reviewed edition.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q207337",
+      "targetId": "wikidata_Q284163",
+      "property": "P1923",
+      "status": "VERIFIED",
+      "reason": "Participant in this specific reviewed edition.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q47774",
+      "targetId": "wikidata_Q284163",
+      "property": "P1923",
+      "status": "VERIFIED",
+      "reason": "Participant in this specific reviewed edition.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q79800",
+      "targetId": "wikidata_Q284163",
+      "property": "P1923",
+      "status": "VERIFIED",
+      "reason": "Participant in this specific reviewed edition.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q9617",
+      "targetId": "wikidata_Q9448",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q9616",
+      "targetId": "wikidata_Q9448",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q1130849",
+      "targetId": "wikidata_Q9448",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q50602",
+      "targetId": "wikidata_Q9448",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q18656",
+      "targetId": "wikidata_Q9448",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q7156",
+      "targetId": "wikidata_Q324867",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q8701",
+      "targetId": "wikidata_Q324867",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q10329",
+      "targetId": "wikidata_Q324867",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q8682",
+      "targetId": "wikidata_Q324867",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q15789",
+      "targetId": "wikidata_Q82595",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q41420",
+      "targetId": "wikidata_Q82595",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q104761",
+      "targetId": "wikidata_Q82595",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q702455",
+      "targetId": "wikidata_Q82595",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q132885",
+      "targetId": "wikidata_Q13394",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q704",
+      "targetId": "wikidata_Q13394",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q83459",
+      "scope": "worldCup2022",
+      "status": "REVIEW REQUIRED",
+      "reason": "Identity verified; this search does not establish edition participation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q43310",
+      "scope": "worldCup2022",
+      "status": "REVIEW REQUIRED",
+      "reason": "Identity verified; this search does not establish edition participation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q42267",
+      "scope": "worldCup2022",
+      "status": "REVIEW REQUIRED",
+      "reason": "Identity verified; this search does not establish edition participation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q47762",
+      "scope": "worldCup2022",
+      "status": "REVIEW REQUIRED",
+      "reason": "Identity verified; this search does not establish edition participation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q47050",
+      "scope": "worldCup2022",
+      "status": "REVIEW REQUIRED",
+      "reason": "Identity verified; this search does not establish edition participation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q170566",
+      "scope": "worldCup2022",
+      "status": "REVIEW REQUIRED",
+      "reason": "Identity verified; this search does not establish edition participation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q59306386",
+      "targetId": "wikidata_Q9617",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q133903",
+      "targetId": "wikidata_Q1130849",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q28967995",
+      "targetId": "wikidata_Q50602",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q99760796",
+      "targetId": "wikidata_Q9616",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q4979316",
+      "targetId": "wikidata_Q18656",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q66606355",
+      "targetId": "wikidata_Q7156",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q113704154",
+      "targetId": "wikidata_Q7156",
+      "property": "P54",
+      "startDate": "2023-07-01",
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q66241169",
+      "targetId": "wikidata_Q8682",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q28973866",
+      "targetId": "wikidata_Q8682",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q969725",
+      "targetId": "wikidata_Q15789",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q96072055",
+      "targetId": "wikidata_Q15789",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q21621995",
+      "targetId": "wikidata_Q8682",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q483020",
+      "targetId": "wikidata_Q13394",
+      "property": "P118",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q1354960",
+      "targetId": "wikidata_Q1130849",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q357984",
+      "targetId": "wikidata_Q50602",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q615",
+      "targetId": "wikidata_Q483020",
+      "property": "P54",
+      "startDate": null,
+      "endDate": "2023-06-30",
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q11571",
+      "targetId": "wikidata_Q18656",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q11571",
+      "targetId": "wikidata_Q18656",
+      "property": "P54",
+      "startDate": "2021-08-27",
+      "endDate": "2022-11-22",
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q455462",
+      "targetId": "wikidata_Q7156",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q151269",
+      "targetId": "wikidata_Q15789",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q142794",
+      "targetId": "wikidata_Q483020",
+      "property": "P54",
+      "startDate": null,
+      "endDate": "2023-08-15",
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q26932598",
+      "targetId": "wikidata_Q41420",
+      "property": "P54",
+      "startDate": null,
+      "endDate": null,
+      "status": "REVIEW REQUIRED",
+      "reason": "Unqualified/incomplete dates do not establish the selected season or current affiliation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "subjectId": "wikidata_Q267245",
+      "scope": "worldCup2022",
+      "status": "REVIEW REQUIRED",
+      "reason": "Identity verified; this search does not establish edition participation.",
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    }
+  ],
+  "review": {
+    "candidate:79adb446d86b852356f246ea72aee1eb14dbd35e091eb270b527fb9dcba90127": "Q1422: No unique verified competition reference; candidate skipped.",
+    "candidate:09d588f5b3bc10281d5eefe95abf4a476bfdcac2ba908a3911b475b70735d9e0": "Q631: No unique verified competition reference; candidate skipped.",
+    "candidate:57c5bb876e8045b3d945d1ba3b8c9c554e4ce2acf5fb84e3f136281024f2fb21": "Q1543: No unique verified competition reference; candidate skipped.",
+    "candidate:8d077111e086f05d59b0388342adc8fdbe4792e6b2b62ff112515b25909dc980": "Q2641: No unique verified competition reference; candidate skipped.",
+    "candidate:3113348aec4a1731ae03ae370177d95e0f485b23d3f91294b4d2c4fdd49aaaf3": "No matching labeled candidate with an allowed team/player identity."
+  },
+  "pages": {
+    "2274cfb81e09085ada631b4e3324ae0434b0bf6adbf9e86ddaacbf3e8817f4fe": {
+      "cursor": null,
+      "complete": true,
+      "ids": [
+        "Q134479",
+        "Q207337",
+        "Q47774",
+        "Q79800"
+      ]
+    },
+    "candidate:045b27f0bc953540d0ab900094e940a100b9d5ce1b07aaec7005ecdfc84d4f4d": {
+      "complete": true
+    },
+    "candidate:f8af385bb438371d0158cc6fb0b4e2193bb9d0344a354a6a1b8f4ca3cfbdbb89": {
+      "complete": true
+    },
+    "candidate:4b967d3156f5d8a35d89c7229d5c3858d956934f30fd58509473a9e698545886": {
+      "complete": true
+    },
+    "candidate:00c6e1b4622ffceefa21fc1b2f68fc3cdf4be4129fb4515ab69a01ee4a2fac8b": {
+      "complete": true
+    },
+    "candidate:e1073ca2bd47ed11e696137d10b553cecdf88afc390b26656c7fa0f4c9579ee3": {
+      "complete": true
+    },
+    "candidate:f62937b2c310f819e92ce960a89ded4ab65741b846ec3d72000ebe43eace546b": {
+      "complete": true
+    },
+    "candidate:9ab89959e22abfa5fa7c7c3ebaf6756d01c1a9a231e352f07c3775a4d3c3e94c": {
+      "complete": true
+    },
+    "candidate:aeb220b0e99cd28d9a967ee572d44e557a691b92e3bff2becbe425fe35b06206": {
+      "complete": true
+    },
+    "candidate:d22c361c10dccd59fd23fa9587d2c23ab86f360bb6d8efe380cce839560b257d": {
+      "complete": true
+    },
+    "candidate:394454c6f154432f65e3b83f2217c546da3e25e4da126ccfe05b8a672dd0bb7e": {
+      "complete": true
+    },
+    "candidate:ea0bae200271e3b8ea530fc907a4826c620bd63f5936d1d75315ffa280c0f1d7": {
+      "complete": true
+    },
+    "candidate:8d645f129915bd26ec46c16e68cd940120c9ff09a8715de389c432e5fc40ab42": {
+      "complete": true
+    },
+    "candidate:1d9608f015210ad7ab48c3a5637b140dabfa145c45d15de9e323b0e7dede5113": {
+      "complete": true
+    },
+    "candidate:79adb446d86b852356f246ea72aee1eb14dbd35e091eb270b527fb9dcba90127": {
+      "complete": true
+    },
+    "candidate:09d588f5b3bc10281d5eefe95abf4a476bfdcac2ba908a3911b475b70735d9e0": {
+      "complete": true
+    },
+    "candidate:57c5bb876e8045b3d945d1ba3b8c9c554e4ce2acf5fb84e3f136281024f2fb21": {
+      "complete": true
+    },
+    "candidate:8d077111e086f05d59b0388342adc8fdbe4792e6b2b62ff112515b25909dc980": {
+      "complete": true
+    },
+    "candidate:129c5e78ff4af9f454f350bb21d3ba2b78ade0564ee1a43a5b74c743ed874f35": {
+      "complete": true
+    },
+    "candidate:eba4bf73df18937a22c91fa60678a707606fb0435adbcd02d961feed5e405079": {
+      "complete": true
+    },
+    "candidate:a51ef4316f30c16c586bfa5071d3eb8615c2f2cfcd95a3e9998a03f772782809": {
+      "complete": true
+    },
+    "candidate:e0491740e7f9778e41bd49a64fd471478beee21e9bc316c93f94c099a74da314": {
+      "complete": true
+    },
+    "candidate:690430f847be617f3c8bb589f4e847bdaff13b1801c69607cfe236b7d4c99446": {
+      "complete": true
+    },
+    "candidate:f0c807582f56c632fa6c5be66890caf7cd72d6a14d23c866df9bb86b1eecbed8": {
+      "complete": true
+    },
+    "candidate:a3eb67c40ef8dc1f2e4af8c0af8f8eda0975e606ce7de8e6eb28e8af3c0ff79c": {
+      "complete": true
+    },
+    "candidate:f95fe775c57cdbc8ecdd17040474f88d45a20ba7b7ac1de772c3587382ab2075": {
+      "complete": true
+    },
+    "candidate:27355183514488af7ddb12a8c6bdc2c11610335a62c681a3e4f7436a486f2919": {
+      "complete": true
+    },
+    "candidate:da6c4a7713b7ddb589ef7a7f74dbc89b52d9eb29bdc75f18ec5ac9f50e74b825": {
+      "complete": true
+    },
+    "candidate:af955d817392e633ff34bf57bb01c3510986ff304bc47877d77674dc88c1b087": {
+      "complete": true
+    },
+    "candidate:8d557ad0199feb2e1c3bd522c07324670460d0ca60db276ab0f2d986f0f1bdba": {
+      "complete": true
+    },
+    "candidate:e86c83a9685d811ce27ce5c7b99444ef24dc600dcef09cebff836c4026fc7b2d": {
+      "complete": true
+    },
+    "candidate:7a7c79e9e4509f640f822fe06132dcb0cbf5c0be7a3c4b1e759075bcc8951204": {
+      "complete": true
+    },
+    "candidate:1c344577f1809a3e0560cfa373d57d7a6df2bb3ed955e7265a1d5964e069557d": {
+      "complete": true
+    },
+    "candidate:65987627b6bd3f3cf9d448c913cdc911339ae50cc6cb28621efc0c6042e651ad": {
+      "complete": true
+    },
+    "candidate:28e312013d872e5f1027d2406c121d0aea3b14c9afcc89242b10463fa991d1fa": {
+      "complete": true
+    },
+    "candidate:715671b478f823bdf8ad22a3a74801265a60963bc6bb2acf3562f62c07089c91": {
+      "complete": true
+    },
+    "candidate:7a5fa18dfb4efee28d99da6eaea6de3d5639216da153ca8f2897e191c1e716a5": {
+      "complete": true
+    },
+    "candidate:0da1c5ef834da0a19867f2283d89103ab8c7e8c3c39883cf02c496317415d5dd": {
+      "complete": true
+    },
+    "candidate:3113348aec4a1731ae03ae370177d95e0f485b23d3f91294b4d2c4fdd49aaaf3": {
+      "complete": true
+    },
+    "candidate:7633c513cbaa9c99d099ec03be23dae7cfc8527f9abed5597adbd0aa1792be7d": {
+      "complete": true
+    },
+    "candidate:09c889138f48cf54f237748f87e69c07b8ef360c25815ef0bceba68d40e3875e": {
+      "complete": true
+    },
+    "candidate:9f982955d147fe50f32285eb0f51fa29d192ab3fede4baf832cdad80893021cf": {
+      "complete": true
+    },
+    "candidate:db64413ed1508e03892c597491635675dcca2e2e0042d4a3e3a795f94b436a4d": {
+      "complete": true
+    },
+    "candidate:e2b1449b608301fb96a9ca38aa1b078f2ef2c5dbf328ff1a03b43d846ab41664": {
+      "complete": true
+    },
+    "candidate:2c56189816dfaef07458bb82d9ecf349151332382f69c2d83e21a148c4aad2fb": {
+      "complete": true
+    },
+    "candidate:2d680f6b8ba81123a5d05e65056233cf07557448ea2be14151089c6ddf37a02e": {
+      "complete": true
+    },
+    "candidate:eea50313cd424c02b592e92d8b835bc31b82545c5a56c75b9b4e8adf54e301f2": {
+      "complete": true
+    },
+    "candidate:70d11a747cd1c9889a85a28c952a3d5140264076f1b480d88b72616096637fdf": {
+      "complete": true
+    },
+    "candidate:76e0a8eed0c79d69ddc9f1359a5cdf79bfb04ceae612b00f21ed71a5f61e8900": {
+      "complete": true
+    }
+  }
+}

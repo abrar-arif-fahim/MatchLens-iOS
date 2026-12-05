@@ -6,6 +6,10 @@ No provider feeds, mappings, memberships, photographs or statistics are accepted
 
 import argparse
 import json
+import os
+import plistlib
+import re
+import hashlib
 from pathlib import Path
 
 from firebase_admin import firestore
@@ -15,8 +19,44 @@ from google.auth.exceptions import GoogleAuthError
 
 from football_identity_sync import _validate_records, apply_sync_plan, build_sync_plan
 from import_multiple_players import MISSING, display_value
-from preview_multiple_teams import get_firestore_client
+from preview_multiple_teams import get_firestore_client, PreviewError
 from validate_match_schema import ValidationError, reject_duplicate_fields
+
+
+class CredentialConfigurationError(ValidationError):
+    pass
+
+
+class ProjectMismatchError(ValidationError):
+    pass
+
+
+def check_firebase_configuration():
+    """Check only private credential metadata; never display keys or file contents."""
+    root = Path(__file__).resolve().parent.parent
+    try:
+        expected = plistlib.loads((root / "GoogleService-Info.plist").read_bytes()).get("PROJECT_ID")
+    except (OSError, ValueError, plistlib.InvalidFileException):
+        raise ProjectMismatchError("Expected Firebase project could not be read from the existing iOS configuration.") from None
+    if not isinstance(expected, str) or not re.fullmatch(r"[a-z][a-z0-9-]{4,62}", expected):
+        raise ProjectMismatchError("The iOS Firebase project identifier is missing or invalid.")
+    location = os.environ.get("GOOGLE_APPLICATION_CREDENTIALS")
+    if not location:
+        raise CredentialConfigurationError("GOOGLE_APPLICATION_CREDENTIALS is not set in this terminal. Set it to your existing service-account JSON outside the repository.")
+    path = Path(location)
+    if not path.is_file():
+        raise CredentialConfigurationError("GOOGLE_APPLICATION_CREDENTIALS points to a missing file. The credential path was not displayed.")
+    if path.suffix.casefold() == ".plist":
+        raise CredentialConfigurationError("GoogleService-Info.plist configures the iOS client only. Python requires your existing Admin service-account JSON outside the repository.")
+    try:
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
+    except (OSError, UnicodeError, ValueError):
+        raise CredentialConfigurationError("The configured credentials file is unreadable or is not valid JSON. Its contents were not displayed.") from None
+    if not isinstance(data, dict) or data.get("type") != "service_account":
+        raise CredentialConfigurationError("The configured file is not a Firebase Admin service-account credential. Do not use the iOS client plist here.")
+    if data.get("project_id") != expected:
+        raise ProjectMismatchError("The credential project differs from the iOS Firebase project. No Firestore requests were made.")
+    return expected
 
 
 class FirestoreIdentityStore:
@@ -88,10 +128,22 @@ def main(argv=None):
     parser.add_argument("--apply", action="store_true", help="Require exact YES confirmation before an atomic write.")
     args = parser.parse_args(argv)
     attempting_write = False
+    stage = "input"
     try:
+        source_hash = hashlib.sha256(Path(args.input).read_bytes()).digest()
         records = load_records(args.input, args.kind)  # Validate everything before credentials/Firestore.
+        if hashlib.sha256(Path(args.input).read_bytes()).digest() != source_hash:
+            raise ValidationError("Input changed while being read; prepare a new preview.")
+        print(f"INPUT VALID: {len(records)} unique {args.kind}; exact Wikidata fields. Season relationships are not imported.")
+        stage = "credentials"
+        expected_project = check_firebase_configuration()
         identifiers = [row["teamId"] if args.kind == "teams" else row["documentId"] for row in records]
-        store = FirestoreIdentityStore(get_firestore_client(), args.kind, identifiers)
+        db = get_firestore_client()
+        if db.project != expected_project:
+            raise ProjectMismatchError("The initialized Firestore client targets a different project. No document requests were made.")
+        print("FIREBASE PROJECT VERIFIED: credential, iOS configuration and client agree.")
+        store = FirestoreIdentityStore(db, args.kind, identifiers)
+        stage = "Firestore preview"
         current = {identifier: store.read(args.kind, identifier) for identifier in identifiers}
         plan = build_sync_plan(args.kind, records, current)
         for item in plan["plans"]:
@@ -104,6 +156,8 @@ def main(argv=None):
         def confirm(prompt):
             nonlocal attempting_write
             answer = input(prompt)
+            if answer == "YES" and hashlib.sha256(Path(args.input).read_bytes()).digest() != source_hash:
+                raise ValidationError("Input file changed since preview; no write was requested. Run a fresh preview.")
             attempting_write = answer == "YES"
             return answer
 
@@ -115,12 +169,30 @@ def main(argv=None):
         elif result["status"] in {"CANCELLED", "NO CHANGE"}:
             print("No writes were issued.")
         return 1 if result["FAILED"] else 0
-    except (OSError, UnicodeError, ValueError):
-        print("FAILED: invalid input, missing credentials or changed data; review the prepared batch and run a fresh preview.")
-    except (PermissionDenied, Unauthenticated, GoogleAuthError):
-        print("FAILED: Firebase authentication or permission check failed. Credentials were not displayed.")
-    except (GoogleAPICallError, FirebaseError, Aborted):
-        print("FAILED: Firestore request failed or the transaction was aborted.")
+    except FileNotFoundError:
+        print("INPUT FILE MISSING: check --input. Files under .build are local-only and are not transferred by Git.")
+    except json.JSONDecodeError as error:
+        print(f"INVALID INPUT JSON: line {error.lineno}, column {error.colno}. Raw input was not displayed.")
+    except ProjectMismatchError as error:
+        print("PROJECT CHECK FAILED: " + str(error))
+    except CredentialConfigurationError as error:
+        print("CREDENTIAL CONFIGURATION FAILED: " + str(error))
+    except (ValidationError, PreviewError) as error:
+        print("VALIDATION/CONFLICT: " + str(error))
+    except UnicodeError:
+        print("INPUT ENCODING FAILED: use valid UTF-8 JSON.")
+    except OSError:
+        print(f"I/O FAILED during {stage}. Check the file/network permissions; private details were hidden.")
+    except PermissionDenied:
+        print("FIRESTORE PERMISSION DENIED: check Admin IAM access to the verified project. Client security rules were not changed.")
+    except (Unauthenticated, GoogleAuthError):
+        print("FIREBASE AUTHENTICATION FAILED: the existing credential could not authenticate or refresh. No key details were displayed.")
+    except Aborted:
+        print("CONFLICT: Firestore aborted the transaction. Run a fresh preview; no automatic retry was made.")
+    except (GoogleAPICallError, FirebaseError) as error:
+        print(f"FIRESTORE REQUEST FAILED: {type(error).__name__} during {stage}. Raw server details were hidden.")
+    except ValueError:
+        print(f"CONFIGURATION FAILED during {stage}; check credentials and SDK configuration. Raw details were hidden.")
     except KeyboardInterrupt:
         print("CANCELLED: identity sync interrupted.")
     if attempting_write:

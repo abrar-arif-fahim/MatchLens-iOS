@@ -44,8 +44,8 @@ class CatalogClient:
     """Paced requests with a hard budget, bounded bodies and no implicit retry."""
 
     def __init__(self, max_requests=20, *, opener=None, pause=None, interval=1.0):
-        if type(max_requests) is not int or not 1 <= max_requests <= 100:
-            raise ValidationError("Wikidata request budget must be 1–100.")
+        if type(max_requests) is not int or not 1 <= max_requests <= 400:
+            raise ValidationError("Wikidata request budget must be 1–400.")
         self.max_requests, self.requests_used = max_requests, 0
         self.opener, self.pause = opener or urlopen, pause or time.sleep
         self.interval, self.entities, self.stopped = interval, {}, False
@@ -65,7 +65,10 @@ class CatalogClient:
                 value = json.loads(body, object_pairs_hook=reject_duplicate_fields)
                 if not isinstance(value, dict) or "error" in value:
                     self.stopped = True
-                    raise CatalogStopped("Wikidata returned an error or invalid response.")
+                    error = value.get("error") if isinstance(value, dict) else None
+                    code = error.get("code") if isinstance(error, dict) else None
+                    code = code if isinstance(code, str) and re.fullmatch(r"[A-Za-z0-9_-]{1,60}", code) else "invalid-response"
+                    raise CatalogStopped("Wikidata API error " + code + "; stopped without retry.")
                 return value
         except HTTPError as error:
             self.stopped = True
@@ -105,6 +108,46 @@ class CatalogClient:
         return [{"wikidataId": row["id"], "label": row.get("label"), "status": "REVIEW REQUIRED"}
                 for row in rows if isinstance(row, dict) and valid_id(row.get("id"))]
 
+    def get_entities(self, identifiers):
+        """Official batch lookup, sharing the same cache and request budget."""
+        if (not isinstance(identifiers, list) or len(identifiers) > 40
+                or any(not valid_id(value) for value in identifiers)):
+            raise ValidationError("Batch entity requests accept at most 40 canonical Q-IDs.")
+        missing = sorted(set(identifiers) - self.entities.keys())
+        if missing:
+            data = self._json("https://www.wikidata.org/w/api.php?" + urlencode({
+                "action": "wbgetentities", "ids": "|".join(missing), "languages": "en",
+                "props": "labels|descriptions|aliases|claims", "format": "json"}))
+            rows = data.get("entities")
+            if not isinstance(rows, dict):
+                raise ValidationError("Batch entity response is incomplete.")
+            for identifier in missing:
+                entity = rows.get(identifier)
+                if isinstance(entity, dict) and entity.get("id") == identifier and "missing" not in entity and not entity.get("redirect"):
+                    self.entities[identifier] = entity
+        return {key: self.entities[key] for key in identifiers if key in self.entities}
+
+    def get_entities_by_titles(self, titles):
+        """Resolve candidate article titles through Wikidata, never guess Q-IDs.
+
+        This returns structured CC0 entities, not Wikipedia page text. Callers
+        still verify names, country, classification and relationships separately.
+        """
+        if not isinstance(titles, list) or not 1 <= len(titles) <= 40:
+            raise ValidationError("Provide 1 to 40 candidate titles per request.")
+        for title in titles:
+            require_text(title, "Candidate title")
+            if "|" in title: raise ValidationError("Candidate title cannot contain an API separator.")
+        data = self._json("https://www.wikidata.org/w/api.php?" + urlencode({
+            "action": "wbgetentities", "sites": "enwiki", "titles": "|".join(titles),
+            "languages": "en", "props": "labels|descriptions|aliases|claims", "format": "json"}))
+        rows = data.get("entities")
+        if not isinstance(rows, dict): raise ValidationError("Title lookup returned an incomplete entity response.")
+        for row in rows.values():
+            if isinstance(row, dict) and valid_id(row.get("id")) and "missing" not in row and not row.get("redirect"):
+                self.entities[row["id"]] = row
+        return [row["id"] for row in rows.values() if isinstance(row, dict) and row.get("id") in self.entities]
+
     def query(self, query):
         data = self._json("https://query.wikidata.org/sparql?" + urlencode({"query": query, "format": "json"}))
         results = data.get("results")
@@ -136,6 +179,17 @@ def verify_competition(client, reference):
         raise ValidationError("Competition English label/aliases disagree with the reviewed identity.")
     if other_section(english_label(entity)) or other_section(english_description(entity), description=True):
         raise ValidationError("Excluded competition section; identity review required.")
+    expected_country = SCOPES[reference["scope"]][1]
+    countries = statement_ids(entity, "P17")
+    if expected_country is not None and countries:
+        labels = {normalize_name(english_label(client.get_entity(value))) for value in countries}
+        if normalize_name(expected_country) not in labels:
+            # A sovereign UK statement is compatible with an independently
+            # reviewed English league, but is not itself proof of England.
+            description = normalize_name(english_description(entity)).split()
+            english_league = expected_country == "England" and labels == {"united kingdom"} and bool({"england", "english"}.intersection(description))
+            if not english_league:
+                raise ValidationError("Competition country does not match the requested first-division scope.")
     pending = statement_ids(entity, "P31", classification=True)
     seen, classified = set(), False
     acceptable = {"association football league", "football league", "association football competition",
@@ -183,7 +237,14 @@ def query_page(client, reference, *, kind="teams", team_id=None, cursor=None, li
         prepare_candidate(client, team_id, reference, kind="teams")
         pattern = f"?item p:P54 ?statement . ?statement ps:P54 wd:{team_id} ."
     elif team_kind == "national":
-        pattern = f"wd:{competition} p:P1923 ?statement . ?statement ps:P1923 ?item ."
+        # An edition already lists its participants. Reuse those exact claims
+        # instead of sending a redundant SPARQL request.
+        identifiers = sorted(value for value in statement_ids(client.get_entity(competition), "P1923")
+                             if cursor is None or value > cursor)
+        return {"ids": identifiers[:limit], "hasMore": len(identifiers) > limit,
+                "nextCursor": identifiers[limit - 1] if len(identifiers) > limit else None,
+                "queryFingerprint": fingerprint({"scope": reference, "kind": kind, "teamId": team_id}),
+                "source": "Wikidata", "license": "CC0-1.0"}
     else:
         # The existing validator's reviewed football-club class excludes many
         # similarly linked leagues/organizations before spending entity requests.

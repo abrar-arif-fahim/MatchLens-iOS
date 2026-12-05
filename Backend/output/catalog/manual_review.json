@@ -1,0 +1,49 @@
+{
+  "source": "Wikidata",
+  "license": "CC0-1.0",
+  "records": [
+    {
+      "expectedName": "Juventus FC",
+      "kind": "teams",
+      "requestedScope": "serieA",
+      "status": "REVIEW REQUIRED",
+      "reason": "Q1422: No unique verified competition reference; candidate skipped."
+    },
+    {
+      "expectedName": "Inter Milan",
+      "kind": "teams",
+      "requestedScope": "serieA",
+      "status": "REVIEW REQUIRED",
+      "reason": "Q631: No unique verified competition reference; candidate skipped."
+    },
+    {
+      "expectedName": "AC Milan",
+      "kind": "teams",
+      "requestedScope": "serieA",
+      "status": "REVIEW REQUIRED",
+      "reason": "Q1543: No unique verified competition reference; candidate skipped."
+    },
+    {
+      "expectedName": "SSC Napoli",
+      "kind": "teams",
+      "requestedScope": "serieA",
+      "status": "REVIEW REQUIRED",
+      "reason": "Q2641: No unique verified competition reference; candidate skipped."
+    },
+    {
+      "expectedName": "Gavi",
+      "kind": "players",
+      "requestedScope": "laLiga",
+      "status": "REVIEW REQUIRED",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    }
+  ],
+  "identityReviewCount": 5,
+  "unresolvedRelationships": 44,
+  "verifiedEditionRelationships": 4,
+  "notes": [
+    "The four Italian clubs link to Q15804 through P118. Its fetched response lacks an English label, so scope validation was not bypassed.",
+    "Gavi title/search results did not produce a uniquely validated matching footballer. No ID was guessed.",
+    "No complete current-season rosters or World Cup 2026 participation roster is claimed."
+  ]
+}

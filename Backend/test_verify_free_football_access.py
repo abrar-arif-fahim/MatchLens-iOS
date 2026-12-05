@@ -2,8 +2,11 @@
 
 import copy
 import io
+import tempfile
 import unittest
 from contextlib import redirect_stdout
+from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 from football_provider import ProviderError, QuotaBudget, free_subscription_summary
@@ -89,6 +92,43 @@ class FreeAccessTests(unittest.TestCase):
         self.assertEqual(budget.remaining["daily"], 0)
         with self.assertRaises(ProviderError):
             budget.reserve()
+
+    def test_explicit_access_review_preserves_spent_quota_and_limits(self):
+        from football_quota_ledger import LocalQuotaLedger
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "quota.json"
+            ledger = LocalQuotaLedger(path); ledger.initialize()
+            with ledger.exclusive() as transaction:
+                quota = QuotaBudget(60, 5)
+                quota.reserve(); quota.reserve()
+                quota.blocked = True
+                before = quota.snapshot()
+                transaction.save(before)
+                transaction.save_metadata(haltReason="accessRestriction")
+            def inspect(client, **options):
+                self.assertFalse(client.budget.blocked)
+                after = client.budget.snapshot()
+                # The monotonic clock checkpoint advances when restored; every
+                # reservation and provider limit must still remain unchanged.
+                ignored = {"blocked", "lastNow"}
+                self.assertEqual({k:v for k,v in before.items() if k not in ignored},
+                                 {k:v for k,v in after.items() if k not in ignored})
+                client.budget.reserve()
+                return {"checks": [], "requests": 1, "storedRecords": 0}
+            with patch("verify_free_football_access.read_api_key", return_value="fictional-test-key"), patch("verify_free_football_access.ApiFootballClient", side_effect=lambda key,budget,**kw: SimpleNamespace(budget=budget)), patch("verify_free_football_access.verify_access", side_effect=inspect), redirect_stdout(io.StringIO()):
+                self.assertEqual(main(["--verify", "--review-restriction", "--ledger", str(path), "--max-requests", "1"]), 0)
+            with ledger.exclusive() as transaction:
+                self.assertEqual(transaction.load()["requestsUsed"], before["requestsUsed"] + 1)
+
+    def test_review_flag_cannot_clear_a_manual_halt(self):
+        from football_quota_ledger import LocalQuotaLedger
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "quota.json"
+            ledger = LocalQuotaLedger(path); ledger.initialize()
+            with ledger.exclusive() as transaction:
+                transaction.save_metadata(haltReason="manualReview")
+            with patch("verify_free_football_access.read_api_key", return_value="fictional-test-key"), patch("verify_free_football_access.ApiFootballClient", side_effect=AssertionError("No request")), redirect_stdout(io.StringIO()):
+                self.assertEqual(main(["--verify", "--review-restriction", "--ledger", str(path)]), 1)
 
 
 if __name__ == "__main__":

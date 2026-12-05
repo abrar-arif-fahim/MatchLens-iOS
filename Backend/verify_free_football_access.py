@@ -70,6 +70,7 @@ def main(argv=None):
     parser.add_argument("--max-requests", type=int, default=10)
     parser.add_argument("--ledger", type=Path, default=Path(__file__).resolve().parent.parent / ".build" / "free-api-quota.json")
     parser.add_argument("--initialize-ledger", action="store_true", help="Explicit first-time setup; cannot overwrite spent quota.")
+    parser.add_argument("--review-restriction", action="store_true", help="Explicitly authorize a new access review, preserving every spent reservation and limit.")
     args = parser.parse_args(argv)
     if not args.verify:
         print("OFFLINE: no credentials read, requests, imports or billing changes. Use --verify explicitly.")
@@ -85,7 +86,14 @@ def main(argv=None):
         if args.initialize_ledger:
             ledger.initialize()
         with ledger.exclusive() as transaction:
-            if transaction.metadata()["haltReason"] is not None:
+            halt = transaction.metadata()["haltReason"]
+            if halt == "accessRestriction" and args.review_restriction:
+                quota = transaction.load()
+                quota["blocked"] = False
+                transaction.save(quota)
+                transaction.save_metadata(haltReason=None)
+                print("Explicit access review requested; spent quota and provider remaining limits preserved.")
+            elif halt is not None:
                 raise ProviderError("Quota ledger is halted; review access restrictions before any new request.")
             budget = QuotaBudget(daily_limit=60, per_minute_limit=5).restore(transaction.load())
             client = ApiFootballClient(key, budget, before_request=lambda: transaction.save(budget.snapshot()))

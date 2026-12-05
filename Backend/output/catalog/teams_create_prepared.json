@@ -1,0 +1,180 @@
+{
+  "teams": [
+    {
+      "teamId": "wikidata_Q10329",
+      "wikidataId": "Q10329",
+      "name": "Sevilla FC",
+      "shortName": "Sevilla FC",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q104761",
+      "wikidataId": "Q104761",
+      "name": "Bayer 04 Leverkusen",
+      "shortName": "Bayer 04 Leverkusen",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q132885",
+      "wikidataId": "Q132885",
+      "name": "Olympique de Marseille",
+      "shortName": "Olympique de Marseille",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q134479",
+      "wikidataId": "Q134479",
+      "name": "Croatia men's national football team",
+      "shortName": "Croatia men's national football team",
+      "country": "Croatia",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q170566",
+      "wikidataId": "Q170566",
+      "name": "Japan men's national football team",
+      "shortName": "Japan men's national football team",
+      "country": "Japan",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q18656",
+      "wikidataId": "Q18656",
+      "name": "Manchester United F.C.",
+      "shortName": "Manchester United F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q207337",
+      "wikidataId": "Q207337",
+      "name": "Morocco men's national football team",
+      "shortName": "Morocco men's national football team",
+      "country": "Morocco",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q267245",
+      "wikidataId": "Q267245",
+      "name": "Portugal men's national football team",
+      "shortName": "Portugal men's national football team",
+      "country": "Portugal",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q41420",
+      "wikidataId": "Q41420",
+      "name": "Borussia Dortmund",
+      "shortName": "Borussia Dortmund",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q42267",
+      "wikidataId": "Q42267",
+      "name": "Spain men's national football team",
+      "shortName": "Spain men's national football team",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q43310",
+      "wikidataId": "Q43310",
+      "name": "Germany men's national association football team",
+      "shortName": "Germany men's national association football team",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q47050",
+      "wikidataId": "Q47050",
+      "name": "Netherlands national association football team",
+      "shortName": "Netherlands national association football team",
+      "country": "Netherlands",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q47762",
+      "wikidataId": "Q47762",
+      "name": "England men's national association football team",
+      "shortName": "England men's national association football team",
+      "country": "United Kingdom",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q47774",
+      "wikidataId": "Q47774",
+      "name": "France men's national association football team",
+      "shortName": "France men's national association football team",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q483020",
+      "wikidataId": "Q483020",
+      "name": "Paris Saint-Germain FC",
+      "shortName": "Paris Saint-Germain FC",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q702455",
+      "wikidataId": "Q702455",
+      "name": "RB Leipzig",
+      "shortName": "RB Leipzig",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q704",
+      "wikidataId": "Q704",
+      "name": "Olympique Lyonnais",
+      "shortName": "Olympique Lyonnais",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q79800",
+      "wikidataId": "Q79800",
+      "name": "Argentina national football team",
+      "shortName": "Argentina national football team",
+      "country": "Argentina",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q83459",
+      "wikidataId": "Q83459",
+      "name": "Brazil men's national football team",
+      "shortName": "Brazil men's national football team",
+      "country": "Brazil",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q8701",
+      "wikidataId": "Q8701",
+      "name": "Atlético Madrid",
+      "shortName": "Atlético Madrid",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q9616",
+      "wikidataId": "Q9616",
+      "name": "Chelsea F.C.",
+      "shortName": "Chelsea F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q9617",
+      "wikidataId": "Q9617",
+      "name": "Arsenal F.C.",
+      "shortName": "Arsenal F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    }
+  ]
+}

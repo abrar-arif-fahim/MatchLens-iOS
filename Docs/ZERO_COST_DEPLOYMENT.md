@@ -1,5 +1,11 @@
 # Zero-cost catalog and read-only Actions handoff
 
+Follow-up on 5 December 2026: see [catalog import repair and expanded real CC0
+coverage](CATALOG_IMPORT_REPAIR.md) for the later 47-record catalog, actual
+read-only Firestore previews and five additional authorized provider checks.
+The original batch results below are retained as history; scheduling and
+production delivery remain disabled.
+
 Status: **PARTIALLY COMPLETE**. No billing was enabled, no production data was
 changed, no workflow was pushed/activated, and no autonomous score delivery is
 claimed. This replaces the earlier optional Cloud Run/Cloud Functions proposal.

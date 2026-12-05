@@ -1,0 +1,14 @@
+{
+  "source": "Wikidata",
+  "license": "CC0-1.0",
+  "teams": 27,
+  "players": 20,
+  "reviewRequired": 5,
+  "duplicatesThisRun": 0,
+  "requestsThisRun": 12,
+  "stopReason": null,
+  "productionImports": 0,
+  "relationshipsUnresolved": 44,
+  "relationshipsVerified": 4,
+  "preparedAtUtc": "2026-12-05T19:50:16Z"
+}

@@ -1160,3 +1160,38 @@ optional server freshness metadata, never kickoff/fetch time as a fake sync time
 checks passed. Native Xcode compilation and real scheduled execution remain
 pending. Overall status is PARTIALLY COMPLETE; live delivery is BLOCKED by access,
 rights and deployment review. See [the free-only handoff](Docs/ZERO_COST_DEPLOYMENT.md).
+
+## Catalog import repair and expansion — 5 December 2026
+
+The original two .build identity inputs were valid; the reproduced preview failure
+was missing Admin credentials in the terminal, obscured by a broad error message.
+The iOS plist is not an Admin key. An existing matching-project service account
+outside the repository enabled actual read-only Firestore previews. No private
+credential was copied into the repository or displayed.
+
+Durable CC0 batches under Backend/output/catalog now contain 27 verified team
+identities (16 clubs, 11 senior men's national teams) and 20 players. Server
+previews show CREATE 22 / UPDATE 0 / NO CHANGE 5 for teams, and CREATE 15 / UPDATE 0 /
+NO CHANGE 5 for players. All ten existing records are preserved; 37 new identities
+are in separate CREATE-only approval batches. Actual imports: zero.
+
+Five candidate identities remain under review (four Italian clubs whose linked
+league lacks the required English label, plus Gavi); 44 relationship records are
+unresolved. Four specific 2022 World Cup participation links were verified. Full
+league coverage, current rosters and 2026 participation are not claimed. Historical
+P54 statements now survive preferred current-team claims without becoming current
+affiliations. Existing application abbreviations are preserved.
+
+Five further authorized API-Football checks returned HTTP 200: Free subscription,
+La Liga, 7 historical-season-2024 fixture rows, 3 live rows and 20 team rows. Provider
+responses stayed in memory. The documented 2026 Free season window is 2022–2024;
+this explains season-2026 fixture restrictions without implying that the separate
+live endpoint is universally blocked. Provider publication rights and alternative
+free-source coverage/permissions still need review. No alternative was integrated.
+
+Validation executed: 485 backend tests OK, 24 emulator tests passed, 19 Swift files
+parsed, and 157 model / 63 project / 23 form / 23 replay assertions passed. Native
+Xcode builds remain pending on a Mac. Firebase/rules/frontend files, Spark billing
+and inactive scheduling were unchanged. No production import, deployment or push
+occurred. See [the catalog repair handoff](Docs/CATALOG_IMPORT_REPAIR.md) for exact
+preview/approval commands, free-source research and remaining limitations.
