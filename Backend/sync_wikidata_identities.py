@@ -10,6 +10,7 @@ import os
 import plistlib
 import re
 import hashlib
+import sys
 from pathlib import Path
 
 from firebase_admin import firestore
@@ -118,10 +119,17 @@ def load_records(path, kind):
     if not isinstance(records, list) or not 1 <= len(records) <= 100:
         raise ValidationError("Use one atomic input chunk with 1 to 100 prepared Wikidata records.")
     _validate_records(kind, records)
+    if kind == "players":
+        from catalog_quality import position_issue
+        for record in records:
+            if position_issue(record["position"]):
+                raise ValidationError("Player position requires source review: wikidata_" + record["wikidataId"] + ". No guessed replacement is accepted.")
     return records
 
 
 def main(argv=None):
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="backslashreplace")
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     parser.add_argument("--kind", choices=("teams", "players"), required=True)
     parser.add_argument("--input", required=True, help="Prepared Wikidata-only JSON, not provider responses.")

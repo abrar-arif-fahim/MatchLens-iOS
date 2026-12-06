@@ -1,0 +1,304 @@
+{
+  "candidates": [
+    {
+      "kind": "teams",
+      "name": "Club Atlético Osasuna",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Rayo Vallecano",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Real Sociedad",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Sevilla FC",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Valencia CF",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Elche CF",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Racing de Santander",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Villarreal CF",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Deportivo Alavés",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "FC Barcelona",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Real Madrid Club de Fútbol",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Athletic Club",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Atlético Madrid",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Real Betis Balompié",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "RC Celta de Vigo",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Deportivo de A Coruña",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "RCD Espanyol de Barcelona",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Getafe CF",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Levante UD",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Málaga CF",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Borussia Mönchengladbach",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "Bayer 04 Leverkusen",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "1. FC Köln",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "1. FSV Mainz 05",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "SC Freiburg",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "1. FC Union Berlin",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "FC Augsburg",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "FC Bayern Munich",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "SC Paderborn 07",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "TSG 1899 Hoffenheim",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "Schalke 04",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "Eintracht Frankfurt",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "Borussia Dortmund",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "VfB Stuttgart",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "Hamburger SV",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "SV Werder Bremen",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "SV Elversberg",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "RB Leipzig",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "Paris FC",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "RC Strasbourg Alsace",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Olympique de Marseille",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "AS Monaco FC",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "AJ Auxerre",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "OGC Nice",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "R.C. Lens",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Stade Rennais F.C.",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Lille OSC",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Toulouse FC",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Le Mans F.C.",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Stade Brestois 29",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Le Havre AC",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Paris Saint-Germain FC",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "F.C. Lorient",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "ES Troyes AC",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Olympique Lyonnais",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Angers SCO",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "national",
+      "name": "Croatia men's national football team",
+      "scope": "worldCup2022"
+    },
+    {
+      "kind": "national",
+      "name": "Morocco men's national football team",
+      "scope": "worldCup2022"
+    },
+    {
+      "kind": "national",
+      "name": "France men's national association football team",
+      "scope": "worldCup2022"
+    },
+    {
+      "kind": "national",
+      "name": "Argentina national football team",
+      "scope": "worldCup2022"
+    }
+  ]
+}

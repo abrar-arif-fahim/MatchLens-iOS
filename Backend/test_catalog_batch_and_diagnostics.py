@@ -124,6 +124,7 @@ class BatchClient(FakeClient):
     def __init__(self):
         super().__init__()
         self.requests_used = 0
+        self.max_requests = 100
 
     def search_competition(self, name):
         return [{"wikidataId": "Q100", "label": "La Liga"}]
@@ -249,6 +250,18 @@ class BulkPreparationTests(unittest.TestCase):
         row = sync.load_records(self.output / "teams_prepared.json", "teams")[0]
         self.assertEqual(row["shortName"], "FCT")
         self.assertEqual(row["name"], "Fictional FC")
+
+    def test_windows_ascii_console_cannot_abort_multilingual_discovery(self):
+        buffer = io.BytesIO()
+        writer = io.TextIOWrapper(buffer, encoding="ascii")
+        def fake_run(*args, **kwargs):
+            print("Fictional \u0130 Name")
+            return {"stopReason": None}
+        with patch.object(batch, "CatalogClient"), patch.object(batch, "run_candidates", side_effect=fake_run), redirect_stdout(writer):
+            self.assertEqual(batch.main(["--discover", "--candidates", "fictional.json"]), 0)
+        writer.flush()
+        self.assertIn("Fictional \u0130 Name", buffer.getvalue().decode("utf-8"))
+        writer.close()
 
     def test_national_name_normalization_does_not_accept_womens_team(self):
         self.assertEqual(batch.national_name("Example men's national association football team"),

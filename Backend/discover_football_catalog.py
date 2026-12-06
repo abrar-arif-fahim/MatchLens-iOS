@@ -113,10 +113,11 @@ class CatalogClient:
         if (not isinstance(identifiers, list) or len(identifiers) > 40
                 or any(not valid_id(value) for value in identifiers)):
             raise ValidationError("Batch entity requests accept at most 40 canonical Q-IDs.")
-        missing = sorted(set(identifiers) - self.entities.keys())
+        missing = sorted(key for key in set(identifiers) if key not in self.entities
+                         or not any(self.entities[key].get("labels", {}).get(lang) for lang in ("en", "mul")))
         if missing:
             data = self._json("https://www.wikidata.org/w/api.php?" + urlencode({
-                "action": "wbgetentities", "ids": "|".join(missing), "languages": "en",
+                "action": "wbgetentities", "ids": "|".join(missing), "languages": "en|mul",
                 "props": "labels|descriptions|aliases|claims", "format": "json"}))
             rows = data.get("entities")
             if not isinstance(rows, dict):
@@ -140,7 +141,7 @@ class CatalogClient:
             if "|" in title: raise ValidationError("Candidate title cannot contain an API separator.")
         data = self._json("https://www.wikidata.org/w/api.php?" + urlencode({
             "action": "wbgetentities", "sites": "enwiki", "titles": "|".join(titles),
-            "languages": "en", "props": "labels|descriptions|aliases|claims", "format": "json"}))
+            "languages": "en|mul", "props": "labels|descriptions|aliases|claims", "format": "json"}))
         rows = data.get("entities")
         if not isinstance(rows, dict): raise ValidationError("Title lookup returned an incomplete entity response.")
         for row in rows.values():
@@ -239,7 +240,7 @@ def query_page(client, reference, *, kind="teams", team_id=None, cursor=None, li
     elif team_kind == "national":
         # An edition already lists its participants. Reuse those exact claims
         # instead of sending a redundant SPARQL request.
-        identifiers = sorted(value for value in statement_ids(client.get_entity(competition), "P1923")
+        identifiers = sorted(value for value in statement_ids(client.get_entity(competition), "P1923", classification=True)
                              if cursor is None or value > cursor)
         return {"ids": identifiers[:limit], "hasMore": len(identifiers) > limit,
                 "nextCursor": identifiers[limit - 1] if len(identifiers) > limit else None,
@@ -297,17 +298,29 @@ def relationship(entity, property_id, target_id, reference):
     for statement in statements:
         if not isinstance(statement, dict) or statement.get("rank") == "deprecated":
             continue
-        value = statement.get("mainsnak", {}).get("datavalue", {}).get("value", {})
+        snak = statement.get("mainsnak")
+        data = snak.get("datavalue") if isinstance(snak, dict) else None
+        value = data.get("value", {}) if isinstance(data, dict) else {}
         if not isinstance(value, dict) or value.get("id") != target_id:
             continue
         boundaries = {}
+        date_evidence = {}
         qualifiers = statement.get("qualifiers", {})
         for prop, name in (("P580", "startDate"), ("P582", "endDate")):
             snaks = qualifiers.get(prop, []) if isinstance(qualifiers, dict) else []
+            date_evidence[name] = []
+            for snak in snaks if isinstance(snaks, list) else []:
+                data = snak.get("datavalue") if isinstance(snak, dict) else None
+                raw = data.get("value", {}) if isinstance(data, dict) else {}
+                if isinstance(raw, dict):
+                    # Preserve the source's precision (including year-only dates)
+                    # without turning an uncertain year into an invented day.
+                    date_evidence[name].append({key: raw.get(key) for key in ("time", "precision", "calendarmodel", "before", "after")})
             if not isinstance(snaks, list) or len(snaks) != 1:
                 boundaries[name] = None
                 continue
-            value = snaks[0].get("datavalue", {}).get("value", {}) if isinstance(snaks[0], dict) else {}
+            data = snaks[0].get("datavalue") if isinstance(snaks[0], dict) else None
+            value = data.get("value", {}) if isinstance(data, dict) else {}
             raw = value.get("time") if isinstance(value, dict) else None
             try:
                 if (not isinstance(raw, str) or not re.fullmatch(r"\+[0-9]{4}-[0-9]{2}-[0-9]{2}T00:00:00Z", raw)
@@ -328,8 +341,10 @@ def relationship(entity, property_id, target_id, reference):
             else:
                 reason = "Qualified relationship does not overlap the selected interval."
         candidates.append({"subjectId": "wikidata_" + entity["id"], "targetId": "wikidata_" + target_id,
+                           "statementId": statement.get("id") if isinstance(statement.get("id"), str) else None,
                            "property": property_id, "startDate": start.isoformat() if start else None,
                            "endDate": end.isoformat() if end else None, "status": status, "reason": reason,
+                           "dateEvidence": date_evidence,
                            "source": "Wikidata", "license": "CC0-1.0"})
     return candidates or [{"subjectId": "wikidata_" + entity["id"], "targetId": "wikidata_" + target_id,
                            "property": property_id, "status": "REVIEW REQUIRED", "reason": "Relationship statement missing.",
@@ -375,7 +390,7 @@ def prepare_candidate(client, identifier, reference, *, kind="teams", team_id=No
         record = prepare_wikidata_identity(kind, identity_reference, client.get_entity)
         if team_kind == "national":
             edition = client.get_entity(reference["competitionWikidataId"])
-            participants = statement_ids(edition, "P1923")
+            participants = statement_ids(edition, "P1923", classification=True)
             if identifier not in participants:
                 raise ValidationError("National team is not a stated participant in the reviewed edition.")
             links = [{"subjectId": record["teamId"], "targetId": "wikidata_" + edition["id"],

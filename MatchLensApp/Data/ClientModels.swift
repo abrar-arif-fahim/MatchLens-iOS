@@ -124,6 +124,18 @@ struct DocumentFields {
 }
 struct PlayerRecord: Identifiable, Sendable {
     let id: String, wikidataId: String, name: String, dateOfBirth: String, nationality: String, position: String
+    // Keep source values for provenance; never infer a replacement football role.
+    var displayPosition: String {
+        let allowed: Set<String> = ["forward", "striker", "centre forward", "center forward", "winger",
+            "midfielder", "attacking midfielder", "defensive midfielder", "central midfielder",
+            "defender", "centre back", "center back", "full back", "left back", "right back",
+            "wing back", "goalkeeper", "second striker", "sweeper", "left winger", "right winger"]
+        let terms = position.split(separator: ";", omittingEmptySubsequences: false).map {
+            ClientPresentation.normalized(String($0)).replacingOccurrences(of: "-", with: " ")
+                .trimmingCharacters(in: .whitespacesAndNewlines)
+        }
+        return terms.allSatisfy { allowed.contains($0) } ? position : "Position unavailable — source review required"
+    }
     init(id: String, data: [String: Any]) throws {
         let f = DocumentFields(data: data)
         try f.require(["wikidataId", "name", "dateOfBirth", "nationality", "position", "source"])

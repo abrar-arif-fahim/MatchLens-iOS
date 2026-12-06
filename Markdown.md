@@ -1195,3 +1195,41 @@ Xcode builds remain pending on a Mac. Firebase/rules/frontend files, Spark billi
 and inactive scheduling were unchanged. No production import, deployment or push
 occurred. See [the catalog repair handoff](Docs/CATALOG_IMPORT_REPAIR.md) for exact
 preview/approval commands, free-source research and remaining limitations.
+
+## Bulk CC0 catalog expansion and source quality — 6 December 2026
+
+Actual Firestore read-only verification confirms 27 teams and 20 players; all 47
+original managed documents match the imported snapshot. No production writes
+were performed in this development batch.
+
+The expanded prepared catalog contains 114 teams (80 clubs, 34 senior national
+teams) and 98 quality-filtered players. Actual previews show teams CREATE 87 /
+UPDATE 0 / NO CHANGE 27, and players CREATE 84 / UPDATE 0 / NO CHANGE 14. Six
+existing players are held for position review and remain untouched in Firestore.
+There are 171 new identities in separate CREATE-only approval files, each below
+100 records. Totals after approved imports would be 114 teams and 104 players.
+
+A fresh Wikidata check still links Kevin De Bruyne's P413 to the natural-number
+entity labeled 10. Numeric, historical and unfamiliar positions are now held;
+no replacement role is invented. A suspicious canonical Onana label is also held.
+Citizenship P27 remains distinct from sporting nationality. Raw values, statement
+IDs and affiliation date precision are preserved in separate CC0 evidence.
+The original import files remain as history; new filtered files should be used.
+
+Language-neutral Wikidata labels resolve the Serie A discovery blocker. UTF-8
+console output fixes the Windows failure on Turkish names. New edition checks
+separate explicit P1923 source claims from generic historical P118 membership.
+Three domestic editions have checked participant claims; Premier League/Serie A
+participation and 2026 World Cup classification remain under review. The source
+only lists four inspected 2022 World Cup participants. Full current-season
+coverage and independently corroborated rosters are not claimed.
+
+Swift preserves raw fields, computes position fallbacks and labels citizenship
+explicitly. Actual public read-back and expanded batches passed the real Swift
+model initializers offline. Executed: 498 backend tests OK, 24 emulator tests,
+19 Swift parses, 157 model / 63 project / 23 form / 23 replay checks and the new
+catalog contract checks. Native Xcode/SwiftUI interaction testing remains pending.
+
+No API-Football requests, paid services, billing changes, rule/index deployments,
+scheduler activation or pushes occurred. See [the expansion handoff](Docs/CATALOG_EXPANSION.md)
+for reviewed scope, quality concerns, evidence files and exact manual commands.

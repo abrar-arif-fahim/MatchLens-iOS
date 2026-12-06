@@ -1,0 +1,16 @@
+{
+  "checkedAtUtc": "2026-12-06T09:50:47Z",
+  "playerWikidataId": "Q357984",
+  "property": "P413",
+  "source": "Wikidata",
+  "license": "CC0-1.0",
+  "claims": [
+    {
+      "wikidataId": "Q23806",
+      "label": "10",
+      "description": "natural number"
+    }
+  ],
+  "requests": 2,
+  "productionChanges": 0
+}

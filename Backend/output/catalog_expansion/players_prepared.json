@@ -1,0 +1,886 @@
+{
+  "players": [
+    {
+      "documentId": "wikidata_Q107365",
+      "wikidataId": "Q107365",
+      "name": "Manuel Neuer",
+      "dateOfBirth": "1986-03-27",
+      "nationality": "Germany",
+      "position": "goalkeeper",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q107766903",
+      "wikidataId": "Q107766903",
+      "name": "Levi Colwill",
+      "dateOfBirth": "2003-02-26",
+      "nationality": "United Kingdom",
+      "position": "centre-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q112170256",
+      "wikidataId": "Q112170256",
+      "name": "Désiré Doué",
+      "dateOfBirth": "2005-06-03",
+      "nationality": "France; Ivory Coast",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q113551733",
+      "wikidataId": "Q113551733",
+      "name": "João Neves",
+      "dateOfBirth": "2004-09-27",
+      "nationality": "Portugal",
+      "position": "defensive midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q113704154",
+      "wikidataId": "Q113704154",
+      "name": "Lamine Yamal",
+      "dateOfBirth": "2007-07-13",
+      "nationality": "Equatorial Guinea; Morocco; Spain",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q127452",
+      "wikidataId": "Q127452",
+      "name": "Dani Carvajal",
+      "dateOfBirth": "1992-01-11",
+      "nationality": "Spain",
+      "position": "full-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q131234",
+      "wikidataId": "Q131234",
+      "name": "Toni Kroos",
+      "dateOfBirth": "1990-01-04",
+      "nationality": "Germany",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q133903",
+      "wikidataId": "Q133903",
+      "name": "Virgil van Dijk",
+      "dateOfBirth": "1991-07-08",
+      "nationality": "Kingdom of the Netherlands",
+      "position": "defender",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q13865408",
+      "wikidataId": "Q13865408",
+      "name": "Joshua Kimmich",
+      "dateOfBirth": "1995-02-08",
+      "nationality": "Canda",
+      "position": "defender; midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q14831282",
+      "wikidataId": "Q14831282",
+      "name": "Giovanni Di Lorenzo",
+      "dateOfBirth": "1993-08-04",
+      "nationality": "Italy",
+      "position": "defender",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q151269",
+      "wikidataId": "Q151269",
+      "name": "Robert Lewandowski",
+      "dateOfBirth": "1988-08-21",
+      "nationality": "Poland",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q160472",
+      "wikidataId": "Q160472",
+      "name": "Marc-André ter Stegen",
+      "dateOfBirth": "1992-04-30",
+      "nationality": "Germany",
+      "position": "goalkeeper",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q16063229",
+      "wikidataId": "Q16063229",
+      "name": "Andreas Christensen",
+      "dateOfBirth": "1996-04-10",
+      "nationality": "Kingdom of Denmark",
+      "position": "centre-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q161089",
+      "wikidataId": "Q161089",
+      "name": "İlkay Gündoğan",
+      "dateOfBirth": "1990-10-24",
+      "nationality": "Germany",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q16499882",
+      "wikidataId": "Q16499882",
+      "name": "Leroy Sané",
+      "dateOfBirth": "1996-01-11",
+      "nationality": "Germany; Senegal",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q16902219",
+      "wikidataId": "Q16902219",
+      "name": "Martin Ødegaard",
+      "dateOfBirth": "1998-12-17",
+      "nationality": "Norway",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q18237361",
+      "wikidataId": "Q18237361",
+      "name": "Alisson Becker",
+      "dateOfBirth": "1992-10-02",
+      "nationality": "Brazil",
+      "position": "goalkeeper",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q19509544",
+      "wikidataId": "Q19509544",
+      "name": "Federico Valverde",
+      "dateOfBirth": "1998-07-22",
+      "nationality": "Uruguay",
+      "position": "midfielder; right-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q19518278",
+      "wikidataId": "Q19518278",
+      "name": "Diogo Jota",
+      "dateOfBirth": "1996-12-04",
+      "nationality": "Portugal",
+      "position": "forward; winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q19560313",
+      "wikidataId": "Q19560313",
+      "name": "Dani Olmo",
+      "dateOfBirth": "1998-05-07",
+      "nationality": "Spain",
+      "position": "attacking midfielder; midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q19708656",
+      "wikidataId": "Q19708656",
+      "name": "Gabriel Jesus",
+      "dateOfBirth": "1997-04-03",
+      "nationality": "Brazil",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q19898898",
+      "wikidataId": "Q19898898",
+      "name": "Frenkie de Jong",
+      "dateOfBirth": "1997-05-12",
+      "nationality": "Kingdom of the Netherlands",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q20090225",
+      "wikidataId": "Q20090225",
+      "name": "Nicolò Barella",
+      "dateOfBirth": "1997-02-07",
+      "nationality": "Italy",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q20204829",
+      "wikidataId": "Q20204829",
+      "name": "Federico Dimarco",
+      "dateOfBirth": "1997-11-10",
+      "nationality": "Italy",
+      "position": "defender",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q2025900",
+      "wikidataId": "Q2025900",
+      "name": "John Stones",
+      "dateOfBirth": "1994-05-28",
+      "nationality": "United Kingdom",
+      "position": "centre-back; defensive midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q20723878",
+      "wikidataId": "Q20723878",
+      "name": "Dayot Upamecano",
+      "dateOfBirth": "1998-10-27",
+      "nationality": "France",
+      "position": "centre-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q20830808",
+      "wikidataId": "Q20830808",
+      "name": "Gianluigi Donnarumma",
+      "dateOfBirth": "1999-02-25",
+      "nationality": "Italy",
+      "position": "goalkeeper",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q20851003",
+      "wikidataId": "Q20851003",
+      "name": "Ousmane Dembélé",
+      "dateOfBirth": "1997-05-15",
+      "nationality": "France",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q20994118",
+      "wikidataId": "Q20994118",
+      "name": "Rodri",
+      "dateOfBirth": "1996-06-22",
+      "nationality": "Spain",
+      "position": "defensive midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q21484126",
+      "wikidataId": "Q21484126",
+      "name": "Lautaro Martínez",
+      "dateOfBirth": "1997-08-22",
+      "nationality": "Argentina",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q21621168",
+      "wikidataId": "Q21621168",
+      "name": "Rúben Dias",
+      "dateOfBirth": "1997-05-14",
+      "nationality": "Portugal",
+      "position": "centre-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q21621995",
+      "wikidataId": "Q21621995",
+      "name": "Kylian Mbappé",
+      "dateOfBirth": "1998-12-20",
+      "nationality": "France",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q22279773",
+      "wikidataId": "Q22279773",
+      "name": "Christian Pulisic",
+      "dateOfBirth": "1998-09-18",
+      "nationality": "Croatia; United States",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q22951255",
+      "wikidataId": "Q22951255",
+      "name": "Marcus Rashford",
+      "dateOfBirth": "1997-10-31",
+      "nationality": "United Kingdom",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q23540953",
+      "wikidataId": "Q23540953",
+      "name": "Alphonso Davies",
+      "dateOfBirth": "2000-11-02",
+      "nationality": "Canada; Liberia",
+      "position": "full-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q23762815",
+      "wikidataId": "Q23762815",
+      "name": "Dušan Vlahović",
+      "dateOfBirth": "2000-01-28",
+      "nationality": "Serbia",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q23899393",
+      "wikidataId": "Q23899393",
+      "name": "Manuel Locatelli",
+      "dateOfBirth": "1998-01-08",
+      "nationality": "Italy",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q25175970",
+      "wikidataId": "Q25175970",
+      "name": "Gabriel Magalhães",
+      "dateOfBirth": "1997-12-19",
+      "nationality": "Brazil",
+      "position": "defender",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q25253293",
+      "wikidataId": "Q25253293",
+      "name": "Victor Osimhen",
+      "dateOfBirth": "1998-12-29",
+      "nationality": "Nigeria",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q26255506",
+      "wikidataId": "Q26255506",
+      "name": "Diogo Dalot",
+      "dateOfBirth": "1999-03-18",
+      "nationality": "Portugal",
+      "position": "full-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q26932598",
+      "wikidataId": "Q26932598",
+      "name": "Achraf Hakimi",
+      "dateOfBirth": "1998-11-04",
+      "nationality": "Morocco; Spain",
+      "position": "full-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q27310755",
+      "wikidataId": "Q27310755",
+      "name": "Kai Havertz",
+      "dateOfBirth": "1999-06-11",
+      "nationality": "Germany",
+      "position": "attacking midfielder; forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q27569376",
+      "wikidataId": "Q27569376",
+      "name": "Trent Alexander-Arnold",
+      "dateOfBirth": "1998-10-07",
+      "nationality": "United Kingdom",
+      "position": "full-back; midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q28861547",
+      "wikidataId": "Q28861547",
+      "name": "Raphinha",
+      "dateOfBirth": "1996-12-14",
+      "nationality": "Brazil",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q28967995",
+      "wikidataId": "Q28967995",
+      "name": "Erling Haaland",
+      "dateOfBirth": "2000-07-21",
+      "nationality": "Norway",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q29624459",
+      "wikidataId": "Q29624459",
+      "name": "Scott McTominay",
+      "dateOfBirth": "1996-12-08",
+      "nationality": "United Kingdom",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q29950055",
+      "wikidataId": "Q29950055",
+      "name": "Éder Militão",
+      "dateOfBirth": "1998-01-18",
+      "nationality": "Brazil",
+      "position": "centre-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q30007142",
+      "wikidataId": "Q30007142",
+      "name": "Declan Rice",
+      "dateOfBirth": "1999-01-14",
+      "nationality": "United Kingdom",
+      "position": "defensive midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q30036972",
+      "wikidataId": "Q30036972",
+      "name": "Pedro Neto",
+      "dateOfBirth": "2000-03-09",
+      "nationality": "Portugal",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q30055335",
+      "wikidataId": "Q30055335",
+      "name": "Rafael Leão",
+      "dateOfBirth": "1999-06-10",
+      "nationality": "Portugal",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q30134278",
+      "wikidataId": "Q30134278",
+      "name": "Dominik Szoboszlai",
+      "dateOfBirth": "2000-10-25",
+      "nationality": "Hungary",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q30729096",
+      "wikidataId": "Q30729096",
+      "name": "Phil Foden",
+      "dateOfBirth": "2000-05-28",
+      "nationality": "United Kingdom",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q33297140",
+      "wikidataId": "Q33297140",
+      "name": "Alexis Mac Allister",
+      "dateOfBirth": "1998-12-24",
+      "nationality": "Argentina",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q36184031",
+      "wikidataId": "Q36184031",
+      "name": "Gregor Kobel",
+      "dateOfBirth": "1997-12-06",
+      "nationality": "Switzerland",
+      "position": "goalkeeper",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q38000669",
+      "wikidataId": "Q38000669",
+      "name": "Mason Mount",
+      "dateOfBirth": "1999-01-10",
+      "nationality": "United Kingdom",
+      "position": "attacking midfielder; central midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q39076401",
+      "wikidataId": "Q39076401",
+      "name": "Reece James",
+      "dateOfBirth": "1999-12-08",
+      "nationality": "United Kingdom",
+      "position": "full-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q39230",
+      "wikidataId": "Q39230",
+      "name": "Marquinhos",
+      "dateOfBirth": "1994-05-14",
+      "nationality": "Brazil; Portugal",
+      "position": "centre-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q42728914",
+      "wikidataId": "Q42728914",
+      "name": "Rodrygo",
+      "dateOfBirth": "2001-01-09",
+      "nationality": "Brazil; Spain",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q44297797",
+      "wikidataId": "Q44297797",
+      "name": "Ferran Torres",
+      "dateOfBirth": "2000-02-29",
+      "nationality": "Spain",
+      "position": "forward; winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q455462",
+      "wikidataId": "Q455462",
+      "name": "Antoine Griezmann",
+      "dateOfBirth": "1991-03-21",
+      "nationality": "France",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q46372260",
+      "wikidataId": "Q46372260",
+      "name": "Darwin Núñez",
+      "dateOfBirth": "1999-06-24",
+      "nationality": "Uruguay",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q46951844",
+      "wikidataId": "Q46951844",
+      "name": "Aurélien Tchouaméni",
+      "dateOfBirth": "2000-01-27",
+      "nationality": "France",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q47170176",
+      "wikidataId": "Q47170176",
+      "name": "Jules Koundé",
+      "dateOfBirth": "1998-11-12",
+      "nationality": "France",
+      "position": "defender",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q483837",
+      "wikidataId": "Q483837",
+      "name": "Luka Modrić",
+      "dateOfBirth": "1985-09-09",
+      "nationality": "Croatia",
+      "position": "attacking midfielder; central midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q4979316",
+      "wikidataId": "Q4979316",
+      "name": "Bruno Fernandes",
+      "dateOfBirth": "1994-09-08",
+      "nationality": "Portugal",
+      "position": "attacking midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q514427",
+      "wikidataId": "Q514427",
+      "name": "Granit Xhaka",
+      "dateOfBirth": "1992-09-27",
+      "nationality": "Switzerland",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q520721",
+      "wikidataId": "Q520721",
+      "name": "Leon Goretzka",
+      "dateOfBirth": "1995-02-06",
+      "nationality": "Germany",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q56257870",
+      "wikidataId": "Q56257870",
+      "name": "Ryan Gravenberch",
+      "dateOfBirth": "2002-05-16",
+      "nationality": "Kingdom of the Netherlands",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q56332606",
+      "wikidataId": "Q56332606",
+      "name": "Ronald Araújo",
+      "dateOfBirth": "1999-03-07",
+      "nationality": "Uruguay",
+      "position": "centre-back; defender",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q56424307",
+      "wikidataId": "Q56424307",
+      "name": "Karim Adeyemi",
+      "dateOfBirth": "2002-01-18",
+      "nationality": "Germany",
+      "position": "forward; winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q56868118",
+      "wikidataId": "Q56868118",
+      "name": "William Saliba",
+      "dateOfBirth": "2001-03-24",
+      "nationality": "France",
+      "position": "defender",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q59209505",
+      "wikidataId": "Q59209505",
+      "name": "Jérémy Doku",
+      "dateOfBirth": "2002-05-27",
+      "nationality": "Belgium",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q59306386",
+      "wikidataId": "Q59306386",
+      "name": "Bukayo Saka",
+      "dateOfBirth": "2001-09-05",
+      "nationality": "United Kingdom",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q59490",
+      "wikidataId": "Q59490",
+      "name": "Serge Gnabry",
+      "dateOfBirth": "1995-07-14",
+      "nationality": "Germany; Ivory Coast",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q602525",
+      "wikidataId": "Q602525",
+      "name": "Roberto Firmino",
+      "dateOfBirth": "1991-10-02",
+      "nationality": "Brazil",
+      "position": "attacking midfielder; forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q61460651",
+      "wikidataId": "Q61460651",
+      "name": "Gabriel Martinelli",
+      "dateOfBirth": "2001-06-18",
+      "nationality": "Brazil",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q615",
+      "wikidataId": "Q615",
+      "name": "Lionel Messi",
+      "dateOfBirth": "1987-06-24",
+      "nationality": "Argentina; Italy; Spain",
+      "position": "forward; midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q616664",
+      "wikidataId": "Q616664",
+      "name": "Casemiro",
+      "dateOfBirth": "1992-02-23",
+      "nationality": "Brazil",
+      "position": "defensive midfielder; midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q61780902",
+      "wikidataId": "Q61780902",
+      "name": "Khvicha Kvaratskhelia",
+      "dateOfBirth": "2001-02-12",
+      "nationality": "Georgia",
+      "position": "forward; midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q62960177",
+      "wikidataId": "Q62960177",
+      "name": "Eduardo Camavinga",
+      "dateOfBirth": "2002-11-10",
+      "nationality": "Angola; Democratic Republic of the Congo; France",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q6413296",
+      "wikidataId": "Q6413296",
+      "name": "Kingsley Coman",
+      "dateOfBirth": "1996-06-13",
+      "nationality": "France",
+      "position": "winger",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q6509762",
+      "wikidataId": "Q6509762",
+      "name": "Leandro Trossard",
+      "dateOfBirth": "1994-12-04",
+      "nationality": "Belgium",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q66241169",
+      "wikidataId": "Q66241169",
+      "name": "Jude Bellingham",
+      "dateOfBirth": "2003-06-29",
+      "nationality": "England",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q66818509",
+      "wikidataId": "Q66818509",
+      "name": "Vitinha",
+      "dateOfBirth": "2000-02-13",
+      "nationality": "Portugal",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q67198835",
+      "wikidataId": "Q67198835",
+      "name": "Jeremie Frimpong",
+      "dateOfBirth": "2000-12-10",
+      "nationality": "Kingdom of the Netherlands",
+      "position": "full-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q6789694",
+      "wikidataId": "Q6789694",
+      "name": "Matteo Politano",
+      "dateOfBirth": "1993-08-03",
+      "nationality": "Italy",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q72603655",
+      "wikidataId": "Q72603655",
+      "name": "Amad Diallo",
+      "dateOfBirth": "2002-07-11",
+      "nationality": "Ivory Coast",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q73360",
+      "wikidataId": "Q73360",
+      "name": "Thibaut Courtois",
+      "dateOfBirth": "1992-05-11",
+      "nationality": "Belgium",
+      "position": "goalkeeper",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q73400656",
+      "wikidataId": "Q73400656",
+      "name": "Joško Gvardiol",
+      "dateOfBirth": "2002-01-23",
+      "nationality": "Croatia",
+      "position": "defender",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q763465",
+      "wikidataId": "Q763465",
+      "name": "Hakan Çalhanoğlu",
+      "dateOfBirth": "1994-02-08",
+      "nationality": "Germany; Turkey",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q87715532",
+      "wikidataId": "Q87715532",
+      "name": "Moisés Caicedo",
+      "dateOfBirth": "2001-11-02",
+      "nationality": "Ecuador",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q93563",
+      "wikidataId": "Q93563",
+      "name": "Luke Shaw",
+      "dateOfBirth": "1995-07-12",
+      "nationality": "United Kingdom",
+      "position": "full-back",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q94699949",
+      "wikidataId": "Q94699949",
+      "name": "Florian Wirtz",
+      "dateOfBirth": "2003-05-03",
+      "nationality": "Germany",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q96072055",
+      "wikidataId": "Q96072055",
+      "name": "Jamal Musiala",
+      "dateOfBirth": "2003-02-26",
+      "nationality": "Germany; United Kingdom",
+      "position": "attacking midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q96105248",
+      "wikidataId": "Q96105248",
+      "name": "Enzo Fernández",
+      "dateOfBirth": "2001-01-17",
+      "nationality": "Argentina",
+      "position": "midfielder",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q969725",
+      "wikidataId": "Q969725",
+      "name": "Harry Kane",
+      "dateOfBirth": "1993-07-28",
+      "nationality": "United Kingdom",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q99670930",
+      "wikidataId": "Q99670930",
+      "name": "Bradley Barcola",
+      "dateOfBirth": "2002-09-02",
+      "nationality": "France",
+      "position": "forward",
+      "source": "Wikidata"
+    },
+    {
+      "documentId": "wikidata_Q99760796",
+      "wikidataId": "Q99760796",
+      "name": "Cole Palmer",
+      "dateOfBirth": "2002-05-06",
+      "nationality": "United Kingdom",
+      "position": "attacking midfielder; winger",
+      "source": "Wikidata"
+    }
+  ]
+}

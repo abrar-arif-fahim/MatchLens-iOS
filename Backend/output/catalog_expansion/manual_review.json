@@ -1,0 +1,225 @@
+{
+  "source": "Wikidata",
+  "license": "CC0-1.0",
+  "reviewCount": 29,
+  "records": [
+    {
+      "reviewKey": "candidate:3113348aec4a1731ae03ae370177d95e0f485b23d3f91294b4d2c4fdd49aaaf3",
+      "expectedName": "Gavi",
+      "kind": "players",
+      "scope": "laLiga",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    },
+    {
+      "reviewKey": "quality:players:Q66606355",
+      "expectedName": "Pedri",
+      "kind": "players",
+      "scope": null,
+      "reason": "Historical/ambiguous source position needs review before modern-role display.",
+      "documentId": "wikidata_Q66606355",
+      "rawPosition": "centerhalf"
+    },
+    {
+      "reviewKey": "quality:players:Q28973866",
+      "expectedName": "Vinícius Júnior",
+      "kind": "players",
+      "scope": null,
+      "reason": "Historical/ambiguous source position needs review before modern-role display.",
+      "documentId": "wikidata_Q28973866",
+      "rawPosition": "forward; wing half"
+    },
+    {
+      "reviewKey": "quality:players:Q1354960",
+      "expectedName": "Mohamed Salah",
+      "kind": "players",
+      "scope": null,
+      "reason": "Historical/ambiguous source position needs review before modern-role display.",
+      "documentId": "wikidata_Q1354960",
+      "rawPosition": "forward; wing half; winger"
+    },
+    {
+      "reviewKey": "quality:players:Q357984",
+      "expectedName": "Kevin De Bruyne",
+      "kind": "players",
+      "scope": null,
+      "reason": "Numeric P413 value does not establish a football position; no replacement was invented.",
+      "documentId": "wikidata_Q357984",
+      "rawPosition": "10"
+    },
+    {
+      "reviewKey": "quality:players:Q11571",
+      "expectedName": "Cristiano Ronaldo",
+      "kind": "players",
+      "scope": null,
+      "reason": "Historical/ambiguous source position needs review before modern-role display.",
+      "documentId": "wikidata_Q11571",
+      "rawPosition": "forward; wing half"
+    },
+    {
+      "reviewKey": "quality:players:Q142794",
+      "expectedName": "Neymar",
+      "kind": "players",
+      "scope": null,
+      "reason": "Historical/ambiguous source position needs review before modern-role display.",
+      "documentId": "wikidata_Q142794",
+      "rawPosition": "wing half"
+    },
+    {
+      "reviewKey": "candidate:93afe28417d158cb073dd7907b002403cb112c8284e67986c3448694de46cd02",
+      "expectedName": "Ederson",
+      "kind": "players",
+      "scope": "premierLeague",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    },
+    {
+      "reviewKey": "candidate:f3ed62debbd8fe7806a317bd5ca8a98a168a28d253c0c84e3da7ac99000a42eb",
+      "expectedName": "Sadio Mané",
+      "kind": "players",
+      "scope": "premierLeague",
+      "reason": "Q209942: Player facts or scoped historical relationship could not be verified."
+    },
+    {
+      "reviewKey": "candidate:c5696e3909d33630cc5004a14b5cf07f2f22c6ed26ca317f7f03baded4f5347e",
+      "expectedName": "Andrew Robertson",
+      "kind": "players",
+      "scope": "premierLeague",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    },
+    {
+      "reviewKey": "candidate:be0cc80005ef160c7cdf08e8a2eaf5987122180bb6786efa703850b08405bf9a",
+      "expectedName": "Luis Díaz",
+      "kind": "players",
+      "scope": "premierLeague",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    },
+    {
+      "reviewKey": "candidate:2fe5ee7dffe3e21254673e8700fffffeacbdd78336395a21776f2075aff5ef78",
+      "expectedName": "Ben White",
+      "kind": "players",
+      "scope": "premierLeague",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    },
+    {
+      "reviewKey": "candidate:a10e96e28c777010b357967fd41b584f8b828e5a67f0e561a275e83336a149bf",
+      "expectedName": "Marc Cucurella",
+      "kind": "players",
+      "scope": "premierLeague",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    },
+    {
+      "reviewKey": "candidate:c02f23b34768e92df034ee31a19a54f0886c61e2279194171692c8bce8472bdb",
+      "expectedName": "Bernardo Silva",
+      "kind": "players",
+      "scope": "premierLeague",
+      "reason": "Q15521306: Player facts or scoped historical relationship could not be verified."
+    },
+    {
+      "reviewKey": "candidate:f66edff701cc34e7773a5d5b1a6cd58aa252f6b86885b14492332f749adc53db",
+      "expectedName": "Julián Álvarez",
+      "kind": "players",
+      "scope": "premierLeague",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    },
+    {
+      "reviewKey": "candidate:456db5960debb013207682ec6cd919fe36064dda21ba54b001384c65ab459e94",
+      "expectedName": "VfL Wolfsburg",
+      "kind": "teams",
+      "scope": "bundesliga",
+      "reason": "Q101859: Team has no non-deprecated relationship with the reviewed league."
+    },
+    {
+      "reviewKey": "candidate:d915acba3a83452203faad52cd0bfe3a6d499ab2c1416cc668f123bbfb2ad399",
+      "expectedName": "Julian Brandt",
+      "kind": "players",
+      "scope": "bundesliga",
+      "reason": "Q3189078: Player facts or scoped historical relationship could not be verified."
+    },
+    {
+      "reviewKey": "candidate:b02d4a69d0f1cb5c6e254eb1aa2278edf497b9089be0e9309467d2dd59d82231",
+      "expectedName": "Alejandro Grimaldo",
+      "kind": "players",
+      "scope": "bundesliga",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    },
+    {
+      "reviewKey": "candidate:243ce56f8f9279b61309199882a890d80b662188c97f14801e8bf80c5091a067",
+      "expectedName": "Gleison Bremer",
+      "kind": "players",
+      "scope": "serieA",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    },
+    {
+      "reviewKey": "candidate:a6f7246ab6f59e26a7be798b7ec83d53d98a20b99ede2427203e330c83f0515a",
+      "expectedName": "Theo Hernandez",
+      "kind": "players",
+      "scope": "serieA",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    },
+    {
+      "reviewKey": "candidate:a7a1482ad24f12e22d18f333b24be0ca190b6c1819487d3052618a1859f0fda3",
+      "expectedName": "AS Monaco FC",
+      "kind": "teams",
+      "scope": "ligue1",
+      "reason": "Q180305: Team country differs from the selected league."
+    },
+    {
+      "reviewKey": "candidate:74eac45cc223282940078087b888889912788508b96e05296ece8c0731adae8e",
+      "expectedName": "FC Nantes",
+      "kind": "teams",
+      "scope": "ligue1",
+      "reason": "Q192071: Team has no non-deprecated relationship with the reviewed league."
+    },
+    {
+      "reviewKey": "candidate:f6497c9c002737b3a2d2fbd1e389c927e541583a3ee45127375d46cb63363930",
+      "expectedName": "Nuno Mendes",
+      "kind": "players",
+      "scope": "ligue1",
+      "reason": "No matching labeled candidate with an allowed team/player identity."
+    },
+    {
+      "reviewKey": "candidate:7cbea92c53bca558598fb68c47d88bb5c7f4a6931a9250e69a87c2224b95d17c",
+      "expectedName": "Sweden national football team",
+      "kind": "national",
+      "scope": "worldCup2026",
+      "reason": "Q127925698: National country is ambiguous."
+    },
+    {
+      "reviewKey": "candidate:9d2b73720d483b44059c7f0ac98584bf541bec43cb348d121d1805b1751420af",
+      "expectedName": "United States national football team",
+      "kind": "national",
+      "scope": "worldCup2026",
+      "reason": "Q7892588: National country is ambiguous."
+    },
+    {
+      "reviewKey": "candidate:1b468521d3ff35631b12330db98f6d17f75a2003927776530cd7489d27445307",
+      "expectedName": "Canada national football team",
+      "kind": "national",
+      "scope": "worldCup2026",
+      "reason": "Q5029526: National country is ambiguous."
+    },
+    {
+      "reviewKey": "quality:players:Q19116103",
+      "expectedName": "Andrcu Onana",
+      "kind": "players",
+      "scope": null,
+      "reason": "Canonical source label differs from the candidate name; alias-supported identity needs manual label review. Original label preserved.",
+      "documentId": "wikidata_Q19116103",
+      "rawPosition": "goalkeeper"
+    },
+    {
+      "reviewKey": "candidate:960faa4bc980b3db5c1b5bb12c2315f7cc0156e9b3e10c78d9a871da3775a010",
+      "expectedName": "FC Augsburg",
+      "kind": "teams",
+      "scope": "bundesliga",
+      "reason": "Q15755: Team has no non-deprecated relationship with the reviewed league.; Q2749: Classification validation: hierarchy exceeded 30 entities."
+    },
+    {
+      "reviewKey": "candidate:fb9d9c233b2e1b651607523312e16a59f629af61d2849b31eabb13dfb80f6360",
+      "expectedName": "Paris FC",
+      "kind": "teams",
+      "scope": "ligue1",
+      "reason": "Multiple fully validated candidates; no candidate auto-selected."
+    }
+  ],
+  "productionWrites": 0
+}

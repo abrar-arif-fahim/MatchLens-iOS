@@ -6,6 +6,7 @@ separate; historical/unqualified claims are never presented as current rosters.
 
 import argparse
 import json
+import sys
 from pathlib import Path
 from datetime import datetime, timezone
 
@@ -17,7 +18,7 @@ from validate_match_schema import ValidationError, reject_duplicate_fields, requ
 
 
 ROOT = Path(__file__).resolve().parent.parent
-FACTS = {"P31", "P279", "P17", "P131", "P159", "P118", "P1923", "P54", "P21", "P106", "P569", "P27", "P413", "P641"}
+FACTS = {"P31", "P279", "P17", "P131", "P159", "P118", "P1923", "P54", "P21", "P106", "P569", "P27", "P413", "P641", "P3450", "P580", "P582"}
 
 
 def national_name(value):
@@ -37,7 +38,20 @@ def application_short_names():
 
 def prepared_rows(state, kind):
     """Changed identities remain in evidence, but never count as import-ready."""
-    return [row for key, row in state[kind].items() if f"changed:{kind}:{key}" not in state["review"]]
+    from catalog_quality import position_issue
+    return [row for key, row in state[kind].items() if f"changed:{kind}:{key}" not in state["review"]
+            and f"quality:{kind}:{key}" not in state["review"]
+            and (kind != "players" or position_issue(row["position"]) is None)]
+
+
+def review_candidate_labels(state, candidates, entities):
+    """Keep unusual canonical labels as evidence, never rewrite from an alias."""
+    from prepare_multiple_players import normalize_name
+    from discover_team_ids import english_aliases
+    expected = {normalize_name(item["name"]) for item in candidates if item["kind"] == "players"}
+    for key, row in state["players"].items():
+        if normalize_name(row["name"]) not in expected and any(normalize_name(alias) in expected for alias in english_aliases(entities.get(key, {}))):
+            state["review"]["quality:players:" + key] = "Canonical source label differs from the candidate name; alias-supported identity needs manual label review. Original label preserved."
 
 
 def run_candidates(client, candidate_file, output, cache_path, *, refresh=False, title_batch=False):
@@ -72,6 +86,7 @@ def run_candidates(client, candidate_file, output, cache_path, *, refresh=False,
         if not isinstance(cache, dict) or any(not valid_id(k) or not isinstance(v, dict) or v.get("id") != k for k, v in cache.items()):
             raise ValidationError("CC0 cache is invalid.")
         client.entities.update(cache)
+    review_candidate_labels(state, items["candidates"], client.entities)
     duplicates = 0
     def search(name, *, national=False, players=False):
         if not title_batch: return client.search_competition(name)
@@ -117,7 +132,16 @@ def run_candidates(client, candidate_file, output, cache_path, *, refresh=False,
             if refresh or any(club_name(title) not in known_names for title in group):
                 client.get_entities_by_titles(group)
             save()
-        prefetch(client, list(client.entities))
+            print(f"Candidate title cache: {min(start + 8, len(titles))}/{len(titles)}; requests {client.requests_used}/{client.max_requests}", flush=True)
+        # Warm claims for requested identities, not every taxonomy node retained
+        # from earlier runs; recursive cache-wide warming wastes the request cap.
+        requested = {club_name(item["name"]) for item in items["candidates"]}
+        identities = []
+        for key, entity in client.entities.items():
+            try: names = [english_label(entity)] + english_aliases(entity)
+            except WikidataValidationError: continue
+            if any(club_name(name) in requested for name in names): identities.append(key)
+        prefetch(client, identities)
 
     # Resolve a scope once using exact names, statements and country, not result order.
     def reference_for(scope, membership_ids=()):
@@ -176,6 +200,9 @@ def run_candidates(client, candidate_file, output, cache_path, *, refresh=False,
                 except WikidataValidationError:
                     continue  # An unlabeled candidate cannot terminate a valid batch.
                 if not any(normalizer(n) == normalizer(item["name"]) for n in names) or other_section(english_description(entity), description=True):
+                    continue
+                if kind == "players" and normalize_name(english_label(entity)) != normalize_name(item["name"]):
+                    reasons.append(identifier + ": Canonical source name differs from the candidate name; alias-supported identity requires manual label review.")
                     continue
                 try:
                     if item["kind"] == "national":
@@ -281,6 +308,11 @@ def load_state(path):
         for identifier, record in value[kind].items():
             if identifier != record["wikidataId"]:
                 raise ValidationError("Catalog checkpoint identity key is inconsistent.")
+            if kind == "players":
+                from catalog_quality import position_issue
+                issue = position_issue(record["position"])
+                if issue:
+                    value["review"]["quality:players:" + identifier] = issue
     for scope, reference in value["references"].items():
         checked_reference(reference)
         if scope != reference["scope"]:
@@ -406,6 +438,9 @@ def run_batch(client, output, cache_path, *, teams_per_scope=6, players_per_team
 
 
 def main(argv=None):
+    # Windows console encodings can otherwise abort on real player names.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="backslashreplace")
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     parser.add_argument("--discover", action="store_true")
     parser.add_argument("--refresh", action="store_true", help="Recheck current Wikidata claims; quarantine changed identities rather than overwrite them.")

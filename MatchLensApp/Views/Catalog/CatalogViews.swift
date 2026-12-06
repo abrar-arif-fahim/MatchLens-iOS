@@ -38,10 +38,10 @@ struct CatalogView: View {
             let rows = app.players.filter { needle.isEmpty || ClientPresentation.normalized($0.name).contains(needle) }
             ForEach(rows) { player in
                 NavigationLink { PlayerProfileView(playerID: player.id) } label: {
-                    DataNotice(title: player.name, message: player.nationality + " • " + player.position)
+                    DataNotice(title: player.name, message: "Citizenship: " + player.nationality + " • " + player.displayPosition)
                 }.buttonStyle(.plain)
             }
-            if rows.isEmpty && !app.playersLoading { Text("No matching players in the loaded pages.").foregroundStyle(MatchLensStyle.secondary) }
+            if rows.isEmpty && !app.playersLoading && app.playersError == nil { Text("No matching players in the loaded pages.").foregroundStyle(MatchLensStyle.secondary) }
             if app.playersCursor != nil {
                 Button("Load more players") { Task { await app.loadPlayers(more: true) } }.disabled(app.playersLoading)
             }
@@ -60,7 +60,7 @@ struct CatalogView: View {
                     DataNotice(title: team.name, message: team.shortName + " • " + team.country)
                 }.buttonStyle(.plain)
             }
-            if rows.isEmpty && !app.teamsLoading { Text("No matching teams in the loaded pages.").foregroundStyle(MatchLensStyle.secondary) }
+            if rows.isEmpty && !app.teamsLoading && app.teamsError == nil { Text("No matching teams in the loaded pages.").foregroundStyle(MatchLensStyle.secondary) }
             if app.teamsCursor != nil {
                 Button("Load more teams") { Task { await app.loadTeams(more: true) } }.disabled(app.teamsLoading)
             }
@@ -82,9 +82,10 @@ struct PlayerProfileView: View {
                     if loading { ProgressView("Loading player…") }
                     if let player {
                         Text(player.name).font(.largeTitle.bold())
-                        DataNotice(title: "Nationality", message: player.nationality)
+                        DataNotice(title: "Citizenship (Wikidata)", message: player.nationality)
+                        Text("Citizenship does not establish sporting nationality.").font(.caption).foregroundStyle(MatchLensStyle.secondary)
                         DataNotice(title: "Date of birth", message: player.dateOfBirth)
-                        DataNotice(title: "Playing position", message: player.position)
+                        DataNotice(title: "Playing position", message: player.displayPosition)
                         SaveControls(kind: .player, id: player.id)
                         Text("Source: Wikidata • \(player.wikidataId)").font(.caption).foregroundStyle(MatchLensStyle.secondary)
                         DataNotice(title: "Club and statistics", message: "Verified roster and statistics data has not been collected.")

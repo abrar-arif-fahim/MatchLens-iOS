@@ -1,0 +1,2288 @@
+{
+  "checkedAtUtc": "2026-12-06T09:50:50Z",
+  "projectVerified": true,
+  "writesPerformed": 0,
+  "collections": {
+    "teams": {
+      "counts": {
+        "CREATE": 87,
+        "UPDATE": 0,
+        "NO CHANGE": 27
+      },
+      "createFiles": [
+        "Backend/output/catalog_expansion/imports/teams_create_001.json"
+      ],
+      "operations": [
+        {
+          "documentId": "wikidata_Q101959",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q10286",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q10300",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q10315",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q10329",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q10333",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q104761",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q104770",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q10512",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q105254",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q106394",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q1130849",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q12236",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q12297",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q126334",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q131785",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q132885",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q134479",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q134916",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q141971",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q1422",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q1543",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q15789",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q160532",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q164089",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q165141",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q166196",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q166776",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q170566",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q172014",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q172025",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q175309",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q181903",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q181930",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q182740",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q182876",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q184387",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q184602",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q185163",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q18656",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q18708",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q18711",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q18716",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q18741",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q1886",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q1893",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q189723",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q191843",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q194387",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19453",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19467",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19490",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19509",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19516",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19518",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19568",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19571",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q2052",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q207337",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q2074",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q207441",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q210864",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q212564",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q218372",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q223620",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q22707",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q2609",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q2641",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q267245",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q268208",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q2739",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q2768",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q27971",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q2798",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q28089",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q32494",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q328658",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q38245",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q41420",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q42267",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q43310",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q4512",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q47050",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q47762",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q47774",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q483020",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q48911",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q501693",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q50602",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q51974",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q51976",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q543842",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q5794",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q631",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q692691",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q702455",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q704",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q7156",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q79800",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q83459",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q845137",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q8682",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q8687",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q8701",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q8723",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q8749",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q8760",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q8780",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q8806",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q8823",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q8857",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q9616",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q9617",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q987584",
+          "operation": "CREATE",
+          "changedFields": [
+            "teamId",
+            "wikidataId",
+            "name",
+            "shortName",
+            "country",
+            "source"
+          ]
+        }
+      ]
+    },
+    "players": {
+      "counts": {
+        "CREATE": 84,
+        "UPDATE": 0,
+        "NO CHANGE": 14
+      },
+      "createFiles": [
+        "Backend/output/catalog_expansion/imports/players_create_001.json"
+      ],
+      "operations": [
+        {
+          "documentId": "wikidata_Q107365",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q107766903",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q112170256",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q113551733",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q113704154",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q127452",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q131234",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q133903",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q13865408",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q14831282",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q151269",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q160472",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q16063229",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q161089",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q16499882",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q16902219",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q18237361",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19509544",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19518278",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19560313",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19708656",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q19898898",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q20090225",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q20204829",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q2025900",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q20723878",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q20830808",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q20851003",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q20994118",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q21484126",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q21621168",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q21621995",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q22279773",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q22951255",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q23540953",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q23762815",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q23899393",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q25175970",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q25253293",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q26255506",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q26932598",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q27310755",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q27569376",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q28861547",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q28967995",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q29624459",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q29950055",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q30007142",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q30036972",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q30055335",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q30134278",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q30729096",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q33297140",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q36184031",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q38000669",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q39076401",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q39230",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q42728914",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q44297797",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q455462",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q46372260",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q46951844",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q47170176",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q483837",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q4979316",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q514427",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q520721",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q56257870",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q56332606",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q56424307",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q56868118",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q59209505",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q59306386",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q59490",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q602525",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q61460651",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q615",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q616664",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q61780902",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q62960177",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q6413296",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q6509762",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q66241169",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q66818509",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q67198835",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q6789694",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q72603655",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q73360",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q73400656",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q763465",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q87715532",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q93563",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q94699949",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q96072055",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q96105248",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q969725",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        },
+        {
+          "documentId": "wikidata_Q99670930",
+          "operation": "CREATE",
+          "changedFields": [
+            "wikidataId",
+            "name",
+            "dateOfBirth",
+            "nationality",
+            "position",
+            "source"
+          ]
+        },
+        {
+          "documentId": "wikidata_Q99760796",
+          "operation": "NO CHANGE",
+          "changedFields": []
+        }
+      ]
+    }
+  }
+}

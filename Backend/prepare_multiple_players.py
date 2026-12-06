@@ -2,6 +2,7 @@
 
 import json
 import re
+import sys
 import tempfile
 import unicodedata
 from datetime import date
@@ -92,8 +93,12 @@ def get_entity(entity_id, cache):
 
 
 def english_label(entity):
+    # Wikidata stores some international proper names under the language-neutral
+    # "mul" label. This is a supplied label, never a translation we invent.
     labels = entity.get("labels")
     label = labels.get("en") if isinstance(labels, dict) else None
+    if not isinstance(label, dict) and isinstance(labels, dict):
+        label = labels.get("mul")
     value = label.get("value") if isinstance(label, dict) else None
     if not isinstance(value, str) or not value.strip():
         raise ValidationError("An essential English label is unavailable.")
@@ -150,6 +155,14 @@ def birth_date(entity):
 
 
 def readable_claims(entity, property_id, cache):
+    if property_id == "P413":
+        # Reuse the same policy as bulk discovery; keep this script's friendly
+        # validation exception type so one bad player cannot abort the whole run.
+        from catalog_quality import checked_position
+        try:
+            return checked_position(entity, lambda identifier: get_entity(identifier, cache))
+        except ValueError as error:
+            raise ValidationError(str(error)) from None
     labels = set()
     for value in claim_values(entity, property_id):
         entity_id = value.get("id") if isinstance(value, dict) else None
@@ -193,6 +206,8 @@ def prepare_player(reference, cache, seen_ids):
 
 
 def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="backslashreplace")
     try:
         with INPUT_FILE.open(encoding="utf-8-sig") as input_file:
             data = json.load(input_file, object_pairs_hook=reject_duplicate_fields)

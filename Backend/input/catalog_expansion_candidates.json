@@ -1,0 +1,1069 @@
+{
+  "candidates": [
+    {
+      "kind": "teams",
+      "name": "Arsenal F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Chelsea F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Liverpool F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Manchester City F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Manchester United F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "FC Barcelona",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Real Madrid CF",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Atlético Madrid",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Sevilla FC",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "FC Bayern Munich",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "Borussia Dortmund",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "Bayer 04 Leverkusen",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "RB Leipzig",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "Juventus FC",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "Inter Milan",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "AC Milan",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "SSC Napoli",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "Paris Saint-Germain F.C.",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Olympique de Marseille",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Olympique Lyonnais",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "national",
+      "name": "Brazil national football team",
+      "scope": "worldCup2022"
+    },
+    {
+      "kind": "national",
+      "name": "Germany national football team",
+      "scope": "worldCup2022"
+    },
+    {
+      "kind": "national",
+      "name": "Spain national football team",
+      "scope": "worldCup2022"
+    },
+    {
+      "kind": "national",
+      "name": "England national football team",
+      "scope": "worldCup2022"
+    },
+    {
+      "kind": "national",
+      "name": "Portugal national football team",
+      "scope": "worldCup2022"
+    },
+    {
+      "kind": "national",
+      "name": "Netherlands national football team",
+      "scope": "worldCup2022"
+    },
+    {
+      "kind": "national",
+      "name": "Japan national football team",
+      "scope": "worldCup2022"
+    },
+    {
+      "kind": "players",
+      "name": "Bukayo Saka",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Mohamed Salah",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Virgil van Dijk",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Kevin De Bruyne",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Erling Haaland",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Cole Palmer",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Bruno Fernandes",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Lionel Messi",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Cristiano Ronaldo",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Pedri",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Gavi",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Lamine Yamal",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Jude Bellingham",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Vinícius Júnior",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Antoine Griezmann",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Robert Lewandowski",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Harry Kane",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Jamal Musiala",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Neymar",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "players",
+      "name": "Kylian Mbappé",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "players",
+      "name": "Achraf Hakimi",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Tottenham Hotspur F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Newcastle United F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Aston Villa F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Brighton & Hove Albion F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Everton F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Crystal Palace F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Nottingham Forest F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Fulham F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Brentford F.C.",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "AFC Bournemouth",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Alisson Becker",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Ederson",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Sadio Mané",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Roberto Firmino",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Trent Alexander-Arnold",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Andrew Robertson",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Diogo Jota",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Darwin Núñez",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Luis Díaz",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Dominik Szoboszlai",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Alexis Mac Allister",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Ryan Gravenberch",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Martin Ødegaard",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Gabriel Martinelli",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Gabriel Jesus",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Declan Rice",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "William Saliba",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Gabriel Magalhães",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Kai Havertz",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Leandro Trossard",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Ben White",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Enzo Fernández",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Moisés Caicedo",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Reece James",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Marc Cucurella",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Levi Colwill",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Pedro Neto",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Rodri",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Bernardo Silva",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Phil Foden",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Rúben Dias",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "John Stones",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "İlkay Gündoğan",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Julián Álvarez",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Joško Gvardiol",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Jérémy Doku",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Marcus Rashford",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Mason Mount",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Luke Shaw",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Casemiro",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Diogo Dalot",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "André Onana",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "players",
+      "name": "Amad Diallo",
+      "scope": "premierLeague"
+    },
+    {
+      "kind": "teams",
+      "name": "Athletic Bilbao",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Real Sociedad",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Real Betis",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Villarreal CF",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Valencia CF",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "RC Celta de Vigo",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "RCD Espanyol",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "CA Osasuna",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Raphinha",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Ferran Torres",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Dani Olmo",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Frenkie de Jong",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Marc-André ter Stegen",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Ronald Araújo",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Jules Koundé",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Andreas Christensen",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Thibaut Courtois",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Federico Valverde",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Eduardo Camavinga",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Aurélien Tchouaméni",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Rodrygo",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Dani Carvajal",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Éder Militão",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Luka Modrić",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "players",
+      "name": "Toni Kroos",
+      "scope": "laLiga"
+    },
+    {
+      "kind": "teams",
+      "name": "Eintracht Frankfurt",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "VfB Stuttgart",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "VfL Wolfsburg",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "SC Freiburg",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "1. FSV Mainz 05",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "Borussia Mönchengladbach",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "SV Werder Bremen",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Manuel Neuer",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Joshua Kimmich",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Leon Goretzka",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Leroy Sané",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Serge Gnabry",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Kingsley Coman",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Dayot Upamecano",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Alphonso Davies",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Julian Brandt",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Karim Adeyemi",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Gregor Kobel",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Florian Wirtz",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Granit Xhaka",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Jeremie Frimpong",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "players",
+      "name": "Alejandro Grimaldo",
+      "scope": "bundesliga"
+    },
+    {
+      "kind": "teams",
+      "name": "AS Roma",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "SS Lazio",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "Atalanta BC",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "ACF Fiorentina",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "Bologna FC 1909",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "Torino FC",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "Genoa CFC",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "Udinese Calcio",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Dušan Vlahović",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Manuel Locatelli",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Gleison Bremer",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Rafael Leão",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Christian Pulisic",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Theo Hernandez",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Lautaro Martínez",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Nicolò Barella",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Hakan Çalhanoğlu",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Federico Dimarco",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Victor Osimhen",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Khvicha Kvaratskhelia",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Scott McTominay",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Giovanni Di Lorenzo",
+      "scope": "serieA"
+    },
+    {
+      "kind": "players",
+      "name": "Matteo Politano",
+      "scope": "serieA"
+    },
+    {
+      "kind": "teams",
+      "name": "AS Monaco FC",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Lille OSC",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "OGC Nice",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Stade Rennais FC",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "RC Strasbourg Alsace",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "RC Lens",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "FC Nantes",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "teams",
+      "name": "Toulouse FC",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "players",
+      "name": "Gianluigi Donnarumma",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "players",
+      "name": "Marquinhos",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "players",
+      "name": "Vitinha",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "players",
+      "name": "Ousmane Dembélé",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "players",
+      "name": "Bradley Barcola",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "players",
+      "name": "Désiré Doué",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "players",
+      "name": "João Neves",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "players",
+      "name": "Nuno Mendes",
+      "scope": "ligue1"
+    },
+    {
+      "kind": "national",
+      "name": "Belgium national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Switzerland national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Denmark national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Sweden national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Norway national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Poland national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Serbia national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Mexico national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "United States national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Canada national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "South Korea national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Australia national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Senegal national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Ghana national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Cameroon national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Nigeria national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Tunisia national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Algeria national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Egypt national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Uruguay national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Colombia national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Ecuador national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Chile national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Costa Rica national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Saudi Arabia national football team",
+      "scope": "worldCup2026"
+    },
+    {
+      "kind": "national",
+      "name": "Iran national football team",
+      "scope": "worldCup2026"
+    }
+  ]
+}

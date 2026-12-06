@@ -1,0 +1,143 @@
+{
+  "reviewedAtUtc": "2026-12-06T09:52:23Z",
+  "recordsChecked": 20,
+  "positionReviews": [
+    {
+      "documentId": "wikidata_Q11571",
+      "name": "Cristiano Ronaldo",
+      "rawPosition": "forward; wing half",
+      "property": "P413",
+      "sourceClaims": [
+        {
+          "wikidataId": "Q8025128",
+          "label": "wing half",
+          "description": "association football position"
+        },
+        {
+          "wikidataId": "Q280658",
+          "label": "forward",
+          "description": "association football position played near the opponent's goal"
+        }
+      ],
+      "displayPosition": "Position unavailable — source review required",
+      "reason": "Historical/ambiguous source position needs review before modern-role display.",
+      "proposedStoredCorrection": null,
+      "correctionImportReady": false,
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "documentId": "wikidata_Q1354960",
+      "name": "Mohamed Salah",
+      "rawPosition": "forward; wing half; winger",
+      "property": "P413",
+      "sourceClaims": [
+        {
+          "wikidataId": "Q8025128",
+          "label": "wing half",
+          "description": "association football position"
+        },
+        {
+          "wikidataId": "Q280658",
+          "label": "forward",
+          "description": "association football position played near the opponent's goal"
+        },
+        {
+          "wikidataId": "Q11681748",
+          "label": "winger",
+          "description": "association football position"
+        }
+      ],
+      "displayPosition": "Position unavailable — source review required",
+      "reason": "Historical/ambiguous source position needs review before modern-role display.",
+      "proposedStoredCorrection": null,
+      "correctionImportReady": false,
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "documentId": "wikidata_Q142794",
+      "name": "Neymar",
+      "rawPosition": "wing half",
+      "property": "P413",
+      "sourceClaims": [
+        {
+          "wikidataId": "Q8025128",
+          "label": "wing half",
+          "description": "association football position"
+        }
+      ],
+      "displayPosition": "Position unavailable — source review required",
+      "reason": "Historical/ambiguous source position needs review before modern-role display.",
+      "proposedStoredCorrection": null,
+      "correctionImportReady": false,
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "documentId": "wikidata_Q28973866",
+      "name": "Vinícius Júnior",
+      "rawPosition": "forward; wing half",
+      "property": "P413",
+      "sourceClaims": [
+        {
+          "wikidataId": "Q8025128",
+          "label": "wing half",
+          "description": "association football position"
+        },
+        {
+          "wikidataId": "Q280658",
+          "label": "forward",
+          "description": "association football position played near the opponent's goal"
+        }
+      ],
+      "displayPosition": "Position unavailable — source review required",
+      "reason": "Historical/ambiguous source position needs review before modern-role display.",
+      "proposedStoredCorrection": null,
+      "correctionImportReady": false,
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "documentId": "wikidata_Q357984",
+      "name": "Kevin De Bruyne",
+      "rawPosition": "10",
+      "property": "P413",
+      "sourceClaims": [
+        {
+          "wikidataId": "Q23806",
+          "label": "10",
+          "description": "natural number"
+        }
+      ],
+      "displayPosition": "Position unavailable — source review required",
+      "reason": "Numeric P413 value does not establish a football position; no replacement was invented.",
+      "proposedStoredCorrection": null,
+      "correctionImportReady": false,
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    },
+    {
+      "documentId": "wikidata_Q66606355",
+      "name": "Pedri",
+      "rawPosition": "centerhalf",
+      "property": "P413",
+      "sourceClaims": [
+        {
+          "wikidataId": "Q1109563",
+          "label": "centerhalf",
+          "description": null
+        }
+      ],
+      "displayPosition": "Position unavailable — source review required",
+      "reason": "Historical/ambiguous source position needs review before modern-role display.",
+      "proposedStoredCorrection": null,
+      "correctionImportReady": false,
+      "source": "Wikidata",
+      "license": "CC0-1.0"
+    }
+  ],
+  "nationalityMeaning": "Original Wikidata P27 citizenship claims, not independently verified sporting nationality.",
+  "correctionWritesReady": 0,
+  "notice": "Source fields and production documents are unchanged. Null proposed corrections mean no verified replacement; they are not import payloads."
+}

@@ -1,0 +1,916 @@
+{
+  "teams": [
+    {
+      "teamId": "wikidata_Q101959",
+      "wikidataId": "Q101959",
+      "name": "Borussia Mönchengladbach",
+      "shortName": "Borussia Mönchengladbach",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q10286",
+      "wikidataId": "Q10286",
+      "name": "Club Atlético Osasuna",
+      "shortName": "Club Atlético Osasuna",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q10300",
+      "wikidataId": "Q10300",
+      "name": "Rayo Vallecano",
+      "shortName": "Rayo Vallecano",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q10315",
+      "wikidataId": "Q10315",
+      "name": "Real Sociedad",
+      "shortName": "Real Sociedad",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q10329",
+      "wikidataId": "Q10329",
+      "name": "Sevilla FC",
+      "shortName": "Sevilla FC",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q10333",
+      "wikidataId": "Q10333",
+      "name": "Valencia CF",
+      "shortName": "Valencia CF",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q104761",
+      "wikidataId": "Q104761",
+      "name": "Bayer 04 Leverkusen",
+      "shortName": "Bayer 04 Leverkusen",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q104770",
+      "wikidataId": "Q104770",
+      "name": "1. FC Köln",
+      "shortName": "1. FC Köln",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q10512",
+      "wikidataId": "Q10512",
+      "name": "Elche CF",
+      "shortName": "Elche CF",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q105254",
+      "wikidataId": "Q105254",
+      "name": "1. FSV Mainz 05",
+      "shortName": "1. FSV Mainz 05",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q106394",
+      "wikidataId": "Q106394",
+      "name": "SC Freiburg",
+      "shortName": "SC Freiburg",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q1130849",
+      "wikidataId": "Q1130849",
+      "name": "Liverpool F.C.",
+      "shortName": "LIV",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q12236",
+      "wikidataId": "Q12236",
+      "name": "Racing de Santander",
+      "shortName": "Racing de Santander",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q12297",
+      "wikidataId": "Q12297",
+      "name": "Villarreal CF",
+      "shortName": "Villarreal CF",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q126334",
+      "wikidataId": "Q126334",
+      "name": "RC Strasbourg Alsace",
+      "shortName": "RC Strasbourg Alsace",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q131785",
+      "wikidataId": "Q131785",
+      "name": "Denmark men's national football team",
+      "shortName": "Denmark men's national football team",
+      "country": "Denmark",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q132885",
+      "wikidataId": "Q132885",
+      "name": "Olympique de Marseille",
+      "shortName": "Olympique de Marseille",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q134479",
+      "wikidataId": "Q134479",
+      "name": "Croatia men's national football team",
+      "shortName": "Croatia men's national football team",
+      "country": "Croatia",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q134916",
+      "wikidataId": "Q134916",
+      "name": "Uruguay men's national football team",
+      "shortName": "Uruguay men's national football team",
+      "country": "Uruguay",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q141971",
+      "wikidataId": "Q141971",
+      "name": "1. FC Union Berlin",
+      "shortName": "1. FC Union Berlin",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q1422",
+      "wikidataId": "Q1422",
+      "name": "Juventus FC",
+      "shortName": "Juventus FC",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q1543",
+      "wikidataId": "Q1543",
+      "name": "AC Milan",
+      "shortName": "AC Milan",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q15789",
+      "wikidataId": "Q15789",
+      "name": "FC Bayern Munich",
+      "shortName": "BAY",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q160532",
+      "wikidataId": "Q160532",
+      "name": "SC Paderborn 07",
+      "shortName": "SC Paderborn 07",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q164089",
+      "wikidataId": "Q164089",
+      "name": "Mexico men's national football team",
+      "shortName": "Mexico men's national football team",
+      "country": "Mexico",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q165141",
+      "wikidataId": "Q165141",
+      "name": "Switzerland men's national football team",
+      "shortName": "Switzerland men's national football team",
+      "country": "Switzerland",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q166196",
+      "wikidataId": "Q166196",
+      "name": "Poland men's national football team",
+      "shortName": "Poland men's national football team",
+      "country": "Poland",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q166776",
+      "wikidataId": "Q166776",
+      "name": "Belgium men's national football team",
+      "shortName": "Belgium men's national football team",
+      "country": "Belgium",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q170566",
+      "wikidataId": "Q170566",
+      "name": "Japan men's national football team",
+      "shortName": "Japan men's national football team",
+      "country": "Japan",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q172014",
+      "wikidataId": "Q172014",
+      "name": "Ghana men's national football team",
+      "shortName": "Ghana men's national football team",
+      "country": "Ghana",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q172025",
+      "wikidataId": "Q172025",
+      "name": "Chile men's national football team",
+      "shortName": "Chile men's national football team",
+      "country": "Chile",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q175309",
+      "wikidataId": "Q175309",
+      "name": "Cameroon men's national football team",
+      "shortName": "Cameroon men's national football team",
+      "country": "Cameroon",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q181903",
+      "wikidataId": "Q181903",
+      "name": "Algeria men's national football team",
+      "shortName": "Algeria men's national football team",
+      "country": "Algeria",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q181930",
+      "wikidataId": "Q181930",
+      "name": "Nigeria men's national football team",
+      "shortName": "Nigeria men's national football team",
+      "country": "Nigeria",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q182740",
+      "wikidataId": "Q182740",
+      "name": "Serbia men's national football team",
+      "shortName": "Serbia men's national football team",
+      "country": "Serbia",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q182876",
+      "wikidataId": "Q182876",
+      "name": "AJ Auxerre",
+      "shortName": "AJ Auxerre",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q184387",
+      "wikidataId": "Q184387",
+      "name": "Norway men's national association football team",
+      "shortName": "Norway men's national association football team",
+      "country": "Norway",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q184602",
+      "wikidataId": "Q184602",
+      "name": "Iran men's national football team",
+      "shortName": "Iran men's national football team",
+      "country": "Iran",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q185163",
+      "wikidataId": "Q185163",
+      "name": "OGC Nice",
+      "shortName": "OGC Nice",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q18656",
+      "wikidataId": "Q18656",
+      "name": "Manchester United F.C.",
+      "shortName": "Manchester United F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q18708",
+      "wikidataId": "Q18708",
+      "name": "Fulham F.C.",
+      "shortName": "Fulham F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q18711",
+      "wikidataId": "Q18711",
+      "name": "Aston Villa F.C.",
+      "shortName": "Aston Villa F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q18716",
+      "wikidataId": "Q18716",
+      "name": "Newcastle United F.C.",
+      "shortName": "Newcastle United F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q18741",
+      "wikidataId": "Q18741",
+      "name": "Tottenham Hotspur F.C.",
+      "shortName": "Tottenham Hotspur F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q1886",
+      "wikidataId": "Q1886",
+      "name": "Atalanta BC",
+      "shortName": "Atalanta BC",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q1893",
+      "wikidataId": "Q1893",
+      "name": "Bologna F.C. 1909",
+      "shortName": "Bologna F.C. 1909",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q189723",
+      "wikidataId": "Q189723",
+      "name": "Saudi Arabia men's national football team",
+      "shortName": "Saudi Arabia men's national football team",
+      "country": "Saudi Arabia",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q191843",
+      "wikidataId": "Q191843",
+      "name": "R.C. Lens",
+      "shortName": "R.C. Lens",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q194387",
+      "wikidataId": "Q194387",
+      "name": "Costa Rica men's national football team",
+      "shortName": "Costa Rica men's national football team",
+      "country": "Costa Rica",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q19453",
+      "wikidataId": "Q19453",
+      "name": "Brighton & Hove Albion F.C.",
+      "shortName": "Brighton & Hove Albion F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q19467",
+      "wikidataId": "Q19467",
+      "name": "Crystal Palace F.C.",
+      "shortName": "Crystal Palace F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q19490",
+      "wikidataId": "Q19490",
+      "name": "Nottingham Forest F.C.",
+      "shortName": "Nottingham Forest F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q19509",
+      "wikidataId": "Q19509",
+      "name": "Stade Rennais F.C.",
+      "shortName": "Stade Rennais F.C.",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q19516",
+      "wikidataId": "Q19516",
+      "name": "Lille OSC",
+      "shortName": "Lille OSC",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q19518",
+      "wikidataId": "Q19518",
+      "name": "Toulouse FC",
+      "shortName": "Toulouse FC",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q19568",
+      "wikidataId": "Q19568",
+      "name": "AFC Bournemouth",
+      "shortName": "AFC Bournemouth",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q19571",
+      "wikidataId": "Q19571",
+      "name": "Brentford F.C.",
+      "shortName": "Brentford F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q2052",
+      "wikidataId": "Q2052",
+      "name": "ACF Fiorentina",
+      "shortName": "ACF Fiorentina",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q207337",
+      "wikidataId": "Q207337",
+      "name": "Morocco men's national football team",
+      "shortName": "Morocco men's national football team",
+      "country": "Morocco",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q2074",
+      "wikidataId": "Q2074",
+      "name": "Genoa CFC",
+      "shortName": "Genoa CFC",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q207441",
+      "wikidataId": "Q207441",
+      "name": "Senegal men's national association football team",
+      "shortName": "Senegal men's national association football team",
+      "country": "Senegal",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q210864",
+      "wikidataId": "Q210864",
+      "name": "Le Mans F.C.",
+      "shortName": "Le Mans F.C.",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q212564",
+      "wikidataId": "Q212564",
+      "name": "Colombia men's national football team",
+      "shortName": "Colombia men's national football team",
+      "country": "Colombia",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q218372",
+      "wikidataId": "Q218372",
+      "name": "Stade Brestois 29",
+      "shortName": "Stade Brestois 29",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q223620",
+      "wikidataId": "Q223620",
+      "name": "Deportivo Alavés",
+      "shortName": "Deportivo Alavés",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q22707",
+      "wikidataId": "Q22707",
+      "name": "TSG 1899 Hoffenheim",
+      "shortName": "TSG 1899 Hoffenheim",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q2609",
+      "wikidataId": "Q2609",
+      "name": "SS Lazio",
+      "shortName": "SS Lazio",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q2641",
+      "wikidataId": "Q2641",
+      "name": "SSC Napoli",
+      "shortName": "SSC Napoli",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q267245",
+      "wikidataId": "Q267245",
+      "name": "Portugal men's national football team",
+      "shortName": "Portugal men's national football team",
+      "country": "Portugal",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q268208",
+      "wikidataId": "Q268208",
+      "name": "Australia men's national soccer team",
+      "shortName": "Australia men's national soccer team",
+      "country": "Australia",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q2739",
+      "wikidataId": "Q2739",
+      "name": "AS Roma",
+      "shortName": "AS Roma",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q2768",
+      "wikidataId": "Q2768",
+      "name": "Torino FC",
+      "shortName": "Torino FC",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q27971",
+      "wikidataId": "Q27971",
+      "name": "Tunisia men's national football team",
+      "shortName": "Tunisia men's national football team",
+      "country": "Tunisia",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q2798",
+      "wikidataId": "Q2798",
+      "name": "Udinese Calcio",
+      "shortName": "Udinese Calcio",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q28089",
+      "wikidataId": "Q28089",
+      "name": "Egypt men's national football team",
+      "shortName": "Egypt men's national football team",
+      "country": "Egypt",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q32494",
+      "wikidataId": "Q32494",
+      "name": "Schalke 04",
+      "shortName": "Schalke 04",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q328658",
+      "wikidataId": "Q328658",
+      "name": "Le Havre AC",
+      "shortName": "Le Havre AC",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q38245",
+      "wikidataId": "Q38245",
+      "name": "Eintracht Frankfurt",
+      "shortName": "Eintracht Frankfurt",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q41420",
+      "wikidataId": "Q41420",
+      "name": "Borussia Dortmund",
+      "shortName": "Borussia Dortmund",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q42267",
+      "wikidataId": "Q42267",
+      "name": "Spain men's national football team",
+      "shortName": "Spain men's national football team",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q43310",
+      "wikidataId": "Q43310",
+      "name": "Germany men's national association football team",
+      "shortName": "Germany men's national association football team",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q4512",
+      "wikidataId": "Q4512",
+      "name": "VfB Stuttgart",
+      "shortName": "VfB Stuttgart",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q47050",
+      "wikidataId": "Q47050",
+      "name": "Netherlands national association football team",
+      "shortName": "Netherlands national association football team",
+      "country": "Netherlands",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q47762",
+      "wikidataId": "Q47762",
+      "name": "England men's national association football team",
+      "shortName": "England men's national association football team",
+      "country": "United Kingdom",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q47774",
+      "wikidataId": "Q47774",
+      "name": "France men's national association football team",
+      "shortName": "France men's national association football team",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q483020",
+      "wikidataId": "Q483020",
+      "name": "Paris Saint-Germain FC",
+      "shortName": "Paris Saint-Germain FC",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q48911",
+      "wikidataId": "Q48911",
+      "name": "F.C. Lorient",
+      "shortName": "F.C. Lorient",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q501693",
+      "wikidataId": "Q501693",
+      "name": "ES Troyes AC",
+      "shortName": "ES Troyes AC",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q50602",
+      "wikidataId": "Q50602",
+      "name": "Manchester City F.C.",
+      "shortName": "MCI",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q51974",
+      "wikidataId": "Q51974",
+      "name": "Hamburger SV",
+      "shortName": "Hamburger SV",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q51976",
+      "wikidataId": "Q51976",
+      "name": "SV Werder Bremen",
+      "shortName": "SV Werder Bremen",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q543842",
+      "wikidataId": "Q543842",
+      "name": "South Korea men's national football team",
+      "shortName": "South Korea men's national football team",
+      "country": "South Korea",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q5794",
+      "wikidataId": "Q5794",
+      "name": "Everton F.C.",
+      "shortName": "Everton F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q631",
+      "wikidataId": "Q631",
+      "name": "Inter Milan",
+      "shortName": "Inter Milan",
+      "country": "Italy",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q692691",
+      "wikidataId": "Q692691",
+      "name": "SV Elversberg",
+      "shortName": "SV Elversberg",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q702455",
+      "wikidataId": "Q702455",
+      "name": "RB Leipzig",
+      "shortName": "RB Leipzig",
+      "country": "Germany",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q704",
+      "wikidataId": "Q704",
+      "name": "Olympique Lyonnais",
+      "shortName": "Olympique Lyonnais",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q7156",
+      "wikidataId": "Q7156",
+      "name": "FC Barcelona",
+      "shortName": "BAR",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q79800",
+      "wikidataId": "Q79800",
+      "name": "Argentina national football team",
+      "shortName": "Argentina national football team",
+      "country": "Argentina",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q83459",
+      "wikidataId": "Q83459",
+      "name": "Brazil men's national football team",
+      "shortName": "Brazil men's national football team",
+      "country": "Brazil",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q845137",
+      "wikidataId": "Q845137",
+      "name": "Angers SCO",
+      "shortName": "Angers SCO",
+      "country": "France",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q8682",
+      "wikidataId": "Q8682",
+      "name": "Real Madrid Club de Fútbol",
+      "shortName": "RMA",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q8687",
+      "wikidataId": "Q8687",
+      "name": "Athletic Club",
+      "shortName": "Athletic Club",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q8701",
+      "wikidataId": "Q8701",
+      "name": "Atlético Madrid",
+      "shortName": "Atlético Madrid",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q8723",
+      "wikidataId": "Q8723",
+      "name": "Real Betis Balompié",
+      "shortName": "Real Betis Balompié",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q8749",
+      "wikidataId": "Q8749",
+      "name": "RC Celta de Vigo",
+      "shortName": "RC Celta de Vigo",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q8760",
+      "wikidataId": "Q8760",
+      "name": "Deportivo de A Coruña",
+      "shortName": "Deportivo de A Coruña",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q8780",
+      "wikidataId": "Q8780",
+      "name": "RCD Espanyol de Barcelona",
+      "shortName": "RCD Espanyol de Barcelona",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q8806",
+      "wikidataId": "Q8806",
+      "name": "Getafe CF",
+      "shortName": "Getafe CF",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q8823",
+      "wikidataId": "Q8823",
+      "name": "Levante UD",
+      "shortName": "Levante UD",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q8857",
+      "wikidataId": "Q8857",
+      "name": "Málaga CF",
+      "shortName": "Málaga CF",
+      "country": "Spain",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q9616",
+      "wikidataId": "Q9616",
+      "name": "Chelsea F.C.",
+      "shortName": "Chelsea F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q9617",
+      "wikidataId": "Q9617",
+      "name": "Arsenal F.C.",
+      "shortName": "Arsenal F.C.",
+      "country": "England",
+      "source": "Wikidata"
+    },
+    {
+      "teamId": "wikidata_Q987584",
+      "wikidataId": "Q987584",
+      "name": "Ecuador men's national football team",
+      "shortName": "Ecuador men's national football team",
+      "country": "Ecuador",
+      "source": "Wikidata"
+    }
+  ]
+}

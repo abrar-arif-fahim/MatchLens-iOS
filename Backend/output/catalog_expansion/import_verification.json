@@ -1,0 +1,23 @@
+{
+  "checkedAtUtc": "2026-12-06T09:55:35Z",
+  "projectVerified": true,
+  "writesPerformed": 0,
+  "collections": {
+    "teams": {
+      "actualCount": 27,
+      "originalManagedFields": {
+        "CREATE": 0,
+        "UPDATE": 0,
+        "NO CHANGE": 27
+      }
+    },
+    "players": {
+      "actualCount": 20,
+      "originalManagedFields": {
+        "CREATE": 0,
+        "UPDATE": 0,
+        "NO CHANGE": 20
+      }
+    }
+  }
+}

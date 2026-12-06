@@ -9,6 +9,7 @@ import copy
 import hashlib
 import json
 import re
+from catalog_quality import checked_position
 from datetime import datetime, timezone
 
 from discover_team_ids import (
@@ -270,7 +271,7 @@ def prepare_wikidata_identity(kind, reference, get_entity):
             raise ValidationError("REVIEW REQUIRED: exact birth-date identity check failed.")
         record = {"documentId": "wikidata_" + entity["id"], "wikidataId": entity["id"], "name": label,
                   "dateOfBirth": actual_birth, "nationality": _readable_claim(entity, "P27", cache),
-                  "position": _readable_claim(entity, "P413", cache), "source": "Wikidata"}
+                  "position": checked_position(entity, cache.get_entity), "source": "Wikidata"}
         validate_player_records({"players": [record]}, max_records=None)
         return record
     if reference.get("gender") != "men" or reference.get("level") != "senior":

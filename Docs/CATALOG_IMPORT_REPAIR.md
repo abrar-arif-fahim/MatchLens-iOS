@@ -1,5 +1,9 @@
 # CC0 catalog expansion and import repair — 5 December 2026
 
+Follow-up: [the 6 December expansion](CATALOG_EXPANSION.md) verifies the completed
+27-team/20-player import, adds larger quality-filtered approval batches and records
+the source-position issues. The earlier batch below is retained as history.
+
 ## Why the original previews failed
 
 Both `.build/cc0_teams_prepared.json` and `.build/cc0_players_prepared.json`
