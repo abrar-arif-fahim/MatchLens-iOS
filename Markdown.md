@@ -1233,3 +1233,34 @@ catalog contract checks. Native Xcode/SwiftUI interaction testing remains pendin
 No API-Football requests, paid services, billing changes, rule/index deployments,
 scheduler activation or pushes occurred. See [the expansion handoff](Docs/CATALOG_EXPANSION.md)
 for reviewed scope, quality concerns, evidence files and exact manual commands.
+
+## Final catalog review and import preparation — 6 December 2026
+
+After the owner's 84-player import, actual read-only Firestore checks confirm
+**27 teams and 104 players**. All 84 new documents match their import history;
+all 131 existing managed records remained unchanged during this review.
+
+Fresh Wikidata checks flagged Joshua Kimmich's P27 target Canda as a bryozoan
+genus, not Canada. Exact pre-error revision 2575999783 supports Germany and
+matches his identity and birth date, with official football-profile corroboration.
+One nationality-only correction is prepared for manual approval. The source
+evidence and original value are retained; no production correction was applied.
+Six legacy position cases remain held without guessed replacements.
+
+All 87 pending teams remain valid identity records (64 clubs, 23 national teams).
+Separate primary-publication review corroborates the 64 clubs in 2026–27;
+national-team qualification remains unverified. Historical P54 claims are retained
+separately and never promoted to current rosters. No affiliation fields were found
+in the existing Firestore player/team documents.
+
+Actual previews: teams **CREATE 87 / UPDATE 0 / NO CHANGE 0**; player corrections
+**CREATE 0 / UPDATE 1 / NO CHANGE 0**. Expected totals after manual approval are
+114 teams and 104 players. The reissued files and evidence are under
+Backend/output/catalog_final_review. Existing import history is preserved.
+
+Executed **505 backend tests, OK**, plus the real Swift model initializers against
+the snapshot and proposed files (114 team / 105 player decoding operations, with
+overlap). Country-entity checks and a stale bad-country import guard prevent this
+source error from silently recurring. No production writes, frontend changes,
+paid API calls, deployments, commits or pushes occurred. Native Xcode testing
+remains pending. See [the final review and exact manual commands](Docs/CATALOG_FINAL_REVIEW.md).

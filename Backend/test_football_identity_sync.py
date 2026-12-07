@@ -32,7 +32,8 @@ def entities():
         "Q900001": entity("Q900001", "Fictional FC", {
             "P31": [claim({"id": "Q476028"})], "P17": [claim({"id": "Q900002"})]},
             aliases=["Fictional Football Club"], description="Fictional senior men's association football club"),
-        "Q900002": entity("Q900002", "Fictionland"),
+        "Q900002": entity("Q900002", "Fictionland", {"P31": [claim({"id": "Q900007"})]}),
+        "Q900007": entity("Q900007", "sovereign state"),
         "Q900003": entity("Q900003", "Fictional Player", {
             "P569": [claim({"time": "+1990-02-20T00:00:00Z", "precision": 11,
                             "calendarmodel": "http://www.wikidata.org/entity/Q1985727"})],

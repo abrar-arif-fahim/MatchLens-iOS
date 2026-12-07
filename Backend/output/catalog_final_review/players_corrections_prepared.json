@@ -1,0 +1,13 @@
+{
+  "players": [
+    {
+      "name": "Joshua Kimmich",
+      "nationality": "Germany",
+      "position": "defender; midfielder",
+      "source": "Wikidata",
+      "wikidataId": "Q13865408",
+      "dateOfBirth": "1995-02-08",
+      "documentId": "wikidata_Q13865408"
+    }
+  ]
+}

@@ -155,6 +155,12 @@ def birth_date(entity):
 
 
 def readable_claims(entity, property_id, cache):
+    if property_id == "P27":
+        from catalog_quality import checked_citizenship
+        try:
+            return checked_citizenship(entity, lambda identifier: get_entity(identifier, cache))
+        except ValueError as error:
+            raise ValidationError(str(error)) from None
     if property_id == "P413":
         # Reuse the same policy as bulk discovery; keep this script's friendly
         # validation exception type so one bad player cannot abort the whole run.

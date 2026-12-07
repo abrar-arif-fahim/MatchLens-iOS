@@ -14,6 +14,8 @@ from sync_wikidata_identities import load_records
 from audit_catalog_quality import quality_report
 from discover_football_catalog import relationship, query_page
 from prepare_catalog_batch import review_candidate_labels, prepared_rows
+from catalog_quality import checked_citizenship, nationality_issue
+from review_catalog_imports import reviewed_citizenship_correction, audit_player, audit_affiliations
 
 
 class CatalogQualityTests(unittest.TestCase):
@@ -114,6 +116,67 @@ class CatalogQualityTests(unittest.TestCase):
         review_candidate_labels(state,[{'kind':'players','name':'Fictional Player'}],{'Q301':e})
         self.assertEqual(prepared_rows(state,'players'),[])
         self.assertEqual(row['name'],'Different Fictional Name')
+
+    def test_citizenship_rejects_taxon_even_if_its_label_looks_like_a_country(self):
+        player=entity('Q301','Fictional Player',{'P27':[claim({'id':'Q900'})]})
+        nodes={'Q900':entity('Q900','Fictional Country',{'P31':[claim({'id':'Q901'})]}), 'Q901':entity('Q901','taxon')}
+        with self.assertRaises(ValidationError):checked_citizenship(player,nodes.__getitem__)
+        self.assertIsNotNone(nationality_issue('Canda'))
+        self.assertIsNone(nationality_issue('Canada'))  # No guessed Canda/Canada substitution.
+
+    def test_country_requires_non_deprecated_country_classification(self):
+        client=FakeClient(); player=client.entities['Q301']
+        self.assertEqual(checked_citizenship(player,client.get_entity),'Spain')
+        client.entities['Q99']['claims']['P31'][0]['rank']='deprecated'
+        with self.assertRaises(ValidationError):checked_citizenship(player,client.get_entity)
+
+    def test_old_noncountry_payload_is_blocked_by_importer(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path=Path(directory)/'players.json'
+            row={'documentId':'wikidata_Q301','wikidataId':'Q301','name':'Fictional Player',
+                 'dateOfBirth':'1990-01-02','nationality':'Canda','position':'forward','source':'Wikidata'}
+            path.write_text(json.dumps({'players':[row]}))
+            with self.assertRaises(ValidationError):load_records(path,'players')
+
+    def test_missing_citizenship_is_not_accepted_as_an_empty_country(self):
+        with self.assertRaises(ValueError):
+            checked_citizenship(entity('Q301', 'Fictional Player'), FakeClient().get_entity)
+
+    def test_player_audit_accepts_football_occupation_without_fetching_unrelated_roles(self):
+        client=FakeClient()
+        client.entities['Q301']['claims']['P106'].append(claim({'id':'Q999999'}))
+        getter=client.get_entity
+        def guarded(key):
+            self.assertNotEqual(key,'Q999999')
+            return getter(key)
+        client.get_entity=guarded
+        row={'documentId':'wikidata_Q301','wikidataId':'Q301','name':'Fictional Player',
+             'dateOfBirth':'1990-01-02','nationality':'Spain','position':'forward','source':'Wikidata'}
+        self.assertEqual(audit_player(row,client)['issues'],[])
+
+    def test_affiliation_audit_preserves_history_without_claiming_a_current_roster(self):
+        player=FakeClient().entities['Q301']
+        rows=audit_affiliations(player,'2028-01-01')
+        self.assertEqual(rows[0]['auditStatus'],'HISTORICAL_ENDED')
+        self.assertFalse(rows[0]['currentRosterVerified'])
+        player['claims']['P54'][0]['qualifiers'].pop('P582')
+        rows=audit_affiliations(player,'2028-01-01')
+        self.assertEqual(rows[0]['auditStatus'],'CURRENT_AFFILIATION_NOT_ESTABLISHED')
+        self.assertIsNone(rows[0]['endDate'])
+
+    def test_reviewed_correction_is_nationality_only_and_identity_bound(self):
+        client=FakeClient(); raw={'documentId':'wikidata_Q301','wikidataId':'Q301','name':'Fictional Player',
+                 'dateOfBirth':'1990-01-02','nationality':'Canda','position':'forward','source':'Wikidata'}
+        source=client.entities['Q301']
+        prior={'id':'Q301','revision':123,'labels':source['labels'],'P27':source['claims']['P27'],'P569':source['claims']['P569']}
+        proposed=reviewed_citizenship_correction(raw,prior,client.get_entity)
+        self.assertEqual([key for key in raw if raw[key]!=proposed[key]],['nationality'])
+        self.assertEqual(raw['nationality'],'Canda')
+        mismatched=dict(prior, P569=[claim({'time':'+1991-01-02T00:00:00Z','precision':11,
+                                         'calendarmodel':'http://www.wikidata.org/entity/Q1985727'})])
+        with self.assertRaises(ValueError):reviewed_citizenship_correction(raw,mismatched,client.get_entity)
+        prior['id']='Q999'
+        with self.assertRaises(ValidationError):reviewed_citizenship_correction(raw,prior,client.get_entity)
 
 
 if __name__=="__main__":unittest.main()

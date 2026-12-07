@@ -1,0 +1,900 @@
+{
+  "source": "Wikidata",
+  "revision": 2575999783,
+  "modified": "2026-11-29T08:38:28Z",
+  "id": "Q13865408",
+  "labels": {
+    "hu": {
+      "language": "hu",
+      "value": "Joshua Kimmich"
+    },
+    "en": {
+      "language": "en",
+      "value": "Joshua Kimmich"
+    },
+    "de": {
+      "language": "de",
+      "value": "Joshua Kimmich"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "Joshua Kimmich"
+    },
+    "es": {
+      "language": "es",
+      "value": "Joshua Kimmich"
+    },
+    "it": {
+      "language": "it",
+      "value": "Joshua Kimmich"
+    },
+    "nl": {
+      "language": "nl",
+      "value": "Joshua Kimmich"
+    },
+    "zh": {
+      "language": "zh",
+      "value": "約書亞·基米希"
+    },
+    "cs": {
+      "language": "cs",
+      "value": "Joshua Kimmich"
+    },
+    "pl": {
+      "language": "pl",
+      "value": "Joshua Kimmich"
+    },
+    "fi": {
+      "language": "fi",
+      "value": "Joshua Kimmich"
+    },
+    "nb": {
+      "language": "nb",
+      "value": "Joshua Kimmich"
+    },
+    "tr": {
+      "language": "tr",
+      "value": "Joshua Kimmich"
+    },
+    "hy": {
+      "language": "hy",
+      "value": "Ջոշուա Կիմիխ"
+    },
+    "ru": {
+      "language": "ru",
+      "value": "Йозуа Киммих"
+    },
+    "yue": {
+      "language": "yue",
+      "value": "約素亞·劍米克"
+    },
+    "ja": {
+      "language": "ja",
+      "value": "ジョシュア・キミッヒ"
+    },
+    "bar": {
+      "language": "bar",
+      "value": "Joshua Kimmich"
+    },
+    "da": {
+      "language": "da",
+      "value": "Joshua Kimmich"
+    },
+    "he": {
+      "language": "he",
+      "value": "יוזואה קימיך"
+    },
+    "sv": {
+      "language": "sv",
+      "value": "Joshua Kimmich"
+    },
+    "ko": {
+      "language": "ko",
+      "value": "요주아 키미히"
+    },
+    "ar": {
+      "language": "ar",
+      "value": "يوزوا كيميش"
+    },
+    "pt": {
+      "language": "pt",
+      "value": "Joshua Kimmich"
+    },
+    "ca": {
+      "language": "ca",
+      "value": "Joshua Kimmich"
+    },
+    "uk": {
+      "language": "uk",
+      "value": "Джошуа Кімміх"
+    },
+    "fa": {
+      "language": "fa",
+      "value": "یوزوآ کیمیش"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Joshua Kimmich"
+    },
+    "be": {
+      "language": "be",
+      "value": "Ёзуа Кіміх"
+    },
+    "ka": {
+      "language": "ka",
+      "value": "ჯოშუა კიმიხი"
+    },
+    "bg": {
+      "language": "bg",
+      "value": "Йозуа Кимих"
+    },
+    "lt": {
+      "language": "lt",
+      "value": "Joshua Kimmich"
+    },
+    "ro": {
+      "language": "ro",
+      "value": "Joshua Kimmich"
+    },
+    "sh": {
+      "language": "sh",
+      "value": "Joshua Kimmich"
+    },
+    "sl": {
+      "language": "sl",
+      "value": "Joshua Kimmich"
+    },
+    "jv": {
+      "language": "jv",
+      "value": "Joshua Kimmich"
+    },
+    "vi": {
+      "language": "vi",
+      "value": "Joshua Kimmich"
+    },
+    "th": {
+      "language": "th",
+      "value": "โยซูอา คิมมิช"
+    },
+    "ms": {
+      "language": "ms",
+      "value": "Joshua Kimmich"
+    },
+    "kk": {
+      "language": "kk",
+      "value": "Джошуа Киммих"
+    },
+    "aa": {
+      "language": "aa",
+      "value": "Joshua Kimmich"
+    },
+    "ace": {
+      "language": "ace",
+      "value": "Joshua Kimmich"
+    },
+    "af": {
+      "language": "af",
+      "value": "Joshua Kimmich"
+    },
+    "ak": {
+      "language": "ak",
+      "value": "Joshua Kimmich"
+    },
+    "an": {
+      "language": "an",
+      "value": "Joshua Kimmich"
+    },
+    "ang": {
+      "language": "ang",
+      "value": "Joshua Kimmich"
+    },
+    "ast": {
+      "language": "ast",
+      "value": "Joshua Kimmich"
+    },
+    "ay": {
+      "language": "ay",
+      "value": "Joshua Kimmich"
+    },
+    "az": {
+      "language": "az",
+      "value": "Yozua Kimmix"
+    },
+    "bcl": {
+      "language": "bcl",
+      "value": "Joshua Kimmich"
+    },
+    "bi": {
+      "language": "bi",
+      "value": "Joshua Kimmich"
+    },
+    "bjn": {
+      "language": "bjn",
+      "value": "Joshua Kimmich"
+    },
+    "bm": {
+      "language": "bm",
+      "value": "Joshua Kimmich"
+    },
+    "br": {
+      "language": "br",
+      "value": "Joshua Kimmich"
+    },
+    "bs": {
+      "language": "bs",
+      "value": "Joshua Kimmich"
+    },
+    "cbk-zam": {
+      "language": "cbk-zam",
+      "value": "Joshua Kimmich"
+    },
+    "cdo": {
+      "language": "cdo",
+      "value": "Joshua Kimmich"
+    },
+    "ceb": {
+      "language": "ceb",
+      "value": "Joshua Kimmich"
+    },
+    "ch": {
+      "language": "ch",
+      "value": "Joshua Kimmich"
+    },
+    "cho": {
+      "language": "cho",
+      "value": "Joshua Kimmich"
+    },
+    "chy": {
+      "language": "chy",
+      "value": "Joshua Kimmich"
+    },
+    "co": {
+      "language": "co",
+      "value": "Joshua Kimmich"
+    },
+    "cr": {
+      "language": "cr",
+      "value": "Joshua Kimmich"
+    },
+    "crh-latn": {
+      "language": "crh-latn",
+      "value": "Joshua Kimmich"
+    },
+    "csb": {
+      "language": "csb",
+      "value": "Joshua Kimmich"
+    },
+    "cy": {
+      "language": "cy",
+      "value": "Joshua Kimmich"
+    },
+    "de-at": {
+      "language": "de-at",
+      "value": "Joshua Kimmich"
+    },
+    "de-ch": {
+      "language": "de-ch",
+      "value": "Joshua Kimmich"
+    },
+    "diq": {
+      "language": "diq",
+      "value": "Joshua Kimmich"
+    },
+    "dsb": {
+      "language": "dsb",
+      "value": "Joshua Kimmich"
+    },
+    "dtp": {
+      "language": "dtp",
+      "value": "Joshua Kimmich"
+    },
+    "ee": {
+      "language": "ee",
+      "value": "Joshua Kimmich"
+    },
+    "egl": {
+      "language": "egl",
+      "value": "Joshua Kimmich"
+    },
+    "eml": {
+      "language": "eml",
+      "value": "Joshua Kimmich"
+    },
+    "en-ca": {
+      "language": "en-ca",
+      "value": "Joshua Kimmich"
+    },
+    "en-gb": {
+      "language": "en-gb",
+      "value": "Joshua Kimmich"
+    },
+    "et": {
+      "language": "et",
+      "value": "Joshua Kimmich"
+    },
+    "eu": {
+      "language": "eu",
+      "value": "Joshua Kimmich"
+    },
+    "ext": {
+      "language": "ext",
+      "value": "Joshua Kimmich"
+    },
+    "ff": {
+      "language": "ff",
+      "value": "Joshua Kimmich"
+    },
+    "fit": {
+      "language": "fit",
+      "value": "Joshua Kimmich"
+    },
+    "fj": {
+      "language": "fj",
+      "value": "Joshua Kimmich"
+    },
+    "fo": {
+      "language": "fo",
+      "value": "Joshua Kimmich"
+    },
+    "frc": {
+      "language": "frc",
+      "value": "Joshua Kimmich"
+    },
+    "frp": {
+      "language": "frp",
+      "value": "Joshua Kimmich"
+    },
+    "frr": {
+      "language": "frr",
+      "value": "Joshua Kimmich"
+    },
+    "fur": {
+      "language": "fur",
+      "value": "Joshua Kimmich"
+    },
+    "fy": {
+      "language": "fy",
+      "value": "Joshua Kimmich"
+    },
+    "ga": {
+      "language": "ga",
+      "value": "Joshua Kimmich"
+    },
+    "gag": {
+      "language": "gag",
+      "value": "Joshua Kimmich"
+    },
+    "gd": {
+      "language": "gd",
+      "value": "Joshua Kimmich"
+    },
+    "gl": {
+      "language": "gl",
+      "value": "Joshua Kimmich"
+    },
+    "gn": {
+      "language": "gn",
+      "value": "Joshua Kimmich"
+    },
+    "gsw": {
+      "language": "gsw",
+      "value": "Joshua Kimmich"
+    },
+    "gv": {
+      "language": "gv",
+      "value": "Joshua Kimmich"
+    },
+    "ha": {
+      "language": "ha",
+      "value": "Joshua Kimmich"
+    },
+    "hak": {
+      "language": "hak",
+      "value": "Joshua Kimmich"
+    },
+    "hif-latn": {
+      "language": "hif-latn",
+      "value": "Joshua Kimmich"
+    },
+    "hil": {
+      "language": "hil",
+      "value": "Joshua Kimmich"
+    },
+    "ho": {
+      "language": "ho",
+      "value": "Joshua Kimmich"
+    },
+    "hr": {
+      "language": "hr",
+      "value": "Joshua Kimmich"
+    },
+    "hsb": {
+      "language": "hsb",
+      "value": "Joshua Kimmich"
+    },
+    "ht": {
+      "language": "ht",
+      "value": "Joshua Kimmich"
+    },
+    "hz": {
+      "language": "hz",
+      "value": "Joshua Kimmich"
+    },
+    "ia": {
+      "language": "ia",
+      "value": "Joshua Kimmich"
+    },
+    "id": {
+      "language": "id",
+      "value": "Joshua Kimmich"
+    },
+    "ie": {
+      "language": "ie",
+      "value": "Joshua Kimmich"
+    },
+    "ig": {
+      "language": "ig",
+      "value": "Joshua Kimmich"
+    },
+    "ik": {
+      "language": "ik",
+      "value": "Joshua Kimmich"
+    },
+    "ike-latn": {
+      "language": "ike-latn",
+      "value": "Joshua Kimmich"
+    },
+    "ilo": {
+      "language": "ilo",
+      "value": "Joshua Kimmich"
+    },
+    "io": {
+      "language": "io",
+      "value": "Joshua Kimmich"
+    },
+    "is": {
+      "language": "is",
+      "value": "Joshua Kimmich"
+    },
+    "jam": {
+      "language": "jam",
+      "value": "Joshua Kimmich"
+    },
+    "jbo": {
+      "language": "jbo",
+      "value": "Joshua Kimmich"
+    },
+    "kaa": {
+      "language": "kaa",
+      "value": "Joshua Kimmich"
+    },
+    "kab": {
+      "language": "kab",
+      "value": "Joshua Kimmich"
+    },
+    "kg": {
+      "language": "kg",
+      "value": "Joshua Kimmich"
+    },
+    "ki": {
+      "language": "ki",
+      "value": "Joshua Kimmich"
+    },
+    "kk-latn": {
+      "language": "kk-latn",
+      "value": "Joshua Kimmich"
+    },
+    "kk-tr": {
+      "language": "kk-tr",
+      "value": "Joshua Kimmich"
+    },
+    "ksh": {
+      "language": "ksh",
+      "value": "Joshua Kimmich"
+    },
+    "ku-latn": {
+      "language": "ku-latn",
+      "value": "Joshua Kimmich"
+    },
+    "lad": {
+      "language": "lad",
+      "value": "Joshua Kimmich"
+    },
+    "lb": {
+      "language": "lb",
+      "value": "Joshua Kimmich"
+    },
+    "li": {
+      "language": "li",
+      "value": "Joshua Kimmich"
+    },
+    "lij": {
+      "language": "lij",
+      "value": "Joshua Kimmich"
+    },
+    "lmo": {
+      "language": "lmo",
+      "value": "Joshua Kimmich"
+    },
+    "lv": {
+      "language": "lv",
+      "value": "Jozua Kimmihs"
+    },
+    "mg": {
+      "language": "mg",
+      "value": "Joshua Kimmich"
+    },
+    "min": {
+      "language": "min",
+      "value": "Joshua Kimmich"
+    },
+    "nah": {
+      "language": "nah",
+      "value": "Joshua Kimmich"
+    },
+    "nap": {
+      "language": "nap",
+      "value": "Joshua Kimmich"
+    },
+    "nds": {
+      "language": "nds",
+      "value": "Joshua Kimmich"
+    },
+    "nds-nl": {
+      "language": "nds-nl",
+      "value": "Joshua Kimmich"
+    },
+    "nn": {
+      "language": "nn",
+      "value": "Joshua Kimmich"
+    },
+    "nrm": {
+      "language": "nrm",
+      "value": "Joshua Kimmich"
+    },
+    "oc": {
+      "language": "oc",
+      "value": "Joshua Kimmich"
+    },
+    "pcd": {
+      "language": "pcd",
+      "value": "Joshua Kimmich"
+    },
+    "pms": {
+      "language": "pms",
+      "value": "Joshua Kimmich"
+    },
+    "pt-br": {
+      "language": "pt-br",
+      "value": "Joshua Kimmich"
+    },
+    "qu": {
+      "language": "qu",
+      "value": "Joshua Kimmich"
+    },
+    "rm": {
+      "language": "rm",
+      "value": "Joshua Kimmich"
+    },
+    "rup": {
+      "language": "rup",
+      "value": "Joshua Kimmich"
+    },
+    "sc": {
+      "language": "sc",
+      "value": "Joshua Kimmich"
+    },
+    "scn": {
+      "language": "scn",
+      "value": "Joshua Kimmich"
+    },
+    "sco": {
+      "language": "sco",
+      "value": "Joshua Kimmich"
+    },
+    "sk": {
+      "language": "sk",
+      "value": "Joshua Kimmich"
+    },
+    "sn": {
+      "language": "sn",
+      "value": "Joshua Kimmich"
+    },
+    "sq": {
+      "language": "sq",
+      "value": "Joshua Kimmich"
+    },
+    "sr-el": {
+      "language": "sr-el",
+      "value": "Joshua Kimmich"
+    },
+    "su": {
+      "language": "su",
+      "value": "Joshua Kimmich"
+    },
+    "sw": {
+      "language": "sw",
+      "value": "Joshua Kimmich"
+    },
+    "tl": {
+      "language": "tl",
+      "value": "Joshua Kimmich"
+    },
+    "tpi": {
+      "language": "tpi",
+      "value": "Joshua Kimmich"
+    },
+    "uz": {
+      "language": "uz",
+      "value": "Joshua Kimmich"
+    },
+    "vec": {
+      "language": "vec",
+      "value": "Joshua Kimmich"
+    },
+    "vls": {
+      "language": "vls",
+      "value": "Joshua Kimmich"
+    },
+    "vo": {
+      "language": "vo",
+      "value": "Joshua Kimmich"
+    },
+    "wa": {
+      "language": "wa",
+      "value": "Joshua Kimmich"
+    },
+    "war": {
+      "language": "war",
+      "value": "Joshua Kimmich"
+    },
+    "wo": {
+      "language": "wo",
+      "value": "Joshua Kimmich"
+    },
+    "zea": {
+      "language": "zea",
+      "value": "Joshua Kimmich"
+    },
+    "zu": {
+      "language": "zu",
+      "value": "Joshua Kimmich"
+    },
+    "el": {
+      "language": "el",
+      "value": "Γιόζουα Κίμιχ"
+    },
+    "bn": {
+      "language": "bn",
+      "value": "ইয়োজুয়া কিমিশ"
+    },
+    "mk": {
+      "language": "mk",
+      "value": "Џошуа Кимих"
+    },
+    "be-tarask": {
+      "language": "be-tarask",
+      "value": "Ёзуа Кіміх"
+    },
+    "azb": {
+      "language": "azb",
+      "value": "یاشوا کیمیش"
+    },
+    "sr": {
+      "language": "sr",
+      "value": "Џошуа Кимих"
+    },
+    "arz": {
+      "language": "arz",
+      "value": "جوشوا كيميش"
+    },
+    "wuu": {
+      "language": "wuu",
+      "value": "约书亚·基米希"
+    },
+    "zh-hant": {
+      "language": "zh-hant",
+      "value": "約書亞·基米希"
+    },
+    "mul": {
+      "language": "mul",
+      "value": "Joshua Kimmich"
+    },
+    "hi": {
+      "language": "hi",
+      "value": "योज़ुआ किमिश"
+    },
+    "ur": {
+      "language": "ur",
+      "value": "یوشوا کیمیش"
+    },
+    "mzn": {
+      "language": "mzn",
+      "value": "جاشوآ کیمیش"
+    },
+    "km": {
+      "language": "km",
+      "value": "យ៉ូស៊ូអា ឃីមម៉ិច"
+    },
+    "hyw": {
+      "language": "hyw",
+      "value": "Ճոշուա Քիմիչ"
+    }
+  },
+  "P27": [
+    {
+      "mainsnak": {
+        "snaktype": "value",
+        "property": "P27",
+        "hash": "9c05984f35ee8b2bbef4845da73ae7032d7dc7e3",
+        "datavalue": {
+          "value": {
+            "entity-type": "item",
+            "numeric-id": 183,
+            "id": "Q183"
+          },
+          "type": "wikibase-entityid"
+        },
+        "datatype": "wikibase-item"
+      },
+      "type": "statement",
+      "id": "Q13865408$6c3373f6-4441-a2fb-97dd-8331fd161c8b",
+      "rank": "normal",
+      "references": [
+        {
+          "hash": "2d89a9db3169bdea70271e4f57b21dd37c8cdc28",
+          "snaks": {
+            "P227": [
+              {
+                "snaktype": "value",
+                "property": "P227",
+                "hash": "7db7f4ccb2437fbfa43183d6aa49acb06fb7d2a9",
+                "datavalue": {
+                  "value": "118615778X",
+                  "type": "string"
+                },
+                "datatype": "external-id"
+              }
+            ],
+            "P248": [
+              {
+                "snaktype": "value",
+                "property": "P248",
+                "hash": "61cfaea163998911779c4b634aba7f200ab3e0d0",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 23833686,
+                    "id": "Q23833686"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              }
+            ],
+            "P813": [
+              {
+                "snaktype": "value",
+                "property": "P813",
+                "hash": "79d3bde9c69b66f4f4f898db618340a4622452a4",
+                "datavalue": {
+                  "value": {
+                    "time": "+2026-11-13T00:00:00Z",
+                    "timezone": 0,
+                    "before": 0,
+                    "after": 0,
+                    "precision": 11,
+                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                  },
+                  "type": "time"
+                },
+                "datatype": "time"
+              }
+            ]
+          },
+          "snaks-order": [
+            "P227",
+            "P248",
+            "P813"
+          ]
+        }
+      ]
+    }
+  ],
+  "P569": [
+    {
+      "mainsnak": {
+        "snaktype": "value",
+        "property": "P569",
+        "hash": "69e0d10992d20afb6f9c1a33470a7a80979cf5b0",
+        "datavalue": {
+          "value": {
+            "time": "+1995-02-08T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          "type": "time"
+        },
+        "datatype": "time"
+      },
+      "type": "statement",
+      "id": "Q13865408$aa690338-4e40-091d-655c-4357cecacb55",
+      "rank": "normal",
+      "references": [
+        {
+          "hash": "eb5617d440365f51a7d976e9cee17264e141114f",
+          "snaks": {
+            "P248": [
+              {
+                "snaktype": "value",
+                "property": "P248",
+                "hash": "84ccb1d685bd81e4f63560bcc7f6ad2f99527ecb",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 2449070,
+                    "id": "Q2449070"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              }
+            ],
+            "P2446": [
+              {
+                "snaktype": "value",
+                "property": "P2446",
+                "hash": "f3eeda283cb055d0db623f5275dcbbad7e869d25",
+                "datavalue": {
+                  "value": "161056",
+                  "type": "string"
+                },
+                "datatype": "external-id"
+              }
+            ],
+            "P1810": [
+              {
+                "snaktype": "value",
+                "property": "P1810",
+                "hash": "0476ef395e3f2d308e656bbadceb3cbd3a062bd8",
+                "datavalue": {
+                  "value": "Joshua Kimmich",
+                  "type": "string"
+                },
+                "datatype": "string"
+              }
+            ],
+            "P813": [
+              {
+                "snaktype": "value",
+                "property": "P813",
+                "hash": "e5f60ab0b03700bb883efce38f8022d023bc49fb",
+                "datavalue": {
+                  "value": {
+                    "time": "+2017-10-09T00:00:00Z",
+                    "timezone": 0,
+                    "before": 0,
+                    "after": 0,
+                    "precision": 11,
+                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                  },
+                  "type": "time"
+                },
+                "datatype": "time"
+              }
+            ]
+          },
+          "snaks-order": [
+            "P248",
+            "P2446",
+            "P1810",
+            "P813"
+          ]
+        }
+      ]
+    }
+  ]
+}

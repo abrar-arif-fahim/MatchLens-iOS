@@ -1,0 +1,49 @@
+{
+  "checkedAtUtc": "2026-12-06T13:33:05.285192+00:00",
+  "projectVerified": true,
+  "productionWrites": 0,
+  "counts": {
+    "teams": 27,
+    "players": 104
+  },
+  "unexpectedManagedChanges": [],
+  "affiliationFieldsPresent": [],
+  "teamsSnapshotComparison": {
+    "CREATE": 0,
+    "UPDATE": 0,
+    "NO CHANGE": 27
+  },
+  "playersSnapshotComparison": {
+    "CREATE": 0,
+    "UPDATE": 0,
+    "NO CHANGE": 104
+  },
+  "original84ImportComparison": {
+    "CREATE": 0,
+    "UPDATE": 0,
+    "NO CHANGE": 84
+  },
+  "teamImport": {
+    "counts": {
+      "CREATE": 87,
+      "UPDATE": 0,
+      "NO CHANGE": 0
+    },
+    "changedFields": []
+  },
+  "playerCorrections": {
+    "counts": {
+      "CREATE": 0,
+      "UPDATE": 1,
+      "NO CHANGE": 0
+    },
+    "changedFields": [
+      {
+        "documentId": "wikidata_Q13865408",
+        "fields": [
+          "nationality"
+        ]
+      }
+    ]
+  }
+}

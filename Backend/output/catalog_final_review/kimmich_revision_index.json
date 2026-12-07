@@ -1,0 +1,17 @@
+{
+  "source": "Wikidata",
+  "revisions": [
+    {
+      "revid": 2578183838,
+      "parentid": 2578183590,
+      "timestamp": "2026-12-05T13:20:07Z",
+      "comment": "/* wbsetclaim-update-rank:1||1 */ [[Property:P27]]: [[Q4261268]]"
+    },
+    {
+      "revid": 2578183116,
+      "parentid": 2575999783,
+      "timestamp": "2026-12-05T13:18:31Z",
+      "comment": "/* wbsetclaim-update:1||1 */ [[Property:P27]]: [[Q4261268]]"
+    }
+  ]
+}

@@ -1,0 +1,1358 @@
+{
+  "source": "Wikidata",
+  "player": {
+    "id": "Q13865408",
+    "lastrevid": 2578183838,
+    "modified": "2026-12-05T13:20:07Z",
+    "labels": {
+      "hu": {
+        "language": "hu",
+        "value": "Joshua Kimmich"
+      },
+      "en": {
+        "language": "en",
+        "value": "Joshua Kimmich"
+      },
+      "de": {
+        "language": "de",
+        "value": "Joshua Kimmich"
+      },
+      "fr": {
+        "language": "fr",
+        "value": "Joshua Kimmich"
+      },
+      "es": {
+        "language": "es",
+        "value": "Joshua Kimmich"
+      },
+      "it": {
+        "language": "it",
+        "value": "Joshua Kimmich"
+      },
+      "nl": {
+        "language": "nl",
+        "value": "Joshua Kimmich"
+      },
+      "zh": {
+        "language": "zh",
+        "value": "約書亞·基米希"
+      },
+      "cs": {
+        "language": "cs",
+        "value": "Joshua Kimmich"
+      },
+      "pl": {
+        "language": "pl",
+        "value": "Joshua Kimmich"
+      },
+      "fi": {
+        "language": "fi",
+        "value": "Joshua Kimmich"
+      },
+      "nb": {
+        "language": "nb",
+        "value": "Joshua Kimmich"
+      },
+      "tr": {
+        "language": "tr",
+        "value": "Joshua Kimmich"
+      },
+      "hy": {
+        "language": "hy",
+        "value": "Ջոշուա Կիմիխ"
+      },
+      "ru": {
+        "language": "ru",
+        "value": "Йозуа Киммих"
+      },
+      "yue": {
+        "language": "yue",
+        "value": "約素亞·劍米克"
+      },
+      "ja": {
+        "language": "ja",
+        "value": "ジョシュア・キミッヒ"
+      },
+      "bar": {
+        "language": "bar",
+        "value": "Joshua Kimmich"
+      },
+      "da": {
+        "language": "da",
+        "value": "Joshua Kimmich"
+      },
+      "he": {
+        "language": "he",
+        "value": "יוזואה קימיך"
+      },
+      "sv": {
+        "language": "sv",
+        "value": "Joshua Kimmich"
+      },
+      "ko": {
+        "language": "ko",
+        "value": "요주아 키미히"
+      },
+      "ar": {
+        "language": "ar",
+        "value": "يوزوا كيميش"
+      },
+      "pt": {
+        "language": "pt",
+        "value": "Joshua Kimmich"
+      },
+      "ca": {
+        "language": "ca",
+        "value": "Joshua Kimmich"
+      },
+      "uk": {
+        "language": "uk",
+        "value": "Джошуа Кімміх"
+      },
+      "fa": {
+        "language": "fa",
+        "value": "یوزوآ کیمیش"
+      },
+      "eo": {
+        "language": "eo",
+        "value": "Joshua Kimmich"
+      },
+      "be": {
+        "language": "be",
+        "value": "Ёзуа Кіміх"
+      },
+      "ka": {
+        "language": "ka",
+        "value": "ჯოშუა კიმიხი"
+      },
+      "bg": {
+        "language": "bg",
+        "value": "Йозуа Кимих"
+      },
+      "lt": {
+        "language": "lt",
+        "value": "Joshua Kimmich"
+      },
+      "ro": {
+        "language": "ro",
+        "value": "Joshua Kimmich"
+      },
+      "sh": {
+        "language": "sh",
+        "value": "Joshua Kimmich"
+      },
+      "sl": {
+        "language": "sl",
+        "value": "Joshua Kimmich"
+      },
+      "jv": {
+        "language": "jv",
+        "value": "Joshua Kimmich"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Joshua Kimmich"
+      },
+      "th": {
+        "language": "th",
+        "value": "โยซูอา คิมมิช"
+      },
+      "ms": {
+        "language": "ms",
+        "value": "Joshua Kimmich"
+      },
+      "kk": {
+        "language": "kk",
+        "value": "Джошуа Киммих"
+      },
+      "aa": {
+        "language": "aa",
+        "value": "Joshua Kimmich"
+      },
+      "ace": {
+        "language": "ace",
+        "value": "Joshua Kimmich"
+      },
+      "af": {
+        "language": "af",
+        "value": "Joshua Kimmich"
+      },
+      "ak": {
+        "language": "ak",
+        "value": "Joshua Kimmich"
+      },
+      "an": {
+        "language": "an",
+        "value": "Joshua Kimmich"
+      },
+      "ang": {
+        "language": "ang",
+        "value": "Joshua Kimmich"
+      },
+      "ast": {
+        "language": "ast",
+        "value": "Joshua Kimmich"
+      },
+      "ay": {
+        "language": "ay",
+        "value": "Joshua Kimmich"
+      },
+      "az": {
+        "language": "az",
+        "value": "Yozua Kimmix"
+      },
+      "bcl": {
+        "language": "bcl",
+        "value": "Joshua Kimmich"
+      },
+      "bi": {
+        "language": "bi",
+        "value": "Joshua Kimmich"
+      },
+      "bjn": {
+        "language": "bjn",
+        "value": "Joshua Kimmich"
+      },
+      "bm": {
+        "language": "bm",
+        "value": "Joshua Kimmich"
+      },
+      "br": {
+        "language": "br",
+        "value": "Joshua Kimmich"
+      },
+      "bs": {
+        "language": "bs",
+        "value": "Joshua Kimmich"
+      },
+      "cbk-zam": {
+        "language": "cbk-zam",
+        "value": "Joshua Kimmich"
+      },
+      "cdo": {
+        "language": "cdo",
+        "value": "Joshua Kimmich"
+      },
+      "ceb": {
+        "language": "ceb",
+        "value": "Joshua Kimmich"
+      },
+      "ch": {
+        "language": "ch",
+        "value": "Joshua Kimmich"
+      },
+      "cho": {
+        "language": "cho",
+        "value": "Joshua Kimmich"
+      },
+      "chy": {
+        "language": "chy",
+        "value": "Joshua Kimmich"
+      },
+      "co": {
+        "language": "co",
+        "value": "Joshua Kimmich"
+      },
+      "cr": {
+        "language": "cr",
+        "value": "Joshua Kimmich"
+      },
+      "crh-latn": {
+        "language": "crh-latn",
+        "value": "Joshua Kimmich"
+      },
+      "csb": {
+        "language": "csb",
+        "value": "Joshua Kimmich"
+      },
+      "cy": {
+        "language": "cy",
+        "value": "Joshua Kimmich"
+      },
+      "de-at": {
+        "language": "de-at",
+        "value": "Joshua Kimmich"
+      },
+      "de-ch": {
+        "language": "de-ch",
+        "value": "Joshua Kimmich"
+      },
+      "diq": {
+        "language": "diq",
+        "value": "Joshua Kimmich"
+      },
+      "dsb": {
+        "language": "dsb",
+        "value": "Joshua Kimmich"
+      },
+      "dtp": {
+        "language": "dtp",
+        "value": "Joshua Kimmich"
+      },
+      "ee": {
+        "language": "ee",
+        "value": "Joshua Kimmich"
+      },
+      "egl": {
+        "language": "egl",
+        "value": "Joshua Kimmich"
+      },
+      "eml": {
+        "language": "eml",
+        "value": "Joshua Kimmich"
+      },
+      "en-ca": {
+        "language": "en-ca",
+        "value": "Joshua Kimmich"
+      },
+      "en-gb": {
+        "language": "en-gb",
+        "value": "Joshua Kimmich"
+      },
+      "et": {
+        "language": "et",
+        "value": "Joshua Kimmich"
+      },
+      "eu": {
+        "language": "eu",
+        "value": "Joshua Kimmich"
+      },
+      "ext": {
+        "language": "ext",
+        "value": "Joshua Kimmich"
+      },
+      "ff": {
+        "language": "ff",
+        "value": "Joshua Kimmich"
+      },
+      "fit": {
+        "language": "fit",
+        "value": "Joshua Kimmich"
+      },
+      "fj": {
+        "language": "fj",
+        "value": "Joshua Kimmich"
+      },
+      "fo": {
+        "language": "fo",
+        "value": "Joshua Kimmich"
+      },
+      "frc": {
+        "language": "frc",
+        "value": "Joshua Kimmich"
+      },
+      "frp": {
+        "language": "frp",
+        "value": "Joshua Kimmich"
+      },
+      "frr": {
+        "language": "frr",
+        "value": "Joshua Kimmich"
+      },
+      "fur": {
+        "language": "fur",
+        "value": "Joshua Kimmich"
+      },
+      "fy": {
+        "language": "fy",
+        "value": "Joshua Kimmich"
+      },
+      "ga": {
+        "language": "ga",
+        "value": "Joshua Kimmich"
+      },
+      "gag": {
+        "language": "gag",
+        "value": "Joshua Kimmich"
+      },
+      "gd": {
+        "language": "gd",
+        "value": "Joshua Kimmich"
+      },
+      "gl": {
+        "language": "gl",
+        "value": "Joshua Kimmich"
+      },
+      "gn": {
+        "language": "gn",
+        "value": "Joshua Kimmich"
+      },
+      "gsw": {
+        "language": "gsw",
+        "value": "Joshua Kimmich"
+      },
+      "gv": {
+        "language": "gv",
+        "value": "Joshua Kimmich"
+      },
+      "ha": {
+        "language": "ha",
+        "value": "Joshua Kimmich"
+      },
+      "hak": {
+        "language": "hak",
+        "value": "Joshua Kimmich"
+      },
+      "hif-latn": {
+        "language": "hif-latn",
+        "value": "Joshua Kimmich"
+      },
+      "hil": {
+        "language": "hil",
+        "value": "Joshua Kimmich"
+      },
+      "ho": {
+        "language": "ho",
+        "value": "Joshua Kimmich"
+      },
+      "hr": {
+        "language": "hr",
+        "value": "Joshua Kimmich"
+      },
+      "hsb": {
+        "language": "hsb",
+        "value": "Joshua Kimmich"
+      },
+      "ht": {
+        "language": "ht",
+        "value": "Joshua Kimmich"
+      },
+      "hz": {
+        "language": "hz",
+        "value": "Joshua Kimmich"
+      },
+      "ia": {
+        "language": "ia",
+        "value": "Joshua Kimmich"
+      },
+      "id": {
+        "language": "id",
+        "value": "Joshua Kimmich"
+      },
+      "ie": {
+        "language": "ie",
+        "value": "Joshua Kimmich"
+      },
+      "ig": {
+        "language": "ig",
+        "value": "Joshua Kimmich"
+      },
+      "ik": {
+        "language": "ik",
+        "value": "Joshua Kimmich"
+      },
+      "ike-latn": {
+        "language": "ike-latn",
+        "value": "Joshua Kimmich"
+      },
+      "ilo": {
+        "language": "ilo",
+        "value": "Joshua Kimmich"
+      },
+      "io": {
+        "language": "io",
+        "value": "Joshua Kimmich"
+      },
+      "is": {
+        "language": "is",
+        "value": "Joshua Kimmich"
+      },
+      "jam": {
+        "language": "jam",
+        "value": "Joshua Kimmich"
+      },
+      "jbo": {
+        "language": "jbo",
+        "value": "Joshua Kimmich"
+      },
+      "kaa": {
+        "language": "kaa",
+        "value": "Joshua Kimmich"
+      },
+      "kab": {
+        "language": "kab",
+        "value": "Joshua Kimmich"
+      },
+      "kg": {
+        "language": "kg",
+        "value": "Joshua Kimmich"
+      },
+      "ki": {
+        "language": "ki",
+        "value": "Joshua Kimmich"
+      },
+      "kk-latn": {
+        "language": "kk-latn",
+        "value": "Joshua Kimmich"
+      },
+      "kk-tr": {
+        "language": "kk-tr",
+        "value": "Joshua Kimmich"
+      },
+      "ksh": {
+        "language": "ksh",
+        "value": "Joshua Kimmich"
+      },
+      "ku-latn": {
+        "language": "ku-latn",
+        "value": "Joshua Kimmich"
+      },
+      "lad": {
+        "language": "lad",
+        "value": "Joshua Kimmich"
+      },
+      "lb": {
+        "language": "lb",
+        "value": "Joshua Kimmich"
+      },
+      "li": {
+        "language": "li",
+        "value": "Joshua Kimmich"
+      },
+      "lij": {
+        "language": "lij",
+        "value": "Joshua Kimmich"
+      },
+      "lmo": {
+        "language": "lmo",
+        "value": "Joshua Kimmich"
+      },
+      "lv": {
+        "language": "lv",
+        "value": "Jozua Kimmihs"
+      },
+      "mg": {
+        "language": "mg",
+        "value": "Joshua Kimmich"
+      },
+      "min": {
+        "language": "min",
+        "value": "Joshua Kimmich"
+      },
+      "nah": {
+        "language": "nah",
+        "value": "Joshua Kimmich"
+      },
+      "nap": {
+        "language": "nap",
+        "value": "Joshua Kimmich"
+      },
+      "nds": {
+        "language": "nds",
+        "value": "Joshua Kimmich"
+      },
+      "nds-nl": {
+        "language": "nds-nl",
+        "value": "Joshua Kimmich"
+      },
+      "nn": {
+        "language": "nn",
+        "value": "Joshua Kimmich"
+      },
+      "nrm": {
+        "language": "nrm",
+        "value": "Joshua Kimmich"
+      },
+      "oc": {
+        "language": "oc",
+        "value": "Joshua Kimmich"
+      },
+      "pcd": {
+        "language": "pcd",
+        "value": "Joshua Kimmich"
+      },
+      "pms": {
+        "language": "pms",
+        "value": "Joshua Kimmich"
+      },
+      "pt-br": {
+        "language": "pt-br",
+        "value": "Joshua Kimmich"
+      },
+      "qu": {
+        "language": "qu",
+        "value": "Joshua Kimmich"
+      },
+      "rm": {
+        "language": "rm",
+        "value": "Joshua Kimmich"
+      },
+      "rup": {
+        "language": "rup",
+        "value": "Joshua Kimmich"
+      },
+      "sc": {
+        "language": "sc",
+        "value": "Joshua Kimmich"
+      },
+      "scn": {
+        "language": "scn",
+        "value": "Joshua Kimmich"
+      },
+      "sco": {
+        "language": "sco",
+        "value": "Joshua Kimmich"
+      },
+      "sk": {
+        "language": "sk",
+        "value": "Joshua Kimmich"
+      },
+      "sn": {
+        "language": "sn",
+        "value": "Joshua Kimmich"
+      },
+      "sq": {
+        "language": "sq",
+        "value": "Joshua Kimmich"
+      },
+      "sr-el": {
+        "language": "sr-el",
+        "value": "Joshua Kimmich"
+      },
+      "su": {
+        "language": "su",
+        "value": "Joshua Kimmich"
+      },
+      "sw": {
+        "language": "sw",
+        "value": "Joshua Kimmich"
+      },
+      "tl": {
+        "language": "tl",
+        "value": "Joshua Kimmich"
+      },
+      "tpi": {
+        "language": "tpi",
+        "value": "Joshua Kimmich"
+      },
+      "uz": {
+        "language": "uz",
+        "value": "Joshua Kimmich"
+      },
+      "vec": {
+        "language": "vec",
+        "value": "Joshua Kimmich"
+      },
+      "vls": {
+        "language": "vls",
+        "value": "Joshua Kimmich"
+      },
+      "vo": {
+        "language": "vo",
+        "value": "Joshua Kimmich"
+      },
+      "wa": {
+        "language": "wa",
+        "value": "Joshua Kimmich"
+      },
+      "war": {
+        "language": "war",
+        "value": "Joshua Kimmich"
+      },
+      "wo": {
+        "language": "wo",
+        "value": "Joshua Kimmich"
+      },
+      "zea": {
+        "language": "zea",
+        "value": "Joshua Kimmich"
+      },
+      "zu": {
+        "language": "zu",
+        "value": "Joshua Kimmich"
+      },
+      "el": {
+        "language": "el",
+        "value": "Γιόζουα Κίμιχ"
+      },
+      "bn": {
+        "language": "bn",
+        "value": "ইয়োজুয়া কিমিশ"
+      },
+      "mk": {
+        "language": "mk",
+        "value": "Џошуа Кимих"
+      },
+      "be-tarask": {
+        "language": "be-tarask",
+        "value": "Ёзуа Кіміх"
+      },
+      "azb": {
+        "language": "azb",
+        "value": "یاشوا کیمیش"
+      },
+      "sr": {
+        "language": "sr",
+        "value": "Џошуа Кимих"
+      },
+      "arz": {
+        "language": "arz",
+        "value": "جوشوا كيميش"
+      },
+      "wuu": {
+        "language": "wuu",
+        "value": "约书亚·基米希"
+      },
+      "zh-hant": {
+        "language": "zh-hant",
+        "value": "約書亞·基米希"
+      },
+      "mul": {
+        "language": "mul",
+        "value": "Joshua Kimmich"
+      },
+      "hi": {
+        "language": "hi",
+        "value": "योज़ुआ किमिश"
+      },
+      "ur": {
+        "language": "ur",
+        "value": "یوشوا کیمیش"
+      },
+      "mzn": {
+        "language": "mzn",
+        "value": "جاشوآ کیمیش"
+      },
+      "km": {
+        "language": "km",
+        "value": "យ៉ូស៊ូអា ឃីមម៉ិច"
+      },
+      "hyw": {
+        "language": "hyw",
+        "value": "Ճոշուա Քիմիչ"
+      }
+    },
+    "descriptions": {
+      "de": {
+        "language": "de",
+        "value": "deutscher Fußballspieler"
+      },
+      "fr": {
+        "language": "fr",
+        "value": "footballeur allemand"
+      },
+      "fa": {
+        "language": "fa",
+        "value": "بازیکن فوتبال آلمانی"
+      },
+      "nb": {
+        "language": "nb",
+        "value": "tysk fotballspiller"
+      },
+      "da": {
+        "language": "da",
+        "value": "tysk fodboldspiller"
+      },
+      "nn": {
+        "language": "nn",
+        "value": "tysk fotballspelar"
+      },
+      "sv": {
+        "language": "sv",
+        "value": "tysk fotbollsspelare"
+      },
+      "nl": {
+        "language": "nl",
+        "value": "Duits voetballer"
+      },
+      "pl": {
+        "language": "pl",
+        "value": "niemiecki piłkarz"
+      },
+      "ar": {
+        "language": "ar",
+        "value": "لاعب كرة قدم ألماني (مواليد 1995)"
+      },
+      "it": {
+        "language": "it",
+        "value": "calciatore tedesco (1995-)"
+      },
+      "eo": {
+        "language": "eo",
+        "value": "germana futbalisto"
+      },
+      "bg": {
+        "language": "bg",
+        "value": "германски футболист"
+      },
+      "ru": {
+        "language": "ru",
+        "value": "немецкий футболист"
+      },
+      "ca": {
+        "language": "ca",
+        "value": "futbolista alemany"
+      },
+      "es": {
+        "language": "es",
+        "value": "futbolista alemán"
+      },
+      "he": {
+        "language": "he",
+        "value": "כדורגלן גרמני"
+      },
+      "gl": {
+        "language": "gl",
+        "value": "futbolista alemán"
+      },
+      "fi": {
+        "language": "fi",
+        "value": "saksalainen jalkapalloilija"
+      },
+      "bar": {
+        "language": "bar",
+        "value": "deitscha Fuaßballa"
+      },
+      "be": {
+        "language": "be",
+        "value": "нямецкі футбаліст"
+      },
+      "be-tarask": {
+        "language": "be-tarask",
+        "value": "нямецкі футбаліст"
+      },
+      "bn": {
+        "language": "bn",
+        "value": "জার্মান ফুটবলার"
+      },
+      "bs": {
+        "language": "bs",
+        "value": "njemački nogometaš"
+      },
+      "cs": {
+        "language": "cs",
+        "value": "německý fotbalista"
+      },
+      "de-at": {
+        "language": "de-at",
+        "value": "deutscher Fußballspieler"
+      },
+      "de-ch": {
+        "language": "de-ch",
+        "value": "deutscher Fussballspieler"
+      },
+      "en": {
+        "language": "en",
+        "value": "German association football player (born 1995)"
+      },
+      "en-ca": {
+        "language": "en-ca",
+        "value": "German association football player"
+      },
+      "en-gb": {
+        "language": "en-gb",
+        "value": "German footballer"
+      },
+      "hr": {
+        "language": "hr",
+        "value": "njemački nogometaš"
+      },
+      "hu": {
+        "language": "hu",
+        "value": "német labdarúgó"
+      },
+      "ja": {
+        "language": "ja",
+        "value": "ドイツのサッカー選手"
+      },
+      "la": {
+        "language": "la",
+        "value": "pedilusor Germanicus"
+      },
+      "lt": {
+        "language": "lt",
+        "value": "vokiečių futbolininkas"
+      },
+      "mn": {
+        "language": "mn",
+        "value": "Германы хөлбөмбөгчин"
+      },
+      "pt": {
+        "language": "pt",
+        "value": "futebolista alemão"
+      },
+      "pt-br": {
+        "language": "pt-br",
+        "value": "futebolista alemão"
+      },
+      "ro": {
+        "language": "ro",
+        "value": "fotbalist german"
+      },
+      "sco": {
+        "language": "sco",
+        "value": "German fitbawer"
+      },
+      "sk": {
+        "language": "sk",
+        "value": "nemecký futbalista"
+      },
+      "sl": {
+        "language": "sl",
+        "value": "nemški nogometaš"
+      },
+      "tr": {
+        "language": "tr",
+        "value": "Alman futbolcu"
+      },
+      "uk": {
+        "language": "uk",
+        "value": "німецький футболіст"
+      },
+      "sq": {
+        "language": "sq",
+        "value": "futbollist gjerman"
+      },
+      "el": {
+        "language": "el",
+        "value": "Γερμανός ποδοσφαιριστής"
+      },
+      "et": {
+        "language": "et",
+        "value": "Saksamaa jalgpallur"
+      },
+      "hy": {
+        "language": "hy",
+        "value": "գերմանացի ֆուտբոլիստ"
+      },
+      "ast": {
+        "language": "ast",
+        "value": "futbolista alemán"
+      },
+      "br": {
+        "language": "br",
+        "value": "melldroader Alamagn"
+      },
+      "eu": {
+        "language": "eu",
+        "value": "futbolari alemaniarra"
+      },
+      "ga": {
+        "language": "ga",
+        "value": "imreoir sacair Gearmánach"
+      },
+      "az": {
+        "language": "az",
+        "value": "Alman futbolçu"
+      },
+      "dag": {
+        "language": "dag",
+        "value": "Germany boliŋmɛri so ŋun nyɛ doo"
+      },
+      "id": {
+        "language": "id",
+        "value": "pemain sepak bola Jerman"
+      },
+      "uz": {
+        "language": "uz",
+        "value": "nemis professional futbolchisi"
+      },
+      "jv": {
+        "language": "jv",
+        "value": "juru main bal-balan saka Jerman"
+      },
+      "ms": {
+        "language": "ms",
+        "value": "pemain bola sepak Jerman (lahir 1995)"
+      },
+      "ko": {
+        "language": "ko",
+        "value": "독일의 남자 축구 선수"
+      },
+      "sw": {
+        "language": "sw",
+        "value": "Shirikisho la mpira ujerumani"
+      },
+      "zh": {
+        "language": "zh",
+        "value": "德国足球运动员（1995—）"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "cầu thủ bóng đá người Đức (sinh 1995)"
+      },
+      "sr": {
+        "language": "sr",
+        "value": "немачки фудбалер"
+      },
+      "th": {
+        "language": "th",
+        "value": "นักฟุตบอลชาวเยอรมัน"
+      },
+      "ckb": {
+        "language": "ckb",
+        "value": "یاریزانێکی تۆپی پێی ئەڵمانی"
+      },
+      "lb": {
+        "language": "lb",
+        "value": "däitsche foussballspiller"
+      },
+      "ne": {
+        "language": "ne",
+        "value": "जर्मनी राष्ट्रिय फुटबल टिमका खेलाडी"
+      },
+      "ce": {
+        "language": "ce",
+        "value": "немцойн футболхо"
+      },
+      "su": {
+        "language": "su",
+        "value": "pamaén bal Jerman"
+      },
+      "my": {
+        "language": "my",
+        "value": "ဂျာမန်ဘောလုံးသမား"
+      },
+      "mk": {
+        "language": "mk",
+        "value": "германски фудбалер"
+      },
+      "tcy": {
+        "language": "tcy",
+        "value": "ಜರ್ಮನ್ ಫುಟ್ಬಾಲ್ ಆಟಗಾರ"
+      },
+      "ht": {
+        "language": "ht",
+        "value": "jwè foutbòl alman"
+      },
+      "af": {
+        "language": "af",
+        "value": "duitse sokkerspeler"
+      },
+      "lv": {
+        "language": "lv",
+        "value": "vācu futbolists"
+      },
+      "mi": {
+        "language": "mi",
+        "value": "kaipara whutupaoro tiamana"
+      },
+      "ku": {
+        "language": "ku",
+        "value": "lîstikvanê futbolê yê almanî"
+      },
+      "pa": {
+        "language": "pa",
+        "value": "ਜਰਮਨ ਪੁਰਸ਼ ਫੁਟਬਾਲ ਖਿਡਾਰੀ"
+      },
+      "mt": {
+        "language": "mt",
+        "value": "plejer tal-futbol Ġermani"
+      },
+      "kk": {
+        "language": "kk",
+        "value": "неміс футболшысы"
+      },
+      "ta": {
+        "language": "ta",
+        "value": "ஜெர்மன் கால்பந்து வீரர்"
+      },
+      "syl": {
+        "language": "syl",
+        "value": "ফুটবল খেলুৱৈ জার্মান"
+      },
+      "tg": {
+        "language": "tg",
+        "value": "Футболбози олмонӣ"
+      },
+      "cy": {
+        "language": "cy",
+        "value": "pêl-droediwr Almaenig"
+      },
+      "guc": {
+        "language": "guc",
+        "value": "Emi'ijai putwolü alemaaniaje'ewai"
+      },
+      "hi": {
+        "language": "hi",
+        "value": "जर्मन फ़ुटबॉल खिलाड़ी (जन्म 1995)"
+      },
+      "as": {
+        "language": "as",
+        "value": "জাৰ্মান ফুটবল খেলুৱৈ (জন্ম ১৯৯৫)"
+      }
+    }
+  },
+  "P27": [
+    {
+      "mainsnak": {
+        "snaktype": "value",
+        "property": "P27",
+        "hash": "e03a26f45311812debb5f359415fcba1f3f2a07e",
+        "datavalue": {
+          "value": {
+            "entity-type": "item",
+            "numeric-id": 4261268,
+            "id": "Q4261268"
+          },
+          "type": "wikibase-entityid"
+        },
+        "datatype": "wikibase-item"
+      },
+      "type": "statement",
+      "id": "Q13865408$6c3373f6-4441-a2fb-97dd-8331fd161c8b",
+      "rank": "preferred",
+      "references": [
+        {
+          "hash": "2d89a9db3169bdea70271e4f57b21dd37c8cdc28",
+          "snaks": {
+            "P227": [
+              {
+                "snaktype": "value",
+                "property": "P227",
+                "hash": "7db7f4ccb2437fbfa43183d6aa49acb06fb7d2a9",
+                "datavalue": {
+                  "value": "118615778X",
+                  "type": "string"
+                },
+                "datatype": "external-id"
+              }
+            ],
+            "P248": [
+              {
+                "snaktype": "value",
+                "property": "P248",
+                "hash": "61cfaea163998911779c4b634aba7f200ab3e0d0",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 23833686,
+                    "id": "Q23833686"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              }
+            ],
+            "P813": [
+              {
+                "snaktype": "value",
+                "property": "P813",
+                "hash": "79d3bde9c69b66f4f4f898db618340a4622452a4",
+                "datavalue": {
+                  "value": {
+                    "time": "+2026-11-13T00:00:00Z",
+                    "timezone": 0,
+                    "before": 0,
+                    "after": 0,
+                    "precision": 11,
+                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                  },
+                  "type": "time"
+                },
+                "datatype": "time"
+              }
+            ]
+          },
+          "snaks-order": [
+            "P227",
+            "P248",
+            "P813"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": {
+    "Q4261268": {
+      "id": "Q4261268",
+      "lastrevid": 2459855848,
+      "modified": "2026-02-01T19:44:29Z",
+      "labels": {
+        "ceb": {
+          "language": "ceb",
+          "value": "Canda"
+        },
+        "sv": {
+          "language": "sv",
+          "value": "Canda"
+        },
+        "war": {
+          "language": "war",
+          "value": "Canda"
+        },
+        "de": {
+          "language": "de",
+          "value": "Canda"
+        },
+        "it": {
+          "language": "it",
+          "value": "Canda"
+        },
+        "en": {
+          "language": "en",
+          "value": "Canda"
+        },
+        "es": {
+          "language": "es",
+          "value": "Canda"
+        },
+        "fr": {
+          "language": "fr",
+          "value": "Canda"
+        },
+        "bg": {
+          "language": "bg",
+          "value": "Canda"
+        },
+        "ru": {
+          "language": "ru",
+          "value": "Canda"
+        },
+        "nl": {
+          "language": "nl",
+          "value": "Canda"
+        },
+        "la": {
+          "language": "la",
+          "value": "Canda"
+        },
+        "uk": {
+          "language": "uk",
+          "value": "Canda"
+        },
+        "ast": {
+          "language": "ast",
+          "value": "Canda"
+        },
+        "ga": {
+          "language": "ga",
+          "value": "Canda"
+        },
+        "ro": {
+          "language": "ro",
+          "value": "Canda"
+        },
+        "pt": {
+          "language": "pt",
+          "value": "Canda"
+        },
+        "pl": {
+          "language": "pl",
+          "value": "Canda"
+        },
+        "vi": {
+          "language": "vi",
+          "value": "Canda"
+        },
+        "sq": {
+          "language": "sq",
+          "value": "Canda"
+        },
+        "fi": {
+          "language": "fi",
+          "value": "Canda"
+        },
+        "oc": {
+          "language": "oc",
+          "value": "Canda"
+        },
+        "eu": {
+          "language": "eu",
+          "value": "Canda"
+        },
+        "ia": {
+          "language": "ia",
+          "value": "Canda"
+        },
+        "io": {
+          "language": "io",
+          "value": "Canda"
+        },
+        "gl": {
+          "language": "gl",
+          "value": "Canda"
+        },
+        "ca": {
+          "language": "ca",
+          "value": "Canda"
+        },
+        "pt-br": {
+          "language": "pt-br",
+          "value": "Canda"
+        },
+        "an": {
+          "language": "an",
+          "value": "Canda"
+        },
+        "ext": {
+          "language": "ext",
+          "value": "Canda"
+        },
+        "eo": {
+          "language": "eo",
+          "value": "Canda"
+        },
+        "ie": {
+          "language": "ie",
+          "value": "Canda"
+        },
+        "vo": {
+          "language": "vo",
+          "value": "Canda"
+        },
+        "mul": {
+          "language": "mul",
+          "value": "Canda"
+        }
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "genus of bryozoans"
+        },
+        "bg": {
+          "language": "bg",
+          "value": "род ектопрокти"
+        },
+        "nl": {
+          "language": "nl",
+          "value": "geslacht uit de familie Candidae"
+        },
+        "ar": {
+          "language": "ar",
+          "value": "جنس من المرجانيات"
+        },
+        "uk": {
+          "language": "uk",
+          "value": "рід мохуваток"
+        },
+        "ga": {
+          "language": "ga",
+          "value": "géineas bryozoa"
+        },
+        "nb": {
+          "language": "nb",
+          "value": "mosdyrslekt"
+        },
+        "nn": {
+          "language": "nn",
+          "value": "mosdyrslekt"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 16521,
+                  "id": "Q16521"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            },
+            "type": "statement",
+            "id": "Q4261268$43A75B5E-3520-4DE1-B57A-1C69A889EAAC",
+            "rank": "normal"
+          }
+        ]
+      }
+    }
+  }
+}

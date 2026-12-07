@@ -1,0 +1,1387 @@
+{
+  "teams": [
+    {
+      "teamId": "wikidata_Q101959",
+      "name": "Borussia Mönchengladbach",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q10286",
+      "name": "Club Atlético Osasuna",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q10300",
+      "name": "Rayo Vallecano",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q10315",
+      "name": "Real Sociedad",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q10333",
+      "name": "Valencia CF",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q104770",
+      "name": "1. FC Köln",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q10512",
+      "name": "Elche CF",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q105254",
+      "name": "1. FSV Mainz 05",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q106394",
+      "name": "SC Freiburg",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q12236",
+      "name": "Racing de Santander",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q12297",
+      "name": "Villarreal CF",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q126334",
+      "name": "RC Strasbourg Alsace",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q131785",
+      "name": "Denmark men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q134916",
+      "name": "Uruguay men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q141971",
+      "name": "1. FC Union Berlin",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q1422",
+      "name": "Juventus FC",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q1543",
+      "name": "AC Milan",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q160532",
+      "name": "SC Paderborn 07",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q164089",
+      "name": "Mexico men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q165141",
+      "name": "Switzerland men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q166196",
+      "name": "Poland men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q166776",
+      "name": "Belgium men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q172014",
+      "name": "Ghana men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q172025",
+      "name": "Chile men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q175309",
+      "name": "Cameroon men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q181903",
+      "name": "Algeria men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q181930",
+      "name": "Nigeria men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q182740",
+      "name": "Serbia men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q182876",
+      "name": "AJ Auxerre",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q184387",
+      "name": "Norway men's national association football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q184602",
+      "name": "Iran men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q185163",
+      "name": "OGC Nice",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q18708",
+      "name": "Fulham F.C.",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "premierLeague"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q18711",
+      "name": "Aston Villa F.C.",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "premierLeague"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q18716",
+      "name": "Newcastle United F.C.",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "premierLeague"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q18741",
+      "name": "Tottenham Hotspur F.C.",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "premierLeague"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q1886",
+      "name": "Atalanta BC",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q1893",
+      "name": "Bologna F.C. 1909",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q189723",
+      "name": "Saudi Arabia men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q191843",
+      "name": "R.C. Lens",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q194387",
+      "name": "Costa Rica men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q19453",
+      "name": "Brighton & Hove Albion F.C.",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "premierLeague"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q19467",
+      "name": "Crystal Palace F.C.",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "premierLeague"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q19490",
+      "name": "Nottingham Forest F.C.",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "premierLeague"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q19509",
+      "name": "Stade Rennais F.C.",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q19516",
+      "name": "Lille OSC",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q19518",
+      "name": "Toulouse FC",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q19568",
+      "name": "AFC Bournemouth",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "premierLeague"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q19571",
+      "name": "Brentford F.C.",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "premierLeague"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q2052",
+      "name": "ACF Fiorentina",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q2074",
+      "name": "Genoa CFC",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q207441",
+      "name": "Senegal men's national association football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q210864",
+      "name": "Le Mans F.C.",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q212564",
+      "name": "Colombia men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q218372",
+      "name": "Stade Brestois 29",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q223620",
+      "name": "Deportivo Alavés",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q22707",
+      "name": "TSG 1899 Hoffenheim",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q2609",
+      "name": "SS Lazio",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q2641",
+      "name": "SSC Napoli",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q268208",
+      "name": "Australia men's national soccer team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q2739",
+      "name": "AS Roma",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q2768",
+      "name": "Torino FC",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q27971",
+      "name": "Tunisia men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q2798",
+      "name": "Udinese Calcio",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q28089",
+      "name": "Egypt men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q32494",
+      "name": "Schalke 04",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q328658",
+      "name": "Le Havre AC",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q38245",
+      "name": "Eintracht Frankfurt",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q4512",
+      "name": "VfB Stuttgart",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q48911",
+      "name": "F.C. Lorient",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q501693",
+      "name": "ES Troyes AC",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q51974",
+      "name": "Hamburger SV",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q51976",
+      "name": "SV Werder Bremen",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q543842",
+      "name": "South Korea men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q5794",
+      "name": "Everton F.C.",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "premierLeague"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q631",
+      "name": "Inter Milan",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "serieA"
+      ],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q692691",
+      "name": "SV Elversberg",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "bundesliga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "bundesliga",
+          "editionName": "2026–27 Bundesliga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q845137",
+      "name": "Angers SCO",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "ligue1"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "ligue1",
+          "editionName": "2026–27 Ligue 1"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q8687",
+      "name": "Athletic Club",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q8723",
+      "name": "Real Betis Balompié",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q8749",
+      "name": "RC Celta de Vigo",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q8760",
+      "name": "Deportivo de A Coruña",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q8780",
+      "name": "RCD Espanyol de Barcelona",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q8806",
+      "name": "Getafe CF",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q8823",
+      "name": "Levante UD",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q8857",
+      "name": "Málaga CF",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "club",
+      "historicalOrUndatedLeagueScopes": [
+        "laLiga"
+      ],
+      "namedEditionSourceClaims": [
+        {
+          "scope": "laLiga",
+          "editionName": "2026–27 La Liga"
+        }
+      ],
+      "currentParticipationVerified": false,
+      "scopeStatus": "IDENTITY_ONLY_HISTORICAL_OR_SOURCE_EDITION_ASSOCIATION",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    },
+    {
+      "teamId": "wikidata_Q987584",
+      "name": "Ecuador men's national football team",
+      "identityStatus": "SOURCE CHECK PASSED",
+      "issues": [],
+      "kind": "national",
+      "historicalOrUndatedLeagueScopes": [],
+      "namedEditionSourceClaims": [],
+      "currentParticipationVerified": false,
+      "scopeStatus": "NATIONAL_IDENTITY_PARTICIPATION_REQUIRES_REVIEW",
+      "notice": "Identity is retained; no current-season or qualifying claim is imported."
+    }
+  ],
+  "productionWrites": 0
+}

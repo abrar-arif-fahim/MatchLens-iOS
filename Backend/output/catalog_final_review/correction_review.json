@@ -1,0 +1,16 @@
+{
+  "documentId": "wikidata_Q13865408",
+  "changedFields": [
+    "nationality"
+  ],
+  "existingValue": "Canda",
+  "proposedValue": "Germany",
+  "historicalWikidataRevision": 2575999783,
+  "historicalRevisionUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q13865408.json?revision=2575999783",
+  "corroboratingUrls": [
+    "https://www.bundesliga.com/en/player/joshua-kimmich/profile",
+    "https://datencenter.dfb.de/en/data-center/people/joshua-kimmich/player"
+  ],
+  "meaning": "Reviewed P27 claim from the exact pre-error revision, corroborated by official football nationality profiles. Not an exhaustive legal-citizenship determination. Original bad current claim and server snapshot retained.",
+  "productionWrites": 0
+}

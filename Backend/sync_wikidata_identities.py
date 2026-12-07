@@ -120,10 +120,14 @@ def load_records(path, kind):
         raise ValidationError("Use one atomic input chunk with 1 to 100 prepared Wikidata records.")
     _validate_records(kind, records)
     if kind == "players":
-        from catalog_quality import position_issue
+        from catalog_quality import position_issue, nationality_issue
         for record in records:
             if position_issue(record["position"]):
                 raise ValidationError("Player position requires source review: wikidata_" + record["wikidataId"] + ". No guessed replacement is accepted.")
+            if nationality_issue(record["nationality"]):
+                # Previously prepared payloads must not restore a reviewed bad
+                # source value after a manual correction has been approved.
+                raise ValidationError("Player citizenship requires source review: wikidata_" + record["wikidataId"] + ". Known non-country labels cannot be imported.")
     return records
 
 

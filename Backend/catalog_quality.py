@@ -13,6 +13,16 @@ POSITIONS = {"forward", "striker", "centre forward", "center forward", "winger",
              "second striker", "sweeper", "left winger", "right winger"}
 
 
+def nationality_issue(value):
+    # Reviewed non-country label: Q4261268 is a bryozoan genus. This protects
+    # old prepared files; positive entity-type checks remain the producer guard.
+    if not isinstance(value, str) or not value.strip():
+        return "Missing citizenship claim."
+    if any(normalize_name(part) == "canda" for part in value.split(";")):
+        return "Known non-country citizenship label Canda requires source review. No replacement was guessed."
+    return None
+
+
 def position_issue(value):
     if not isinstance(value, str) or not value.strip():
         return "Missing position; no replacement was invented."
@@ -42,3 +52,41 @@ def checked_position(entity, get_entity):
 
 def display_position(value):
     return "Position unavailable — source review required" if position_issue(value) else value
+
+
+def checked_country_claims(entity, property_id, get_entity):
+    """P27/P17 must point to a country entity, never just any readable label.
+
+    Country/constituent/historical-country claims remain source claims, not proof
+    of current legal citizenship or sporting eligibility. No name is guessed.
+    """
+    from discover_team_ids import statement_ids
+    labels = set()
+    for value in claim_values(entity, property_id):
+        identifier = value.get("id") if isinstance(value, dict) else None
+        target = get_entity(identifier)
+        # Bound taxonomy traversal so incomplete source data cannot trigger an
+        # unlimited chain of requests. Unresolved classifications need review.
+        pending = statement_ids(target, "P31", classification=True)
+        seen = set(); country = False
+        for depth in range(5):
+            parents = set()
+            for key in pending:
+                if key in seen: continue
+                if len(seen) >= 40: raise ValidationError(property_id + " country classification budget exceeded; review required.")
+                seen.add(key); item = get_entity(key)
+                if normalize_name(english_label(item)) in {"country", "sovereign state", "historical country", "constituent country", "country of the united kingdom"}:
+                    country = True; break
+                parents.update(statement_ids(item, "P279", classification=True))
+            if country: break
+            pending = sorted(parents)
+        if not country:
+            raise ValidationError("REVIEW REQUIRED: " + property_id + " " + str(identifier) + " is not a verified country entity. No replacement was invented.")
+        labels.add(english_label(target))
+    if not labels:
+        raise ValidationError(property_id + " has no usable country claims; review required.")
+    return "; ".join(sorted(labels, key=str.casefold))
+
+
+def checked_citizenship(entity, get_entity):
+    return checked_country_claims(entity, "P27", get_entity)

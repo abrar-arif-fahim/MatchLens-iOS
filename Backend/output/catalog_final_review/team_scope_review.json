@@ -1,0 +1,793 @@
+{
+  "selectedSeason": "2026-27",
+  "reviewType": "Primary publication membership corroboration only; not a provider feed or current player roster.",
+  "sources": {
+    "premierLeague": {
+      "url": "https://resources.premierleague.pulselive.com/premierleague/document/2026/08/19/d30ace20-bcd9-4868-873c-af5883831655/Premier-League-Owners-Charter-202627.pdf",
+      "season": "2026-27",
+      "completeClubListInspected": true
+    },
+    "laLiga": {
+      "url": "https://www.laliga.com/es-GB/laliga-easports/clubes",
+      "season": "2026-27",
+      "completeClubListInspected": true
+    },
+    "bundesliga": {
+      "url": "https://www.bundesliga.com/en/bundesliga/table?view=full",
+      "season": "2026-27",
+      "completeClubListInspected": true
+    },
+    "serieA": {
+      "url": "https://images.legaseriea.it/image/private/fl_attachment/prd/czailts3apyt3kuxjran.pdf",
+      "season": "2026-27",
+      "completeClubListInspected": true
+    },
+    "ligue1": {
+      "url": "https://www.losc.fr/en/node/9318?appMobile=ios",
+      "season": "2026-27",
+      "completeClubListInspected": true
+    }
+  },
+  "teams": [
+    {
+      "teamId": "wikidata_Q101959",
+      "name": "Borussia Mönchengladbach",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q10286",
+      "name": "Club Atlético Osasuna",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q10300",
+      "name": "Rayo Vallecano",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q10315",
+      "name": "Real Sociedad",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q10333",
+      "name": "Valencia CF",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q104770",
+      "name": "1. FC Köln",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q10512",
+      "name": "Elche CF",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q105254",
+      "name": "1. FSV Mainz 05",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q106394",
+      "name": "SC Freiburg",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q12236",
+      "name": "Racing de Santander",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q12297",
+      "name": "Villarreal CF",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q126334",
+      "name": "RC Strasbourg Alsace",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q131785",
+      "name": "Denmark men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q134916",
+      "name": "Uruguay men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q141971",
+      "name": "1. FC Union Berlin",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q1422",
+      "name": "Juventus FC",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q1543",
+      "name": "AC Milan",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q160532",
+      "name": "SC Paderborn 07",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q164089",
+      "name": "Mexico men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q165141",
+      "name": "Switzerland men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q166196",
+      "name": "Poland men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q166776",
+      "name": "Belgium men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q172014",
+      "name": "Ghana men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q172025",
+      "name": "Chile men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q175309",
+      "name": "Cameroon men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q181903",
+      "name": "Algeria men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q181930",
+      "name": "Nigeria men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q182740",
+      "name": "Serbia men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q182876",
+      "name": "AJ Auxerre",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q184387",
+      "name": "Norway men's national association football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q184602",
+      "name": "Iran men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q185163",
+      "name": "OGC Nice",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q18708",
+      "name": "Fulham F.C.",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "premierLeague"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q18711",
+      "name": "Aston Villa F.C.",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "premierLeague"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q18716",
+      "name": "Newcastle United F.C.",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "premierLeague"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q18741",
+      "name": "Tottenham Hotspur F.C.",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "premierLeague"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q1886",
+      "name": "Atalanta BC",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q1893",
+      "name": "Bologna F.C. 1909",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q189723",
+      "name": "Saudi Arabia men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q191843",
+      "name": "R.C. Lens",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q194387",
+      "name": "Costa Rica men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q19453",
+      "name": "Brighton & Hove Albion F.C.",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "premierLeague"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q19467",
+      "name": "Crystal Palace F.C.",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "premierLeague"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q19490",
+      "name": "Nottingham Forest F.C.",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "premierLeague"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q19509",
+      "name": "Stade Rennais F.C.",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q19516",
+      "name": "Lille OSC",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q19518",
+      "name": "Toulouse FC",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q19568",
+      "name": "AFC Bournemouth",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "premierLeague"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q19571",
+      "name": "Brentford F.C.",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "premierLeague"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q2052",
+      "name": "ACF Fiorentina",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q2074",
+      "name": "Genoa CFC",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q207441",
+      "name": "Senegal men's national association football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q210864",
+      "name": "Le Mans F.C.",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q212564",
+      "name": "Colombia men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q218372",
+      "name": "Stade Brestois 29",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q223620",
+      "name": "Deportivo Alavés",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q22707",
+      "name": "TSG 1899 Hoffenheim",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q2609",
+      "name": "SS Lazio",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false,
+      "manualNameFormReview": {
+        "publicationName": "Lazio",
+        "clubIdentityUrl": "https://www.sslazio.it/en/club/storia-del-club/stemma",
+        "reason": "The official club/league profile explicitly connects the short publication name with the verified full club identity; no automatic fuzzy mapping."
+      }
+    },
+    {
+      "teamId": "wikidata_Q2641",
+      "name": "SSC Napoli",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q268208",
+      "name": "Australia men's national soccer team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q2739",
+      "name": "AS Roma",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false,
+      "manualNameFormReview": {
+        "publicationName": "Roma",
+        "clubIdentityUrl": "https://www.asroma.com/en/club/history",
+        "reason": "The official club/league profile explicitly connects the short publication name with the verified full club identity; no automatic fuzzy mapping."
+      }
+    },
+    {
+      "teamId": "wikidata_Q2768",
+      "name": "Torino FC",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q27971",
+      "name": "Tunisia men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q2798",
+      "name": "Udinese Calcio",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q28089",
+      "name": "Egypt men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q32494",
+      "name": "Schalke 04",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q328658",
+      "name": "Le Havre AC",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q38245",
+      "name": "Eintracht Frankfurt",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q4512",
+      "name": "VfB Stuttgart",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q48911",
+      "name": "F.C. Lorient",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q501693",
+      "name": "ES Troyes AC",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q51974",
+      "name": "Hamburger SV",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q51976",
+      "name": "SV Werder Bremen",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q543842",
+      "name": "South Korea men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q5794",
+      "name": "Everton F.C.",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "premierLeague"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q631",
+      "name": "Inter Milan",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "serieA"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q692691",
+      "name": "SV Elversberg",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "bundesliga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q845137",
+      "name": "Angers SCO",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "ligue1"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q8687",
+      "name": "Athletic Club",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q8723",
+      "name": "Real Betis Balompié",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q8749",
+      "name": "RC Celta de Vigo",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q8760",
+      "name": "Deportivo de A Coruña",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false,
+      "manualNameFormReview": {
+        "publicationName": "RC Deportivo",
+        "clubIdentityUrl": "https://www.laliga.com/en-GB/clubs/rc-deportivo",
+        "reason": "The official club/league profile explicitly connects the short publication name with the verified full club identity; no automatic fuzzy mapping."
+      }
+    },
+    {
+      "teamId": "wikidata_Q8780",
+      "name": "RCD Espanyol de Barcelona",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q8806",
+      "name": "Getafe CF",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q8823",
+      "name": "Levante UD",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q8857",
+      "name": "Málaga CF",
+      "status": "CURRENT_2026_27_CORROBORATED",
+      "sourceKeys": [
+        "laLiga"
+      ],
+      "currentPlayerRosterVerified": false
+    },
+    {
+      "teamId": "wikidata_Q987584",
+      "name": "Ecuador men's national football team",
+      "status": "NATIONAL_IDENTITY_ONLY",
+      "sourceKeys": [],
+      "currentPlayerRosterVerified": false
+    }
+  ],
+  "reviewDate": "2026-12-06",
+  "counts": {
+    "clubIdentities": 64,
+    "current2026_27Corroborated": 64,
+    "nationalIdentities": 23,
+    "nationalQualificationVerified": 0
+  },
+  "importPolicy": "Six identity fields only; no season participation, qualification or current player roster fields are proposed."
+}

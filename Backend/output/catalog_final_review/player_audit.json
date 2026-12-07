@@ -1,0 +1,1884 @@
+{
+  "players": [
+    {
+      "documentId": "wikidata_Q107365",
+      "name": "Manuel Neuer",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Manuel Neuer",
+        "dateOfBirth": "1986-03-27",
+        "nationality": "Germany",
+        "position": "goalkeeper"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q107766903",
+      "name": "Levi Colwill",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Levi Colwill",
+        "dateOfBirth": "2003-02-26",
+        "nationality": "United Kingdom",
+        "position": "centre-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q112170256",
+      "name": "Désiré Doué",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Désiré Doué",
+        "dateOfBirth": "2005-06-03",
+        "nationality": "France; Ivory Coast",
+        "position": "winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q113551733",
+      "name": "João Neves",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "João Neves",
+        "dateOfBirth": "2004-09-27",
+        "nationality": "Portugal",
+        "position": "defensive midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q113704154",
+      "name": "Lamine Yamal",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Lamine Yamal",
+        "dateOfBirth": "2007-07-13",
+        "nationality": "Equatorial Guinea; Morocco; Spain",
+        "position": "winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q11571",
+      "name": "Cristiano Ronaldo",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "REVIEW REQUIRED",
+      "issues": [
+        "position: REVIEW REQUIRED: P413 Q8025128: Historical/ambiguous source position needs review before modern-role display.",
+        "Stored position: Historical/ambiguous source position needs review before modern-role display."
+      ],
+      "checkedSourceValues": {
+        "name": "Cristiano Ronaldo",
+        "dateOfBirth": "1985-02-05",
+        "nationality": "Portugal"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q127452",
+      "name": "Dani Carvajal",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Dani Carvajal",
+        "dateOfBirth": "1992-01-11",
+        "nationality": "Spain",
+        "position": "full-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q131234",
+      "name": "Toni Kroos",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Toni Kroos",
+        "dateOfBirth": "1990-01-04",
+        "nationality": "Germany",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q133903",
+      "name": "Virgil van Dijk",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Virgil van Dijk",
+        "dateOfBirth": "1991-07-08",
+        "nationality": "Kingdom of the Netherlands",
+        "position": "defender"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q1354960",
+      "name": "Mohamed Salah",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "REVIEW REQUIRED",
+      "issues": [
+        "position: REVIEW REQUIRED: P413 Q8025128: Historical/ambiguous source position needs review before modern-role display.",
+        "Stored position: Historical/ambiguous source position needs review before modern-role display."
+      ],
+      "checkedSourceValues": {
+        "name": "Mohamed Salah",
+        "dateOfBirth": "1992-06-15",
+        "nationality": "Egypt"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q13865408",
+      "name": "Joshua Kimmich",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "REVIEW REQUIRED",
+      "issues": [
+        "nationality: REVIEW REQUIRED: P27 Q4261268 is not a verified country entity. No replacement was invented."
+      ],
+      "checkedSourceValues": {
+        "name": "Joshua Kimmich",
+        "dateOfBirth": "1995-02-08",
+        "position": "defender; midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q142794",
+      "name": "Neymar",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "REVIEW REQUIRED",
+      "issues": [
+        "position: REVIEW REQUIRED: P413 Q8025128: Historical/ambiguous source position needs review before modern-role display.",
+        "Stored position: Historical/ambiguous source position needs review before modern-role display."
+      ],
+      "checkedSourceValues": {
+        "name": "Neymar",
+        "dateOfBirth": "1992-02-05",
+        "nationality": "Brazil"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q14831282",
+      "name": "Giovanni Di Lorenzo",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Giovanni Di Lorenzo",
+        "dateOfBirth": "1993-08-04",
+        "nationality": "Italy",
+        "position": "defender"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q151269",
+      "name": "Robert Lewandowski",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Robert Lewandowski",
+        "dateOfBirth": "1988-08-21",
+        "nationality": "Poland",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q160472",
+      "name": "Marc-André ter Stegen",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Marc-André ter Stegen",
+        "dateOfBirth": "1992-04-30",
+        "nationality": "Germany",
+        "position": "goalkeeper"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q16063229",
+      "name": "Andreas Christensen",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Andreas Christensen",
+        "dateOfBirth": "1996-04-10",
+        "nationality": "Kingdom of Denmark",
+        "position": "centre-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q161089",
+      "name": "İlkay Gündoğan",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "İlkay Gündoğan",
+        "dateOfBirth": "1990-10-24",
+        "nationality": "Germany",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q16499882",
+      "name": "Leroy Sané",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Leroy Sané",
+        "dateOfBirth": "1996-01-11",
+        "nationality": "Germany; Senegal",
+        "position": "winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q16902219",
+      "name": "Martin Ødegaard",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Martin Ødegaard",
+        "dateOfBirth": "1998-12-17",
+        "nationality": "Norway",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q18237361",
+      "name": "Alisson Becker",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Alisson Becker",
+        "dateOfBirth": "1992-10-02",
+        "nationality": "Brazil",
+        "position": "goalkeeper"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q19509544",
+      "name": "Federico Valverde",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Federico Valverde",
+        "dateOfBirth": "1998-07-22",
+        "nationality": "Uruguay",
+        "position": "midfielder; right-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q19518278",
+      "name": "Diogo Jota",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Diogo Jota",
+        "dateOfBirth": "1996-12-04",
+        "nationality": "Portugal",
+        "position": "forward; winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": [
+        {
+          "time": "+2025-07-03T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ]
+    },
+    {
+      "documentId": "wikidata_Q19560313",
+      "name": "Dani Olmo",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Dani Olmo",
+        "dateOfBirth": "1998-05-07",
+        "nationality": "Spain",
+        "position": "attacking midfielder; midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q19708656",
+      "name": "Gabriel Jesus",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Gabriel Jesus",
+        "dateOfBirth": "1997-04-03",
+        "nationality": "Brazil",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q19898898",
+      "name": "Frenkie de Jong",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Frenkie de Jong",
+        "dateOfBirth": "1997-05-12",
+        "nationality": "Kingdom of the Netherlands",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q20090225",
+      "name": "Nicolò Barella",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Nicolò Barella",
+        "dateOfBirth": "1997-02-07",
+        "nationality": "Italy",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q20204829",
+      "name": "Federico Dimarco",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Federico Dimarco",
+        "dateOfBirth": "1997-11-10",
+        "nationality": "Italy",
+        "position": "defender"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q2025900",
+      "name": "John Stones",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "John Stones",
+        "dateOfBirth": "1994-05-28",
+        "nationality": "United Kingdom",
+        "position": "centre-back; defensive midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q20723878",
+      "name": "Dayot Upamecano",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Dayot Upamecano",
+        "dateOfBirth": "1998-10-27",
+        "nationality": "France",
+        "position": "centre-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q20830808",
+      "name": "Gianluigi Donnarumma",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Gianluigi Donnarumma",
+        "dateOfBirth": "1999-02-25",
+        "nationality": "Italy",
+        "position": "goalkeeper"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q20851003",
+      "name": "Ousmane Dembélé",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Ousmane Dembélé",
+        "dateOfBirth": "1997-05-15",
+        "nationality": "France",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q20994118",
+      "name": "Rodri",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Rodri",
+        "dateOfBirth": "1996-06-22",
+        "nationality": "Spain",
+        "position": "defensive midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q21484126",
+      "name": "Lautaro Martínez",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Lautaro Martínez",
+        "dateOfBirth": "1997-08-22",
+        "nationality": "Argentina",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q21621168",
+      "name": "Rúben Dias",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Rúben Dias",
+        "dateOfBirth": "1997-05-14",
+        "nationality": "Portugal",
+        "position": "centre-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q21621995",
+      "name": "Kylian Mbappé",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Kylian Mbappé",
+        "dateOfBirth": "1998-12-20",
+        "nationality": "France",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q22279773",
+      "name": "Christian Pulisic",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Christian Pulisic",
+        "dateOfBirth": "1998-09-18",
+        "nationality": "Croatia; United States",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q22951255",
+      "name": "Marcus Rashford",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Marcus Rashford",
+        "dateOfBirth": "1997-10-31",
+        "nationality": "United Kingdom",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q23540953",
+      "name": "Alphonso Davies",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Alphonso Davies",
+        "dateOfBirth": "2000-11-02",
+        "nationality": "Canada; Liberia",
+        "position": "full-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q23762815",
+      "name": "Dušan Vlahović",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Dušan Vlahović",
+        "dateOfBirth": "2000-01-28",
+        "nationality": "Serbia",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q23899393",
+      "name": "Manuel Locatelli",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Manuel Locatelli",
+        "dateOfBirth": "1998-01-08",
+        "nationality": "Italy",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q25175970",
+      "name": "Gabriel Magalhães",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Gabriel Magalhães",
+        "dateOfBirth": "1997-12-19",
+        "nationality": "Brazil",
+        "position": "defender"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q25253293",
+      "name": "Victor Osimhen",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Victor Osimhen",
+        "dateOfBirth": "1998-12-29",
+        "nationality": "Nigeria",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q26255506",
+      "name": "Diogo Dalot",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Diogo Dalot",
+        "dateOfBirth": "1999-03-18",
+        "nationality": "Portugal",
+        "position": "full-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q26932598",
+      "name": "Achraf Hakimi",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Achraf Hakimi",
+        "dateOfBirth": "1998-11-04",
+        "nationality": "Morocco; Spain",
+        "position": "full-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q27310755",
+      "name": "Kai Havertz",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Kai Havertz",
+        "dateOfBirth": "1999-06-11",
+        "nationality": "Germany",
+        "position": "attacking midfielder; forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q27569376",
+      "name": "Trent Alexander-Arnold",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Trent Alexander-Arnold",
+        "dateOfBirth": "1998-10-07",
+        "nationality": "United Kingdom",
+        "position": "full-back; midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q28861547",
+      "name": "Raphinha",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Raphinha",
+        "dateOfBirth": "1996-12-14",
+        "nationality": "Brazil",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q28967995",
+      "name": "Erling Haaland",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Erling Haaland",
+        "dateOfBirth": "2000-07-21",
+        "nationality": "Norway",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q28973866",
+      "name": "Vinícius Júnior",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "REVIEW REQUIRED",
+      "issues": [
+        "position: REVIEW REQUIRED: P413 Q8025128: Historical/ambiguous source position needs review before modern-role display.",
+        "Stored position: Historical/ambiguous source position needs review before modern-role display."
+      ],
+      "checkedSourceValues": {
+        "name": "Vinícius Júnior",
+        "dateOfBirth": "2000-07-12",
+        "nationality": "Brazil; Spain"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q29624459",
+      "name": "Scott McTominay",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Scott McTominay",
+        "dateOfBirth": "1996-12-08",
+        "nationality": "United Kingdom",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q29950055",
+      "name": "Éder Militão",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Éder Militão",
+        "dateOfBirth": "1998-01-18",
+        "nationality": "Brazil",
+        "position": "centre-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q30007142",
+      "name": "Declan Rice",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Declan Rice",
+        "dateOfBirth": "1999-01-14",
+        "nationality": "United Kingdom",
+        "position": "defensive midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q30036972",
+      "name": "Pedro Neto",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Pedro Neto",
+        "dateOfBirth": "2000-03-09",
+        "nationality": "Portugal",
+        "position": "winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q30055335",
+      "name": "Rafael Leão",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Rafael Leão",
+        "dateOfBirth": "1999-06-10",
+        "nationality": "Portugal",
+        "position": "winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q30134278",
+      "name": "Dominik Szoboszlai",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Dominik Szoboszlai",
+        "dateOfBirth": "2000-10-25",
+        "nationality": "Hungary",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q30729096",
+      "name": "Phil Foden",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Phil Foden",
+        "dateOfBirth": "2000-05-28",
+        "nationality": "United Kingdom",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q33297140",
+      "name": "Alexis Mac Allister",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Alexis Mac Allister",
+        "dateOfBirth": "1998-12-24",
+        "nationality": "Argentina",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q357984",
+      "name": "Kevin De Bruyne",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "REVIEW REQUIRED",
+      "issues": [
+        "position: REVIEW REQUIRED: P413 Q23806: Numeric P413 value does not establish a football position; no replacement was invented.",
+        "Stored position: Numeric P413 value does not establish a football position; no replacement was invented."
+      ],
+      "checkedSourceValues": {
+        "name": "Kevin De Bruyne",
+        "dateOfBirth": "1991-06-28",
+        "nationality": "Belgium"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q36184031",
+      "name": "Gregor Kobel",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Gregor Kobel",
+        "dateOfBirth": "1997-12-06",
+        "nationality": "Switzerland",
+        "position": "goalkeeper"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q38000669",
+      "name": "Mason Mount",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Mason Mount",
+        "dateOfBirth": "1999-01-10",
+        "nationality": "United Kingdom",
+        "position": "attacking midfielder; central midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q39076401",
+      "name": "Reece James",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Reece James",
+        "dateOfBirth": "1999-12-08",
+        "nationality": "United Kingdom",
+        "position": "full-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q39230",
+      "name": "Marquinhos",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Marquinhos",
+        "dateOfBirth": "1994-05-14",
+        "nationality": "Brazil; Portugal",
+        "position": "centre-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q42728914",
+      "name": "Rodrygo",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Rodrygo",
+        "dateOfBirth": "2001-01-09",
+        "nationality": "Brazil; Spain",
+        "position": "winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q44297797",
+      "name": "Ferran Torres",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Ferran Torres",
+        "dateOfBirth": "2000-02-29",
+        "nationality": "Spain",
+        "position": "forward; winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q455462",
+      "name": "Antoine Griezmann",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Antoine Griezmann",
+        "dateOfBirth": "1991-03-21",
+        "nationality": "France",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q46372260",
+      "name": "Darwin Núñez",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Darwin Núñez",
+        "dateOfBirth": "1999-06-24",
+        "nationality": "Uruguay",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q46951844",
+      "name": "Aurélien Tchouaméni",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Aurélien Tchouaméni",
+        "dateOfBirth": "2000-01-27",
+        "nationality": "France",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q47170176",
+      "name": "Jules Koundé",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Jules Koundé",
+        "dateOfBirth": "1998-11-12",
+        "nationality": "France",
+        "position": "defender"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q483837",
+      "name": "Luka Modrić",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Luka Modrić",
+        "dateOfBirth": "1985-09-09",
+        "nationality": "Croatia",
+        "position": "attacking midfielder; central midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q4979316",
+      "name": "Bruno Fernandes",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Bruno Fernandes",
+        "dateOfBirth": "1994-09-08",
+        "nationality": "Portugal",
+        "position": "attacking midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q514427",
+      "name": "Granit Xhaka",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Granit Xhaka",
+        "dateOfBirth": "1992-09-27",
+        "nationality": "Switzerland",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q520721",
+      "name": "Leon Goretzka",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Leon Goretzka",
+        "dateOfBirth": "1995-02-06",
+        "nationality": "Germany",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q56257870",
+      "name": "Ryan Gravenberch",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Ryan Gravenberch",
+        "dateOfBirth": "2002-05-16",
+        "nationality": "Kingdom of the Netherlands",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q56332606",
+      "name": "Ronald Araújo",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Ronald Araújo",
+        "dateOfBirth": "1999-03-07",
+        "nationality": "Uruguay",
+        "position": "centre-back; defender"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q56424307",
+      "name": "Karim Adeyemi",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Karim Adeyemi",
+        "dateOfBirth": "2002-01-18",
+        "nationality": "Germany",
+        "position": "forward; winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q56868118",
+      "name": "William Saliba",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "William Saliba",
+        "dateOfBirth": "2001-03-24",
+        "nationality": "France",
+        "position": "defender"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q59209505",
+      "name": "Jérémy Doku",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Jérémy Doku",
+        "dateOfBirth": "2002-05-27",
+        "nationality": "Belgium",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q59306386",
+      "name": "Bukayo Saka",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Bukayo Saka",
+        "dateOfBirth": "2001-09-05",
+        "nationality": "United Kingdom",
+        "position": "winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q59490",
+      "name": "Serge Gnabry",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Serge Gnabry",
+        "dateOfBirth": "1995-07-14",
+        "nationality": "Germany; Ivory Coast",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q602525",
+      "name": "Roberto Firmino",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Roberto Firmino",
+        "dateOfBirth": "1991-10-02",
+        "nationality": "Brazil",
+        "position": "attacking midfielder; forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q61460651",
+      "name": "Gabriel Martinelli",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Gabriel Martinelli",
+        "dateOfBirth": "2001-06-18",
+        "nationality": "Brazil",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q615",
+      "name": "Lionel Messi",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Lionel Messi",
+        "dateOfBirth": "1987-06-24",
+        "nationality": "Argentina; Italy; Spain",
+        "position": "forward; midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q616664",
+      "name": "Casemiro",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Casemiro",
+        "dateOfBirth": "1992-02-23",
+        "nationality": "Brazil",
+        "position": "defensive midfielder; midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q61780902",
+      "name": "Khvicha Kvaratskhelia",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Khvicha Kvaratskhelia",
+        "dateOfBirth": "2001-02-12",
+        "nationality": "Georgia",
+        "position": "forward; midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q62960177",
+      "name": "Eduardo Camavinga",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Eduardo Camavinga",
+        "dateOfBirth": "2002-11-10",
+        "nationality": "Angola; Democratic Republic of the Congo; France",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q6413296",
+      "name": "Kingsley Coman",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Kingsley Coman",
+        "dateOfBirth": "1996-06-13",
+        "nationality": "France",
+        "position": "winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q6509762",
+      "name": "Leandro Trossard",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Leandro Trossard",
+        "dateOfBirth": "1994-12-04",
+        "nationality": "Belgium",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q66241169",
+      "name": "Jude Bellingham",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Jude Bellingham",
+        "dateOfBirth": "2003-06-29",
+        "nationality": "England",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q66606355",
+      "name": "Pedri",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "REVIEW REQUIRED",
+      "issues": [
+        "position: REVIEW REQUIRED: P413 Q1109563: Historical/ambiguous source position needs review before modern-role display.",
+        "Stored position: Historical/ambiguous source position needs review before modern-role display."
+      ],
+      "checkedSourceValues": {
+        "name": "Pedri",
+        "dateOfBirth": "2002-11-25",
+        "nationality": "Spain"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q66818509",
+      "name": "Vitinha",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Vitinha",
+        "dateOfBirth": "2000-02-13",
+        "nationality": "Portugal",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q67198835",
+      "name": "Jeremie Frimpong",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Jeremie Frimpong",
+        "dateOfBirth": "2000-12-10",
+        "nationality": "Kingdom of the Netherlands",
+        "position": "full-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q6789694",
+      "name": "Matteo Politano",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Matteo Politano",
+        "dateOfBirth": "1993-08-03",
+        "nationality": "Italy",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q72603655",
+      "name": "Amad Diallo",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Amad Diallo",
+        "dateOfBirth": "2002-07-11",
+        "nationality": "Ivory Coast",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q73360",
+      "name": "Thibaut Courtois",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Thibaut Courtois",
+        "dateOfBirth": "1992-05-11",
+        "nationality": "Belgium",
+        "position": "goalkeeper"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q73400656",
+      "name": "Joško Gvardiol",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Joško Gvardiol",
+        "dateOfBirth": "2002-01-23",
+        "nationality": "Croatia",
+        "position": "defender"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q763465",
+      "name": "Hakan Çalhanoğlu",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Hakan Çalhanoğlu",
+        "dateOfBirth": "1994-02-08",
+        "nationality": "Germany; Turkey",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q87715532",
+      "name": "Moisés Caicedo",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Moisés Caicedo",
+        "dateOfBirth": "2001-11-02",
+        "nationality": "Ecuador",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q93563",
+      "name": "Luke Shaw",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Luke Shaw",
+        "dateOfBirth": "1995-07-12",
+        "nationality": "United Kingdom",
+        "position": "full-back"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q94699949",
+      "name": "Florian Wirtz",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Florian Wirtz",
+        "dateOfBirth": "2003-05-03",
+        "nationality": "Germany",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q96072055",
+      "name": "Jamal Musiala",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Jamal Musiala",
+        "dateOfBirth": "2003-02-26",
+        "nationality": "Germany; United Kingdom",
+        "position": "attacking midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q96105248",
+      "name": "Enzo Fernández",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Enzo Fernández",
+        "dateOfBirth": "2001-01-17",
+        "nationality": "Argentina",
+        "position": "midfielder"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q969725",
+      "name": "Harry Kane",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Harry Kane",
+        "dateOfBirth": "1993-07-28",
+        "nationality": "United Kingdom",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q99670930",
+      "name": "Bradley Barcola",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Bradley Barcola",
+        "dateOfBirth": "2002-09-02",
+        "nationality": "France",
+        "position": "forward"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    },
+    {
+      "documentId": "wikidata_Q99760796",
+      "name": "Cole Palmer",
+      "sourceFreshThisAudit": false,
+      "sourceRevision": null,
+      "status": "SOURCE CHECK PASSED",
+      "issues": [],
+      "checkedSourceValues": {
+        "name": "Cole Palmer",
+        "dateOfBirth": "2002-05-06",
+        "nationality": "United Kingdom",
+        "position": "attacking midfielder; winger"
+      },
+      "citizenshipMeaning": "P27 source claims, not sporting-nationality or sole/current legal citizenship proof.",
+      "affiliationPolicy": "No current club is stored in the six managed fields; P54 history is not a current roster.",
+      "deathDateSourceClaims": []
+    }
+  ],
+  "newImportIds": [
+    "wikidata_Q107365",
+    "wikidata_Q107766903",
+    "wikidata_Q112170256",
+    "wikidata_Q113551733",
+    "wikidata_Q127452",
+    "wikidata_Q131234",
+    "wikidata_Q13865408",
+    "wikidata_Q14831282",
+    "wikidata_Q160472",
+    "wikidata_Q16063229",
+    "wikidata_Q161089",
+    "wikidata_Q16499882",
+    "wikidata_Q16902219",
+    "wikidata_Q18237361",
+    "wikidata_Q19509544",
+    "wikidata_Q19518278",
+    "wikidata_Q19560313",
+    "wikidata_Q19708656",
+    "wikidata_Q19898898",
+    "wikidata_Q20090225",
+    "wikidata_Q20204829",
+    "wikidata_Q2025900",
+    "wikidata_Q20723878",
+    "wikidata_Q20830808",
+    "wikidata_Q20851003",
+    "wikidata_Q20994118",
+    "wikidata_Q21484126",
+    "wikidata_Q21621168",
+    "wikidata_Q22279773",
+    "wikidata_Q22951255",
+    "wikidata_Q23540953",
+    "wikidata_Q23762815",
+    "wikidata_Q23899393",
+    "wikidata_Q25175970",
+    "wikidata_Q25253293",
+    "wikidata_Q26255506",
+    "wikidata_Q27310755",
+    "wikidata_Q27569376",
+    "wikidata_Q28861547",
+    "wikidata_Q29624459",
+    "wikidata_Q29950055",
+    "wikidata_Q30007142",
+    "wikidata_Q30036972",
+    "wikidata_Q30055335",
+    "wikidata_Q30134278",
+    "wikidata_Q30729096",
+    "wikidata_Q33297140",
+    "wikidata_Q36184031",
+    "wikidata_Q38000669",
+    "wikidata_Q39076401",
+    "wikidata_Q39230",
+    "wikidata_Q42728914",
+    "wikidata_Q44297797",
+    "wikidata_Q46372260",
+    "wikidata_Q46951844",
+    "wikidata_Q47170176",
+    "wikidata_Q483837",
+    "wikidata_Q514427",
+    "wikidata_Q520721",
+    "wikidata_Q56257870",
+    "wikidata_Q56332606",
+    "wikidata_Q56424307",
+    "wikidata_Q56868118",
+    "wikidata_Q59209505",
+    "wikidata_Q59490",
+    "wikidata_Q602525",
+    "wikidata_Q61460651",
+    "wikidata_Q616664",
+    "wikidata_Q61780902",
+    "wikidata_Q62960177",
+    "wikidata_Q6413296",
+    "wikidata_Q6509762",
+    "wikidata_Q66818509",
+    "wikidata_Q67198835",
+    "wikidata_Q6789694",
+    "wikidata_Q72603655",
+    "wikidata_Q73360",
+    "wikidata_Q73400656",
+    "wikidata_Q763465",
+    "wikidata_Q87715532",
+    "wikidata_Q93563",
+    "wikidata_Q94699949",
+    "wikidata_Q96105248",
+    "wikidata_Q99670930"
+  ],
+  "newImportsReviewed": 84,
+  "newImportsRequiringReview": 1,
+  "requests": 0,
+  "productionWrites": 0
+}
